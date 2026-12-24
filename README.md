@@ -39,7 +39,14 @@ Toggle checkboxes under `## Treatment Plan`:
 
 The running total in both the top summary and table footer recalculates automatically. Note: before uploading PDFs or receipts to a public portal, double-check whether any personal phone number or home address should be redacted.
 
-### 4. Add a chronological update
+### 4. Add video clips
+Drop a web-ready `.mp4` into `media/videos/` (optionally with a `.jpg` poster thumbnail) and add a row under `## Videos` in `data.md`:
+
+```markdown
+| 2026-12-25 | Morning check-in (0:15) | Pika eating wet food | ./media/videos/dec25.mp4 | ./media/videos/dec25-poster.jpg |
+```
+
+### 5. Add a chronological update
 Prepend a new `###` entry under `## Updates Log`:
 
 ```markdown

@@ -235,7 +235,7 @@
     return `${symbol || "₹"}${formatted}`;
   }
 
-  function parseCostsTable(sectionMd) {
+  function parseTableRows(sectionMd) {
     if (!sectionMd) return [];
     const rows = [];
     const lines = sectionMd
@@ -255,18 +255,40 @@
     for (let i = 1; i < lines.length; i++) {
       const cells = splitCells(lines[i]);
       if (cells.every((c) => /^:?-{2,}:?$/.test(c))) continue;
-      if (cells.length < 3) continue;
-      const [date = "", description = "", amountRaw = "", linkRaw = ""] = cells;
-      if (!date && !description) continue;
-      rows.push({
-        date,
-        description,
-        amountRaw,
-        amount: parseAmount(amountRaw),
-        linkRaw,
-      });
+      if (cells.length < 2 || cells.every((c) => !c)) continue;
+      rows.push(cells);
     }
     return rows;
+  }
+
+  function parseCostsTable(sectionMd) {
+    return parseTableRows(sectionMd)
+      .filter((cells) => cells.length >= 3 && (cells[0] || cells[1]))
+      .map((cells) => {
+        const [date = "", description = "", amountRaw = "", linkRaw = ""] = cells;
+        return {
+          date,
+          description,
+          amountRaw,
+          amount: parseAmount(amountRaw),
+          linkRaw,
+        };
+      });
+  }
+
+  function parseVideosTable(sectionMd) {
+    return parseTableRows(sectionMd)
+      .map((cells) => {
+        const [date = "", title = "", notes = "", srcRaw = "", posterRaw = ""] = cells;
+        const extractUrl = (val) => {
+          const md = val.match(/^\[[^\]]*\]\(([^)\s]+)\)$/);
+          return (md ? md[1] : val).trim();
+        };
+        const src = extractUrl(srcRaw);
+        const poster = extractUrl(posterRaw);
+        return { date, title, notes, src, poster };
+      })
+      .filter((v) => v.title && isSafeUrl(v.src));
   }
 
   function renderCostLinkCell(linkRaw) {
@@ -518,6 +540,90 @@
     const statusContent = document.getElementById("status-content");
     if (statusContent) {
       renderProseInto(statusContent, sections["current status"]);
+    }
+
+    // Video Gallery
+    const videos = parseVideosTable(sections["videos"] || sections["video gallery"]);
+    const videosSection = document.getElementById("videos");
+    const videoGrid = document.getElementById("video-grid");
+    const videosCount = document.getElementById("videos-count");
+    const heroMediaBar = document.getElementById("hero-media-bar");
+    const videosJumpLink = document.getElementById("videos-jump-link");
+
+    if (videosSection && videoGrid) {
+      videoGrid.textContent = "";
+      if (videos.length > 0) {
+        videosSection.hidden = false;
+        if (heroMediaBar) heroMediaBar.hidden = false;
+        if (videosJumpLink) {
+          videosJumpLink.textContent = `Watch ${videos.length} rescue & vet ${videos.length === 1 ? "clip" : "clips"} ↓`;
+        }
+        if (videosCount) {
+          videosCount.textContent = `${videos.length} ${videos.length === 1 ? "clip" : "clips"}`;
+        }
+
+        const videoElements = [];
+        for (const clip of videos) {
+          const card = document.createElement("figure");
+          card.className = "video-card";
+
+          const frame = document.createElement("div");
+          frame.className = "video-frame";
+
+          const videoEl = document.createElement("video");
+          videoEl.controls = true;
+          videoEl.playsInline = true;
+          videoEl.preload = "metadata";
+          videoEl.setAttribute("aria-label", clip.title);
+          if (clip.poster && isSafeUrl(clip.poster)) {
+            videoEl.poster = clip.poster;
+          }
+
+          const sourceEl = document.createElement("source");
+          sourceEl.src = clip.src;
+          sourceEl.type = "video/mp4";
+          videoEl.appendChild(sourceEl);
+
+          videoEl.addEventListener("play", () => {
+            for (const other of videoElements) {
+              if (other !== videoEl && !other.paused) {
+                other.pause();
+              }
+            }
+          });
+          videoElements.push(videoEl);
+
+          frame.appendChild(videoEl);
+
+          const metaBox = document.createElement("figcaption");
+          metaBox.className = "video-meta";
+
+          const titleEl = document.createElement("p");
+          titleEl.className = "video-title";
+          titleEl.textContent = clip.title;
+          metaBox.appendChild(titleEl);
+
+          if (clip.notes) {
+            const notesEl = document.createElement("p");
+            notesEl.className = "video-notes";
+            notesEl.appendChild(renderInline(clip.notes));
+            metaBox.appendChild(notesEl);
+          }
+
+          if (clip.date) {
+            const dateEl = document.createElement("span");
+            dateEl.className = "video-date";
+            dateEl.textContent = clip.date;
+            metaBox.appendChild(dateEl);
+          }
+
+          card.append(frame, metaBox);
+          videoGrid.appendChild(card);
+        }
+      } else {
+        videosSection.hidden = true;
+        if (heroMediaBar) heroMediaBar.hidden = true;
+      }
     }
 
     // Treatment Plan
