@@ -30,6 +30,21 @@ Pika is a ~2-year-old, 2.0 kg stray ginger female cat who showed up in the build
 - ![Pika when she showed up in the building in Bengaluru](./media/pika-found.jpg) | When found in the building (Dec 24)
 - ![Digital lateral pelvic X-ray of Pika at Vetic Hospital, Domlur](./media/pika-xray.jpg) | Pelvic X-ray at Vetic Domlur (Dec 24)
 
+## Videos
+
+| Date | Title | Notes | Video | Poster |
+| --- | --- | --- | --- | --- |
+| 2026-12-24 | Vet explaining Pika's pelvic X-ray (0:47) | Walkthrough of the hip fracture and nerve impact on the PACS monitor at Vetic Domlur | ./media/videos/vet-xray.mp4 | ./media/videos/vet-xray-poster.jpg |
+| 2026-12-24 | In recovery crate at Vetic Domlur (0:08) | Settled on soft bedding with a recovery cone after intake | ./media/videos/clinic-crate.mp4 | ./media/videos/clinic-crate-poster.jpg |
+| 2026-12-24 | When Pika first showed up (0:19) | Crouched under furniture in the building before rescue | ./media/videos/found-hiding.mp4 | ./media/videos/found-hiding-poster.jpg |
+| 2026-12-24 | Movement & feeding before clinic visit (0:14) | Showing her mobility and appetite when she arrived | ./media/videos/found-movement.mp4 | ./media/videos/found-movement-poster.jpg |
+
+<!--
+HOW TO ADD A VIDEO CLIP:
+Drop a web-ready MP4 under `media/videos/` and add a row to the table above (Poster is optional):
+| 2026-12-25 | Morning check-in (0:15) | Short caption | ./media/videos/dec25-update.mp4 | ./media/videos/dec25-poster.jpg |
+-->
+
 ## Treatment Plan
 
 - [x] **Emergency admission & diagnostics** — Admitted at Vetic Hospital, Domlur under Dr. Famida Sherin; CBC, LFT, KFT blood panels and 4 pelvic/body X-ray views completed.
