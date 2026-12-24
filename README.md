@@ -22,19 +22,19 @@ Toggle checkboxes under `## Treatment Plan`:
 - `- [~]` → **In progress**
 - `- [ ]` → **Upcoming**
 
-### 3. Add lab reports, X-rays, or invoices
-- **Lab reports & X-rays:** Drop PDFs or images into `reports/` and add rows under `## Medical Reports` in `data.md` (the section automatically appears on the page once it has at least one row):
+### 3. Add lab reports, X-rays, or invoices (organized by `YYYYMMDD`)
+- **Lab reports & X-rays:** Drop PDFs or images into `reports/YYYYMMDD/` (for example `reports/20261224/cbc.pdf`) and add rows under `## Medical Reports` in `data.md` (the section automatically appears on the page once it has at least one row):
 
 ```markdown
 | Date | Report | Notes | Link |
 | --- | --- | --- | --- |
-| 2026-12-24 | CBC & Blood Work | Vetic Hospital, Domlur | [View PDF](./reports/bloodwork-dec24.pdf) |
+| 2026-12-24 | CBC & Blood Work | Vetic Hospital, Domlur | [View PDF](./reports/20261224/cbc.pdf) |
 ```
 
-- **Cost invoices:** Drop receipt PDFs or photos into `invoices/` and append a row under `## Costs & Invoices`:
+- **Cost invoices:** Drop receipt PDFs or photos into `invoices/YYYYMMDD/` (for example `invoices/20261224/vetic-admission.pdf`) and append a row under `## Costs & Invoices`:
 
 ```markdown
-| 2026-12-25 | Extended boarding & meds — Vetic Domlur | 4500 | [Receipt](./invoices/vetic-dec25.pdf) |
+| 2026-12-25 | Extended boarding & meds — Vetic Domlur | 4500 | [Receipt](./invoices/20261225/vetic-invoice.pdf) |
 ```
 
 The running total in both the top summary and table footer recalculates automatically. Note: before uploading PDFs or receipts to a public portal, double-check whether any personal phone number or home address should be redacted.

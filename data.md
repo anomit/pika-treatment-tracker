@@ -40,11 +40,11 @@ Pika is a stray ginger female cat who showed up in the building where I recently
 ## Medical Reports
 
 <!--
-Uncomment and add rows here whenever you upload lab reports, vet notes, or X-ray files into `reports/`:
+Uncomment and add rows here whenever you upload lab reports, vet notes, or X-ray files into `reports/YYYYMMDD/`:
 | Date | Report | Notes | Link |
 | --- | --- | --- | --- |
-| 2026-12-24 | CBC & Blood Work | Initial blood panel — Vetic Domlur | [View PDF](./reports/bloodwork-dec24.pdf) |
-| 2026-12-24 | Pelvic X-Ray (DICOM / JPG) | Lateral & VD views — Vetic Domlur | [View X-ray](./reports/xray-dec24.jpg) |
+| 2026-12-24 | CBC & Blood Work | Initial blood panel — Vetic Domlur | [View PDF](./reports/20261224/bloodwork.pdf) |
+| 2026-12-24 | Pelvic X-Ray | Lateral & VD views — Vetic Domlur | [View X-ray](./reports/20261224/xray.jpg) |
 -->
 
 ## Costs & Invoices
@@ -56,9 +56,9 @@ Uncomment and add rows here whenever you upload lab reports, vet notes, or X-ray
 <!--
 HOW TO ADD AN EXPENSE:
 Add a new row right below the last table row above:
-| 2026-12-25 | Extended boarding & medication — Vetic Domlur | 4500 | [Receipt](./invoices/vetic-dec25.pdf) |
+| 2026-12-25 | Extended boarding & medication — Vetic Domlur | 4500 | [Receipt](./invoices/20261225/vetic-invoice.pdf) |
 
-- Save invoice PDFs or receipt photos inside the `invoices/` folder and link them as `./invoices/your-file.pdf`.
+- Save invoice PDFs or receipt photos inside `invoices/YYYYMMDD/` (for example `invoices/20261224/vetic-admission.pdf`) and link them with a relative path.
 - If you don't have the receipt uploaded yet, put `Pending` in the Link column.
 - The running total is calculated automatically from the Amount column.
 -->
