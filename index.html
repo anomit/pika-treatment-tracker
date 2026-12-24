@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pika Rescue — Community Treatment Portal</title>
+  <meta name="description" content="Current status, treatment plan, costs & invoices, and chronological updates for Pika, a rescued stray ginger cat receiving care at Vetic Hospital, Domlur, Bengaluru.">
+  <meta property="og:title" content="Pika Rescue">
+  <meta property="og:description" content="Treatment tracker, transparent costs & invoices, and recovery updates for Pika at Vetic Hospital, Domlur, Bengaluru.">
+  <meta property="og:image" content="/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23c2622d'/%3E%3Cpath d='M20 42c0-7 5-12 12-12s12 5 12 12c0 3-2 6-5 6H25c-3 0-5-3-5-6zm-4-14a5 5 0 1 1 8-6 5 5 0 0 1-8 6zm10-7a5 5 0 1 1 9-4 5 5 0 0 1-9 4zm13 0a5 5 0 1 1 9 4 5 5 0 0 1-9-4zm9 7a5 5 0 1 1 8-6 5 5 0 0 1-8 6z' fill='%23faf8f5'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-dot" id="topbar-dot" aria-hidden="true"></span>
+        <span class="brand-name" id="topbar-title">Pika Rescue</span>
+      </a>
+      <nav class="topnav" aria-label="Page sections">
+        <a href="#status">Status</a>
+        <a href="#treatment">Plan</a>
+        <a href="#costs">Costs</a>
+        <a href="#updates">Updates</a>
+        <a href="#help">Help</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero" aria-labelledby="cat-name">
+      <div class="status-row">
+        <span class="status-pill" id="status-pill">
+          <span class="status-indicator" aria-hidden="true"></span>
+          <span id="status-text">Loading status…</span>
+        </span>
+        <span class="updated-meta" id="updated-meta"></span>
+      </div>
+
+      <h1 id="cat-name">Pika</h1>
+      <p class="subtitle" id="cat-subtitle">Stray ginger tabby in emergency care · Bengaluru</p>
+
+      <div class="facts-grid" id="facts-grid" aria-label="Quick facts"></div>
+
+      <div class="photo-strip" id="photo-strip" aria-label="Photos of Pika"></div>
+    </section>
+
+    <div id="load-error" class="error-banner" role="alert" hidden></div>
+
+    <section class="section" id="status" aria-labelledby="heading-status">
+      <div class="section-head">
+        <h2 id="heading-status">Current Status</h2>
+      </div>
+      <div class="card prose" id="status-content">
+        <p class="muted">Loading current status…</p>
+      </div>
+    </section>
+
+    <section class="section" id="treatment" aria-labelledby="heading-treatment">
+      <div class="section-head">
+        <h2 id="heading-treatment">Treatment Plan</h2>
+        <span class="section-meta" id="treatment-summary"></span>
+      </div>
+      <div class="card">
+        <ul class="plan-list" id="treatment-list"></ul>
+      </div>
+    </section>
+
+    <section class="section" id="reports" aria-labelledby="heading-reports" hidden>
+      <div class="section-head">
+        <h2 id="heading-reports">Medical Reports &amp; X-Rays</h2>
+        <span class="section-meta" id="reports-count"></span>
+      </div>
+      <div class="card">
+        <ul class="reports-list" id="reports-list"></ul>
+      </div>
+    </section>
+
+    <section class="section" id="costs" aria-labelledby="heading-costs">
+      <div class="section-head">
+        <h2 id="heading-costs">Costs &amp; Invoices</h2>
+        <span class="total-badge" id="costs-total-badge"></span>
+      </div>
+      <div class="card table-card">
+        <table class="costs-table" id="costs-table">
+          <thead>
+            <tr>
+              <th scope="col">Date</th>
+              <th scope="col">Description</th>
+              <th scope="col" class="num">Amount</th>
+              <th scope="col" class="link-col">Link</th>
+            </tr>
+          </thead>
+          <tbody id="costs-tbody"></tbody>
+          <tfoot id="costs-tfoot"></tfoot>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" id="updates" aria-labelledby="heading-updates">
+      <div class="section-head">
+        <h2 id="heading-updates">Updates Log</h2>
+        <button type="button" class="order-toggle" id="updates-order-btn" hidden>
+          Newest first
+        </button>
+      </div>
+      <ol class="timeline" id="updates-list"></ol>
+    </section>
+
+    <section class="section" id="help" aria-labelledby="heading-help">
+      <div class="help-card">
+        <h2 id="heading-help">How to Help</h2>
+        <div class="prose" id="help-content"></div>
+        <div class="help-actions" id="help-actions"></div>
+      </div>
+    </section>
+
+    <noscript>
+      <section class="section">
+        <div class="card prose">
+          <h2>JavaScript is disabled</h2>
+          <p>All rescue status, treatment details, invoices, and updates live in plain Markdown in <a href="./data.md">data.md</a>.</p>
+        </div>
+      </section>
+    </noscript>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-note">
+        Maintained by <a id="footer-caretaker" href="https://x.com/anomit" target="_blank" rel="noopener noreferrer">Anomit (@anomit)</a>
+        <span aria-hidden="true">·</span>
+        <a href="./data.md">View raw Markdown</a>
+      </p>
+      <button type="button" class="copy-link-btn" id="copy-link-btn">Copy portal link</button>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Photo preview">
+    <div class="lightbox-inner">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close photo">Close</button>
+      <img id="lightbox-img" alt="">
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </dialog>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
