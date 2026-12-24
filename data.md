@@ -25,7 +25,7 @@ Pika is a stray ginger female cat who showed up in the building where I recently
 
 ## Photos
 
-- ![Pika resting with a recovery cone at Vetic Hospital, Domlur](./media/pika-clinic.jpg) | In care at Vetic Domlur (Dec 24)
+- ![Pika resting with a recovery cone and IV cannula at Vetic Hospital, Domlur](./media/pika-clinic.jpg) | Latest photo at Vetic Domlur (Dec 24)
 - ![Pika when she showed up in the building in Bengaluru](./media/pika-found.jpg) | When found in the building (Dec 24)
 - ![Pelvic X-ray of Pika at Vetic Hospital, Domlur](./media/pika-xray.jpg) | Pelvic X-ray at Vetic Domlur (Dec 24)
 
@@ -36,6 +36,16 @@ Pika is a stray ginger female cat who showed up in the building where I recently
 - [ ] **Neurological & orthopedic surgery assessment** — Review nerve recovery outlook and finalize the surgical plan for the fractured hip.
 - [ ] **Hip fracture surgery & recovery** — Proceed with surgery and post-operative inpatient monitoring once cleared by the vets.
 - [ ] **Medical foster & adoption** — Move Pika to a safe indoor foster or adoptive home in Bengaluru once she is stable for discharge.
+
+## Medical Reports
+
+<!--
+Uncomment and add rows here whenever you upload lab reports, vet notes, or X-ray files into `reports/`:
+| Date | Report | Notes | Link |
+| --- | --- | --- | --- |
+| 2026-12-24 | CBC & Blood Work | Initial blood panel — Vetic Domlur | [View PDF](./reports/bloodwork-dec24.pdf) |
+| 2026-12-24 | Pelvic X-Ray (DICOM / JPG) | Lateral & VD views — Vetic Domlur | [View X-ray](./reports/xray-dec24.jpg) |
+-->
 
 ## Costs & Invoices
 

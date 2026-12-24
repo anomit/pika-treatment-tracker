@@ -492,9 +492,16 @@
         const thumbWrap = document.createElement("div");
         thumbWrap.className = "photo-thumb-wrap";
         const img = document.createElement("img");
+        const applyFocalPoint = () => {
+          if (img.naturalHeight > img.naturalWidth * 1.2) {
+            img.style.objectPosition = "center 32%";
+          }
+        };
+        img.addEventListener("load", applyFocalPoint);
         img.src = photo.src;
         img.alt = photo.alt;
         img.loading = "lazy";
+        if (img.complete && img.naturalWidth > 0) applyFocalPoint();
         thumbWrap.appendChild(img);
 
         const cap = document.createElement("figcaption");
@@ -550,6 +557,58 @@
         if (activeCount) parts.push(`${activeCount} active`);
         if (todoCount) parts.push(`${todoCount} upcoming`);
         planSummary.textContent = parts.join(" · ");
+      }
+    }
+
+    // Medical Reports (shown automatically once rows are added in data.md)
+    const reportRows = parseCostsTable(
+      sections["medical reports"] || sections["medical reports & x-rays"] || sections["reports"]
+    );
+    const reportsSection = document.getElementById("reports");
+    const reportsList = document.getElementById("reports-list");
+    const reportsCount = document.getElementById("reports-count");
+    if (reportsSection && reportsList) {
+      reportsList.textContent = "";
+      if (reportRows.length > 0) {
+        reportsSection.hidden = false;
+        if (reportsCount) {
+          reportsCount.textContent = `${reportRows.length} ${reportRows.length === 1 ? "file" : "files"}`;
+        }
+        for (const row of reportRows) {
+          const li = document.createElement("li");
+          li.className = "report-item";
+
+          const main = document.createElement("div");
+          main.className = "report-main";
+
+          const head = document.createElement("div");
+          if (row.date) {
+            const dateEl = document.createElement("span");
+            dateEl.className = "report-date";
+            dateEl.textContent = row.date;
+            head.appendChild(dateEl);
+          }
+          const titleEl = document.createElement("span");
+          titleEl.className = "report-title";
+          titleEl.appendChild(renderInline(row.description));
+          head.appendChild(titleEl);
+          main.appendChild(head);
+
+          if (row.amountRaw && row.amountRaw !== "-" && row.amountRaw !== "—") {
+            const notesEl = document.createElement("p");
+            notesEl.className = "report-notes";
+            notesEl.appendChild(renderInline(row.amountRaw));
+            main.appendChild(notesEl);
+          }
+
+          const actionWrap = document.createElement("div");
+          actionWrap.appendChild(renderCostLinkCell(row.linkRaw));
+
+          li.append(main, actionWrap);
+          reportsList.appendChild(li);
+        }
+      } else {
+        reportsSection.hidden = true;
       }
     }
 
