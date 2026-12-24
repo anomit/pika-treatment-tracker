@@ -565,12 +565,14 @@
       sections["medical reports"] || sections["medical reports & x-rays"] || sections["reports"]
     );
     const reportsSection = document.getElementById("reports");
+    const reportsNavLink = document.getElementById("nav-reports");
     const reportsList = document.getElementById("reports-list");
     const reportsCount = document.getElementById("reports-count");
     if (reportsSection && reportsList) {
       reportsList.textContent = "";
       if (reportRows.length > 0) {
         reportsSection.hidden = false;
+        if (reportsNavLink) reportsNavLink.hidden = false;
         if (reportsCount) {
           reportsCount.textContent = `${reportRows.length} ${reportRows.length === 1 ? "file" : "files"}`;
         }
@@ -609,6 +611,7 @@
         }
       } else {
         reportsSection.hidden = true;
+        if (reportsNavLink) reportsNavLink.hidden = true;
       }
     }
 
