@@ -455,10 +455,16 @@
       updatedMeta.textContent = `Updated ${meta.last_updated}`;
     }
 
-    // Parse costs first so total can show in the quick-facts grid too
+    // Parse costs & community contributions first so totals can show in the quick-facts grid too
     const costRows = parseCostsTable(sections["costs & invoices"] || sections["costs"]);
     const totalAmount = costRows.reduce((sum, row) => sum + (row.amount ?? 0), 0);
     const totalFormatted = formatCurrency(totalAmount, symbol, currency);
+
+    const contributionRows = parseCostsTable(
+      sections["community contributions"] || sections["contributions"]
+    );
+    const contributionsTotal = contributionRows.reduce((sum, row) => sum + (row.amount ?? 0), 0);
+    const contributionsFormatted = formatCurrency(contributionsTotal, symbol, currency);
 
     // Quick facts
     const factsGrid = document.getElementById("facts-grid");
@@ -470,7 +476,13 @@
         { label: "Spent So Far", value: totalFormatted, tabular: true },
       ];
 
-      if (meta.raised) {
+      if (contributionRows.length > 0 && contributionsTotal > 0) {
+        facts.push({
+          label: "Community Support",
+          value: contributionsFormatted,
+          tabular: true,
+        });
+      } else if (meta.raised) {
         const raisedNum = parseAmount(meta.raised);
         if (raisedNum !== null) {
           facts.push({
@@ -783,6 +795,67 @@
 
         footTr.append(labelTd, totalTd, spacerTd);
         tfoot.appendChild(footTr);
+      }
+    }
+
+    // Community Contributions table (shown automatically once rows are added in data.md)
+    const contributionsSection = document.getElementById("contributions");
+    const contributionsBadge = document.getElementById("contributions-total-badge");
+    const contributionsTbody = document.getElementById("contributions-tbody");
+    const contributionsTfoot = document.getElementById("contributions-tfoot");
+    if (contributionsSection && contributionsTbody && contributionsTfoot) {
+      contributionsTbody.textContent = "";
+      contributionsTfoot.textContent = "";
+
+      if (contributionRows.length > 0) {
+        contributionsSection.hidden = false;
+        if (contributionsBadge) {
+          contributionsBadge.textContent = `${contributionsFormatted} received`;
+        }
+
+        for (const row of contributionRows) {
+          const tr = document.createElement("tr");
+
+          const tdDate = document.createElement("td");
+          tdDate.className = "date-cell";
+          tdDate.dataset.col = "date";
+          tdDate.textContent = row.date;
+
+          const tdDesc = document.createElement("td");
+          tdDesc.dataset.col = "description";
+          tdDesc.appendChild(renderInline(row.description));
+
+          const tdAmount = document.createElement("td");
+          tdAmount.className = "num";
+          tdAmount.dataset.col = "amount";
+          tdAmount.textContent =
+            row.amount !== null ? formatCurrency(row.amount, symbol, currency) : row.amountRaw;
+
+          const tdLink = document.createElement("td");
+          tdLink.className = "link-col";
+          tdLink.dataset.col = "link";
+          tdLink.appendChild(renderCostLinkCell(row.linkRaw));
+
+          tr.append(tdDate, tdDesc, tdAmount, tdLink);
+          contributionsTbody.appendChild(tr);
+        }
+
+        const footTr = document.createElement("tr");
+        const labelTd = document.createElement("td");
+        labelTd.colSpan = 2;
+        labelTd.textContent = `Total received (${contributionRows.length} ${contributionRows.length === 1 ? "contribution" : "contributions"})`;
+
+        const totalTd = document.createElement("td");
+        totalTd.className = "num";
+        totalTd.textContent = contributionsFormatted;
+
+        const spacerTd = document.createElement("td");
+        spacerTd.className = "tfoot-spacer";
+
+        footTr.append(labelTd, totalTd, spacerTd);
+        contributionsTfoot.appendChild(footTr);
+      } else {
+        contributionsSection.hidden = true;
       }
     }
 

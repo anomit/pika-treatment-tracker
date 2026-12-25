@@ -11,7 +11,7 @@ caretaker_url: https://x.com/anomit
 x_post_url: https://x.com/anomit/status/2136132541182837159
 currency: INR
 currency_symbol: ₹
-last_updated: 2026-12-25 · 09:32 IST
+last_updated: 2026-12-25 · 10:02 IST
 ---
 
 ## Current Status
@@ -21,7 +21,7 @@ Pika is a ~2-year-old, 2.0 kg stray ginger female cat who showed up in the build
 - **Dec 25 morning progress:** Pika is **active and eating** — after initial hand-feeding, she began eating wet food straight from her bowl. IV fluids, antibiotics, and anti-inflammatory medicines were started last night, and now that she is eating, the doctors can transition her to oral medications accordingly.
 - **Today's medical plan (Dec 25):** An enema is scheduled to clear retained stool, the **orthopedic surgeon's opinion** is expected today to decide fracture management and surgical correction, and a **repeat CBC is planned for this evening** to track improvement in her infection markers.
 - **Injuries & baseline findings:** Fractured hip, nerve damage affecting bladder and bowel control, and inflamed mammary glands from a recent delivery (her litter most likely did not survive). Dec 24 bloodwork showed elevated WBC (`30.9 × 10⁹/L`, indicating infection/inflammation) with liver and kidney values largely fine with slight variations.
-- **Covered so far:** ₹15,000 paid upfront for boarding, diagnostics, and initial treatment at Vetic Hospital, Domlur through **Dec 25, 2026** (₹7,057 itemized on Order Summary #1; remaining ₹7,943 held as clinic wallet advance pending itemized settlement).
+- **Costs & community support:** ₹15,000 paid upfront for boarding, diagnostics, and initial treatment at Vetic Hospital, Domlur through **Dec 25, 2026** (₹7,057 itemized on Order Summary #1; remaining ₹7,943 held as clinic wallet advance). **₹3,000** received so far in community support (thank you, **Nimisha**!).
 
 ## Photos
 
@@ -88,6 +88,18 @@ Add a new row right below the last table row above:
 - The running total is calculated automatically from the Amount column.
 -->
 
+## Community Contributions
+
+| Date | Contributor & Notes | Amount | Link |
+| --- | --- | --- | --- |
+| 2026-12-25 | **Nimisha** — Community contribution toward Pika's treatment & care (UPI) | 3000 | [Receipt](./contributions/20261225/nimisha-3000.jpg) |
+
+<!--
+HOW TO ADD A CONTRIBUTION:
+Add a new row right below the last table row above (redact personal details/UPI IDs on receipts before uploading):
+| 2026-12-25 | **Supporter Name** — Contribution toward surgery | 10000 | [Receipt](./contributions/20261225/receipt.jpg) |
+-->
+
 ## Updates Log
 
 ### 2026-12-25 · 09:32 IST — Morning clinic update: Pika is active & eating
@@ -97,6 +109,7 @@ Shared the overnight and morning progress report from Vetic Domlur on [X (@anomi
 - **Condition & appetite:** Pika is active and eating — started with hand-feeding and moved to eating wet food straight from her bowl (see the new Dec 25 clip in the Video Gallery).
 - **Overnight treatment:** IV fluids, antibiotics, and anti-inflammatory medicines were started last night for her elevated WBC count; liver and kidney markers are fine with slight variations. Because she is eating, the doctors can transition her to oral medicines accordingly.
 - **Planned for today (Dec 25):** An enema will be done to help clear retained stool, we are awaiting the surgeon's opinion on fracture management and surgical correction, and a repeat CBC may be done this evening to check infection improvement.
+- **Community support:** Thank you to **Nimisha** for contributing **₹3,000** toward Pika's treatment (logged in Community Contributions above).
 
 ![Pika alert in recovery on Dec 25 morning at Vetic Domlur](./media/pika-dec25.jpg)
 

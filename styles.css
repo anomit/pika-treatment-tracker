@@ -216,7 +216,7 @@ h1 {
 /* Quick facts */
 .facts-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
   gap: 0.75rem;
   margin-top: 1.35rem;
 }
@@ -427,6 +427,12 @@ h2 {
   border: 1px solid var(--accent-border);
   padding: 0.2rem 0.65rem;
   border-radius: 999px;
+}
+
+.total-badge.sage-badge {
+  color: var(--sage);
+  background: var(--sage-soft);
+  border-color: var(--sage-border);
 }
 
 .card {
