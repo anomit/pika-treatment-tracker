@@ -37,7 +37,13 @@ Toggle checkboxes under `## Treatment Plan`:
 | 2026-12-25 | Extended boarding & meds — Vetic Domlur | 4500 | [Receipt](./invoices/20261225/vetic-invoice.pdf) |
 ```
 
-The running total in both the top summary and table footer recalculates automatically. Note: before uploading PDFs or receipts to a public portal, double-check whether any personal phone number or home address should be redacted.
+- **Community contributions:** Drop redacted payment receipts into `contributions/YYYYMMDD/` and append a row under `## Community Contributions`:
+
+```markdown
+| 2026-12-25 | **Nimisha** — Contribution toward treatment (UPI) | 3000 | [Receipt](./contributions/20261225/nimisha-3000.jpg) |
+```
+
+Both running totals (Spent So Far and Community Support) recalculate automatically in the top summary and table footers. Note: before uploading PDFs or receipts to a public portal, double-check that personal phone numbers, UPI IDs, or home addresses are redacted.
 
 ### 4. Add video clips
 Drop a web-ready `.mp4` into `media/videos/` (optionally with a `.jpg` poster thumbnail) and add a row under `## Videos` in `data.md`:

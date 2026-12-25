@@ -2,7 +2,7 @@
 name: Pika
 title: Pika Rescue
 subtitle: Stray ginger tabby (~2 yrs, 2.0 kg, Female) · Bengaluru
-status: Hospitalized — Ongoing Care
+status: Hospitalized — Active & Eating
 status_tone: urgent
 hospital: Vetic Hospital, Domlur, Bengaluru
 boarding_until: 2026-12-25
@@ -11,22 +11,21 @@ caretaker_url: https://x.com/anomit
 x_post_url: https://x.com/anomit/status/2136132541182837159
 currency: INR
 currency_symbol: ₹
-last_updated: 2026-12-24 · 23:15 IST
+last_updated: 2026-12-25 · 10:02 IST
 ---
 
 ## Current Status
 
 Pika is a ~2-year-old, 2.0 kg stray ginger female cat who showed up in the building where I recently moved in Bengaluru. She is admitted under **Dr. Famida Sherin** at **Vetic Hospital, Domlur** (`Patient ID: BWC7H`) for stabilization, diagnostics, and supportive care.
 
-- **Injuries & diagnosis:** Fractured hip and nerve damage leaving her unable to pass urine or stool on her own (X-rays confirm pelvic trauma and stool backed up in the colon).
-- **Recent delivery:** According to the vet, she delivered recently and her litter most likely has not survived; her mammary glands are inflamed because she has not been nursing.
-- **Dec 24 bloodwork summary:** CBC shows elevated WBC (`30.9 × 10⁹/L`, ref `5–14.1`) and granulocytes/eosinophils consistent with acute inflammation/trauma; LFT shows elevated AST (`170 U/L`) and ALP (`69 U/L`) with normal ALT, protein, albumin, and bilirubin; KFT shows no kidney impairment (BUN `16.7`, Creatinine `0.71`, Phosphorus `4.5`).
-- **Covered so far:** ₹15,000 paid upfront for boarding, diagnostics, and initial treatment at Vetic Hospital, Domlur through **Dec 25, 2026** (₹7,057 itemized on Order Summary #1; remaining ₹7,943 held as clinic wallet advance pending itemized settlement).
-- **Support needed:** Community help to carry her ongoing hospitalization, treatment, surgery, and eventual foster or adoption forward.
+- **Dec 25 morning progress:** Pika is **active and eating** — after initial hand-feeding, she began eating wet food straight from her bowl. IV fluids, antibiotics, and anti-inflammatory medicines were started last night, and now that she is eating, the doctors can transition her to oral medications accordingly.
+- **Today's medical plan (Dec 25):** An enema is scheduled to clear retained stool, the **orthopedic surgeon's opinion** is expected today to decide fracture management and surgical correction, and a **repeat CBC is planned for this evening** to track improvement in her infection markers.
+- **Injuries & baseline findings:** Fractured hip, nerve damage affecting bladder and bowel control, and inflamed mammary glands from a recent delivery (her litter most likely did not survive). Dec 24 bloodwork showed elevated WBC (`30.9 × 10⁹/L`, indicating infection/inflammation) with liver and kidney values largely fine with slight variations.
+- **Costs & community support:** ₹15,000 paid upfront for boarding, diagnostics, and initial treatment at Vetic Hospital, Domlur through **Dec 25, 2026** (₹7,057 itemized on Order Summary #1; remaining ₹7,943 held as clinic wallet advance). **₹3,000** received so far in community support (thank you, **Nimisha**!).
 
 ## Photos
 
-- ![Pika resting with a recovery cone and IV cannula at Vetic Hospital, Domlur](./media/pika-clinic.jpg) | Latest photo at Vetic Domlur (Dec 24)
+- ![Pika resting with a recovery cone and IV cannula at Vetic Hospital, Domlur](./media/pika-clinic.jpg) | In care at Vetic Domlur (Dec 24)
 - ![Pika when she showed up in the building in Bengaluru](./media/pika-found.jpg) | When found in the building (Dec 24)
 - ![Digital lateral pelvic X-ray of Pika at Vetic Hospital, Domlur](./media/pika-xray.jpg) | Pelvic X-ray at Vetic Domlur (Dec 24)
 
@@ -34,6 +33,7 @@ Pika is a ~2-year-old, 2.0 kg stray ginger female cat who showed up in the build
 
 | Date | Title | Notes | Video | Poster |
 | --- | --- | --- | --- | --- |
+| 2026-12-25 | Pika active & eating at Vetic Domlur (1:10) | Started with hand-feeding and moved to eating wet food directly from her bowl — positive step toward oral meds | ./media/videos/dec25-feeding.mp4 | ./media/videos/dec25-feeding-poster.jpg |
 | 2026-12-24 | Vet explaining Pika's pelvic X-ray (0:47) | Walkthrough of the hip fracture and nerve impact on the PACS monitor at Vetic Domlur | ./media/videos/vet-xray.mp4 | ./media/videos/vet-xray-poster.jpg |
 | 2026-12-24 | In recovery crate at Vetic Domlur (0:08) | Settled on soft bedding with a recovery cone after intake | ./media/videos/clinic-crate.mp4 | ./media/videos/clinic-crate-poster.jpg |
 | 2026-12-24 | When Pika first showed up (0:19) | Crouched under furniture in the building before rescue | ./media/videos/found-hiding.mp4 | ./media/videos/found-hiding-poster.jpg |
@@ -48,9 +48,9 @@ Drop a web-ready MP4 under `media/videos/` and add a row to the table above (Pos
 ## Treatment Plan
 
 - [x] **Emergency admission & diagnostics** — Admitted at Vetic Hospital, Domlur under Dr. Famida Sherin; CBC, LFT, KFT blood panels and 4 pelvic/body X-ray views completed.
-- [~] **Inpatient stabilization & supportive care** — >12h hospitalization, nursing care, pain and inflammation management for inflamed mammary glands, and assisted bladder/bowel care for nerve damage (covered through Dec 25).
-- [ ] **Neurological & orthopedic surgery assessment** — Review nerve recovery outlook and finalize the surgical plan for the fractured hip.
-- [ ] **Hip fracture surgery & recovery** — Proceed with surgery and post-operative inpatient monitoring once cleared by the vets.
+- [~] **Inpatient stabilization, antibiotics & enema (Dec 24–25)** — IV fluids, antibiotics, and anti-inflammatory medicines started Dec 24 night; Pika is active and eating (enabling shift to oral meds). Enema scheduled and repeat CBC planned for Dec 25 evening to monitor WBC/infection drop.
+- [~] **Surgeon's opinion & fracture management plan (Dec 25)** — Awaiting the surgeon's opinion today to finalize fracture management and surgical correction.
+- [ ] **Hip fracture surgery & post-op recovery** — Proceed with surgical correction and post-operative inpatient monitoring once cleared by the veterinary team.
 - [ ] **Medical foster & adoption** — Move Pika to a safe indoor foster or adoptive home in Bengaluru once she is stable for discharge.
 
 ## Medical Reports
@@ -88,7 +88,30 @@ Add a new row right below the last table row above:
 - The running total is calculated automatically from the Amount column.
 -->
 
+## Community Contributions
+
+| Date | Contributor & Notes | Amount | Link |
+| --- | --- | --- | --- |
+| 2026-12-25 | **Nimisha** — Community contribution toward Pika's treatment & care (UPI) | 3000 | [Receipt](./contributions/20261225/nimisha-3000.jpg) |
+
+<!--
+HOW TO ADD A CONTRIBUTION:
+Add a new row right below the last table row above (redact personal details/UPI IDs on receipts before uploading):
+| 2026-12-25 | **Supporter Name** — Contribution toward surgery | 10000 | [Receipt](./contributions/20261225/receipt.jpg) |
+-->
+
 ## Updates Log
+
+### 2026-12-25 · 09:32 IST — Morning clinic update: Pika is active & eating
+
+Shared the overnight and morning progress report from Vetic Domlur on [X (@anomit)](https://x.com/anomit/status/2136311583660011817). Huge thanks to everyone who has reached out with support, likes, and reposts.
+
+- **Condition & appetite:** Pika is active and eating — started with hand-feeding and moved to eating wet food straight from her bowl (see the new Dec 25 clip in the Video Gallery).
+- **Overnight treatment:** IV fluids, antibiotics, and anti-inflammatory medicines were started last night for her elevated WBC count; liver and kidney markers are fine with slight variations. Because she is eating, the doctors can transition her to oral medicines accordingly.
+- **Planned for today (Dec 25):** An enema will be done to help clear retained stool, we are awaiting the surgeon's opinion on fracture management and surgical correction, and a repeat CBC may be done this evening to check infection improvement.
+- **Community support:** Thank you to **Nimisha** for contributing **₹3,000** toward Pika's treatment (logged in Community Contributions above).
+
+![Pika alert in recovery on Dec 25 morning at Vetic Domlur](./media/pika-dec25.jpg)
 
 ### 2026-12-24 · 23:15 IST — Lab reports, digital X-rays & first Vetic invoice uploaded
 
@@ -108,17 +131,17 @@ Paid **₹15,000** for her boarding, tests, and treatment through tomorrow (**De
 HOW TO ADD AN UPDATE:
 Add a new `###` block at the top of this section (newest first):
 
-### 2026-12-25 · 11:30 IST — Morning update from Vetic
+### 2026-12-25 · 18:30 IST — Evening check-in & repeat CBC
 
 Write a short update here. You can include bullet points or a new photo like:
-![Pika eating breakfast](./media/pika-dec25.jpg)
+![Pika resting](./media/pika-dec25-evening.jpg)
 -->
 
 ## How to Help
 
-If you are part of a Bengaluru cat rescue group, can contribute toward her veterinary and surgery bills, or can help with medical foster/adoption leads, please reach out:
+If you are part of a Bengaluru cat rescue group, can help with veterinary/surgery care, or know an experienced medical foster who can help once she is cleared for discharge, please reach out:
 
 - **Direct contact:** Message [@anomit on X](https://x.com/anomit)
-- **Original thread & 4 videos:** [View rescue thread on X](https://x.com/anomit/status/2136132541182837159)
+- **Original thread & updates:** [View rescue thread on X](https://x.com/anomit/status/2136132541182837159)
 - **Clinic:** Vetic Hospital, Domlur, Bengaluru (`546, Ground Floor, Amarjyothi Layout, Domlur 560071`)
 <!-- Add UPI / direct hospital payment details here whenever you're ready to share them publicly. -->
