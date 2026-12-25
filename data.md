@@ -11,7 +11,7 @@ caretaker_url: https://x.com/anomit
 x_post_url: https://x.com/anomit/status/2136132541182837159
 currency: INR
 currency_symbol: ₹
-last_updated: 2026-12-25 · 11:04 IST
+last_updated: 2026-12-25 · 11:12 IST
 ---
 
 ## Current Status
@@ -21,7 +21,7 @@ Pika is a ~2-year-old, 2.0 kg stray ginger female cat who showed up in the build
 - **Dec 25 morning progress:** Pika is **active and eating** — after initial hand-feeding, she began eating wet food straight from her bowl. IV fluids, antibiotics, and anti-inflammatory medicines were started last night, and now that she is eating, the doctors can transition her to oral medications accordingly.
 - **Today's medical plan (Dec 25):** An enema is scheduled to clear retained stool, the **orthopedic surgeon's opinion** is expected today to decide fracture management and surgical correction, and a **repeat CBC is planned for this evening** to track improvement in her infection markers.
 - **Injuries & baseline findings:** Fractured hip, nerve damage affecting bladder and bowel control, and inflamed mammary glands from a recent delivery (her litter most likely did not survive). Dec 24 bloodwork showed elevated WBC (`30.9 × 10⁹/L`, indicating infection/inflammation) with liver and kidney values largely fine with slight variations.
-- **Costs & community support:** ₹15,000 paid upfront for boarding, diagnostics, and treatment at Vetic Hospital, Domlur through **Dec 25, 2026** (₹7,057 itemized on Dec 24 Order Summary #1 + ₹2,826 on Dec 25 Order Summary #2 = ₹9,883 itemized so far; remaining ₹5,117 held as clinic wallet advance). **₹6,000** received so far in community support (thank you, **Nimisha** and **Anuja**!).
+- **Costs & community support:** ₹15,000 paid upfront for boarding, diagnostics, and treatment at Vetic Hospital, Domlur through **Dec 25, 2026** (₹7,057 itemized on Dec 24 Order Summary #1 + ₹2,826 on Dec 25 Order Summary #2 = ₹9,883 itemized so far; remaining ₹5,117 held as clinic wallet advance). **₹36,000** received so far in community support (thank you to **Nimisha**, **Anuja**, and **anon dear friend**!).
 
 ## Photos
 
@@ -95,6 +95,7 @@ Add a new row right below the last table row above:
 | --- | --- | --- | --- |
 | 2026-12-25 | **Nimisha** — Community contribution toward Pika's treatment & care (UPI) | 3000 | [Receipt](./contributions/20261225/nimisha-3000.jpg) |
 | 2026-12-25 | **Anuja** — Community contribution toward Pika's treatment & care (UPI) | 3000 | [Receipt](./contributions/20261225/anuja-3000.jpg) |
+| 2026-12-25 | **anon dear friend** | 30000 | [Receipt](./contributions/20261225/anon-dear-friend-30000.jpg) |
 
 <!--
 HOW TO ADD A CONTRIBUTION:
@@ -104,9 +105,9 @@ Add a new row right below the last table row above (redact personal details/UPI 
 
 ## Updates Log
 
-### 2026-12-25 · 11:04 IST — Community support update (₹6,000 received)
+### 2026-12-25 · 11:12 IST — Community support update (₹36,000 received)
 
-Thank you to **Anuja** for contributing **₹3,000** toward Pika's treatment and care — logged with receipt under Community Contributions above (`₹6,000` total received so far alongside **Nimisha's** `₹3,000` contribution).
+Thank you to **Anuja** (`₹3,000`) and **anon dear friend** (`₹30,000`) for contributing toward Pika's treatment — bringing total community support to **₹36,000** alongside **Nimisha's** `₹3,000` contribution (all logged with redacted receipts under Community Contributions above).
 
 ### 2026-12-25 · 10:46 IST — Dec 25 IV & feeding invoice uploaded (₹2,826)
 
