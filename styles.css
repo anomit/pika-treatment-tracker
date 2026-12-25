@@ -767,13 +767,17 @@ h2 {
   border-radius: var(--radius-sm);
   border: 1px solid var(--border);
   overflow: hidden;
-  max-height: 360px;
+  background: var(--surface-soft);
+  display: flex;
+  justify-content: center;
 }
 
 .update-photo img {
-  width: 100%;
+  width: auto;
+  max-width: 100%;
+  max-height: 420px;
   height: auto;
-  object-fit: cover;
+  object-fit: contain;
 }
 
 /* How to help */
