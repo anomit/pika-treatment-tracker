@@ -11,7 +11,7 @@ caretaker_url: https://x.com/anomit
 x_post_url: https://x.com/anomit/status/2136132541182837159
 currency: INR
 currency_symbol: ₹
-last_updated: 2026-12-25 · 10:02 IST
+last_updated: 2026-12-25 · 10:46 IST
 ---
 
 ## Current Status
@@ -21,7 +21,7 @@ Pika is a ~2-year-old, 2.0 kg stray ginger female cat who showed up in the build
 - **Dec 25 morning progress:** Pika is **active and eating** — after initial hand-feeding, she began eating wet food straight from her bowl. IV fluids, antibiotics, and anti-inflammatory medicines were started last night, and now that she is eating, the doctors can transition her to oral medications accordingly.
 - **Today's medical plan (Dec 25):** An enema is scheduled to clear retained stool, the **orthopedic surgeon's opinion** is expected today to decide fracture management and surgical correction, and a **repeat CBC is planned for this evening** to track improvement in her infection markers.
 - **Injuries & baseline findings:** Fractured hip, nerve damage affecting bladder and bowel control, and inflamed mammary glands from a recent delivery (her litter most likely did not survive). Dec 24 bloodwork showed elevated WBC (`30.9 × 10⁹/L`, indicating infection/inflammation) with liver and kidney values largely fine with slight variations.
-- **Costs & community support:** ₹15,000 paid upfront for boarding, diagnostics, and initial treatment at Vetic Hospital, Domlur through **Dec 25, 2026** (₹7,057 itemized on Order Summary #1; remaining ₹7,943 held as clinic wallet advance). **₹3,000** received so far in community support (thank you, **Nimisha**!).
+- **Costs & community support:** ₹15,000 paid upfront for boarding, diagnostics, and treatment at Vetic Hospital, Domlur through **Dec 25, 2026** (₹7,057 itemized on Dec 24 Order Summary #1 + ₹2,826 on Dec 25 Order Summary #2 = ₹9,883 itemized so far; remaining ₹5,117 held as clinic wallet advance). **₹3,000** received so far in community support (thank you, **Nimisha**!).
 
 ## Photos
 
@@ -76,7 +76,8 @@ Save PDFs or images under `reports/YYYYMMDD/` and add a row to the table above:
 | Date | Description | Amount | Link |
 | --- | --- | --- | --- |
 | 2026-12-24 | Vetic Hospital Domlur — Diagnostics (2× X-ray, CBC, LFT, KFT), >12h hospitalization, nursing care, hygiene pad & At Home Care membership (saved ₹1,492.95 in discounts; ₹5,958 wallet + ₹1,099 payment link) | 7057 | [Order Summary PDF](./invoices/20261224/order-summary.pdf) |
-| 2026-12-24 | Remaining Vetic Hospital wallet advance / upfront deposit for boarding & ongoing treatment through Dec 25 (part of ₹15,000 paid upfront; final itemized bill pending) | 7943 | [X post](https://x.com/anomit/status/2136132541182837159) |
+| 2026-12-25 | Vetic Hospital Domlur — IV & feeding care (`Dr. Mummadi Prudhvi Charan`): IV cannula, IV infusion w/ burette set, Amoxicillin-Sulbactam, Meloxicam, Pantoprazole & 2× Whiskas Adult Tuna wet food (saved ₹699 in discounts; paid via clinic wallet) | 2826 | [Order Summary PDF](./invoices/20261225/order-summary.pdf) |
+| 2026-12-24 | Remaining Vetic Hospital wallet advance / upfront deposit for ongoing boarding & treatment through Dec 25 (₹15,000 paid upfront minus ₹9,883 itemized across Dec 24 & Dec 25 invoices) | 5117 | [X post](https://x.com/anomit/status/2136132541182837159) |
 
 <!--
 HOW TO ADD AN EXPENSE:
@@ -101,6 +102,14 @@ Add a new row right below the last table row above (redact personal details/UPI 
 -->
 
 ## Updates Log
+
+### 2026-12-25 · 10:46 IST — Dec 25 IV & feeding invoice uploaded (₹2,826)
+
+Uploaded today's itemized [Order Summary PDF](./invoices/20261225/order-summary.pdf) from **Vetic Hospital, Domlur** (`Dr. Mummadi Prudhvi Charan`):
+
+- **Treatment & IV care:** IV cannula placement (`₹367.20`), IV infusion up to 500 ml with burette set (`₹1,055.20`), Amoxicillin-Sulbactam antibiotic injection (`₹631.20`), Meloxicam anti-inflammatory (`₹367.20`), and Pantoprazole (`₹319.20`) — 20% membership discount applied.
+- **Feeding:** 2× Whiskas Adult Tuna in Jelly 80g pouches (`₹86.00`, 14% discount applied).
+- **Wallet settlement:** Total `₹2,826` (`₹699` saved in discounts) settled directly from the existing Vetic clinic wallet advance, leaving `₹5,117` in remaining wallet balance out of the `₹15,000` upfront deposit.
 
 ### 2026-12-25 · 09:32 IST — Morning clinic update: Pika is active & eating
 
