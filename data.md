@@ -2,26 +2,26 @@
 name: Pika
 title: Pika Rescue
 subtitle: Stray ginger tabby (~2 yrs, 2.0 kg, Female) · Bengaluru
-status: Hospitalized — Active & Eating
+status: Hospitalized — Active & Improving
 status_tone: urgent
 hospital: Vetic Hospital, Domlur, Bengaluru
-boarding_until: 2026-12-25
+boarding_until: 2026-12-26
 caretaker: Anomit (@anomit)
 caretaker_url: https://x.com/anomit
 x_post_url: https://x.com/anomit/status/2136132541182837159
 currency: INR
 currency_symbol: ₹
-last_updated: 2026-12-25 · 11:19 IST
+last_updated: 2026-12-26 · 00:33 IST
 ---
 
 ## Current Status
 
 Pika is a ~2-year-old, 2.0 kg stray ginger female cat who showed up in the building where I recently moved in Bengaluru. She is admitted under **Dr. Famida Sherin** at **Vetic Hospital, Domlur** (`Patient ID: BWC7H`) for stabilization, diagnostics, and supportive care.
 
-- **Dec 25 morning progress:** Pika is **active and eating** — after initial hand-feeding, she began eating wet food straight from her bowl. IV fluids, antibiotics, and anti-inflammatory medicines were started last night, and now that she is eating, the doctors can transition her to oral medications accordingly.
-- **Today's medical plan (Dec 25):** An enema is scheduled to clear retained stool, the **orthopedic surgeon's opinion** is expected today to decide fracture management and surgical correction, and a **repeat CBC is planned for this evening** to track improvement in her infection markers.
-- **Injuries & baseline findings:** Fractured hip, nerve damage affecting bladder and bowel control, and inflamed mammary glands from a recent delivery (her litter most likely did not survive). Dec 24 bloodwork showed elevated WBC (`30.9 × 10⁹/L`, indicating infection/inflammation) with liver and kidney values largely fine with slight variations.
-- **Costs & community support:** ₹15,000 paid upfront for boarding, diagnostics, and treatment at Vetic Hospital, Domlur through **Dec 25, 2026** (₹7,057 itemized on Dec 24 Order Summary #1 + ₹2,826 on Dec 25 Order Summary #2 = ₹9,883 itemized so far; remaining ₹5,117 held as clinic wallet advance). **₹37,000** received so far in community support (thank you to **Nimisha**, **Anuja**, **anon dear friend**, and **Devasish**!).
+- **Dec 25 evening repeat CBC (encouraging drop):** On `LAB251226-DOM-4207` (collected 8:40 PM, published 11:45 PM IST), **WBC fell ~35% from `30.9` to `20.2 × 10⁹/L`** (ref `5–14.1`), **Granulocytes nearly halved (`23.5 → 12.8`)**, and **Eosinophils normalized (`12.2% → 2.3%`)**. Haemoglobin (`17.7`) and HCT (`49%`) are normal; Platelets dipped slightly (`322 → 196`, ref `211–621`) and will be monitored.
+- **Dec 25 treatment & appetite:** Pika stayed active and ate wet food on her own. She received her **enema**, continued IV fluids, Amoxicillin-Sulbactam, Meloxicam, and Pantoprazole, and was started on **Nerve Support (L-Sametine syrup)**, **Lactulose** for bowel motility, and **Fiprofort Plus** topical parasite care.
+- **Injuries & surgical planning:** Fractured hip, nerve damage affecting bladder and bowel control, and post-delivery mammary inflammation (her litter most likely did not survive). Finalizing fracture management and surgical correction timeline as infection markers continue to come down.
+- **Costs & community support:** **₹15,591** itemized across Vetic Hospital, Domlur invoices for Dec 24 (`₹7,057`) and Dec 25 (`₹8,534`, saving `₹3,002.35` combined in membership discounts). **₹37,000** received in community support (thank you to **Nimisha**, **Anuja**, **anon dear friend**, and **Devasish**!).
 
 ## Photos
 
@@ -47,9 +47,9 @@ Drop a web-ready MP4 under `media/videos/` and add a row to the table above (Pos
 
 ## Treatment Plan
 
-- [x] **Emergency admission & diagnostics** — Admitted at Vetic Hospital, Domlur under Dr. Famida Sherin; CBC, LFT, KFT blood panels and 4 pelvic/body X-ray views completed.
-- [~] **Inpatient stabilization, antibiotics & enema (Dec 24–25)** — IV fluids, antibiotics, and anti-inflammatory medicines started Dec 24 night; Pika is active and eating (enabling shift to oral meds). Enema scheduled and repeat CBC planned for Dec 25 evening to monitor WBC/infection drop.
-- [~] **Surgeon's opinion & fracture management plan (Dec 25)** — Awaiting the surgeon's opinion today to finalize fracture management and surgical correction.
+- [x] **Emergency admission & diagnostics (Dec 24)** — Admitted at Vetic Hospital, Domlur under Dr. Famida Sherin; baseline CBC, LFT, KFT blood panels and 4 pelvic/body X-ray views completed.
+- [x] **Initial stabilization, enema & Dec 25 repeat CBC** — IV fluids, Amoxicillin-Sulbactam, Meloxicam, Pantoprazole, enema, and nerve/bowel support (`L-Sametine`, `Lactulose`) administered; Pika is active & eating and WBC fell `30.9 → 20.2 × 10⁹/L`.
+- [~] **Ongoing infection clearance & surgical plan** — Continuing inpatient stabilization and finalizing orthopedic fracture management and surgical correction timeline.
 - [ ] **Hip fracture surgery & post-op recovery** — Proceed with surgical correction and post-operative inpatient monitoring once cleared by the veterinary team.
 - [ ] **Medical foster & adoption** — Move Pika to a safe indoor foster or adoptive home in Bengaluru once she is stable for discharge.
 
@@ -57,6 +57,7 @@ Drop a web-ready MP4 under `media/videos/` and add a row to the table above (Pos
 
 | Date | Report | Notes | Link |
 | --- | --- | --- | --- |
+| 2026-12-25 | Repeat Complete Blood Count (CBC) — `LAB251226-DOM-4207` | WBC dropped `30.9 → 20.2` (ref `5–14.1`), Granulocytes `23.5 → 12.8`, Eosinophils normalized (`2.3%`); Hb `17.7` & HCT `49%` normal; Platelets `196` (slightly low, ref `211–621`) | [CBC PDF](./reports/20261225/lab-cbc-4207.pdf) |
 | 2026-12-24 | Complete Blood Count (CBC) — `LAB241226-DOM-2712` | High WBC (`30.9`, ref `5–14.1`), Granulocytes (`23.5`), Eosinophils (`12.2%`); normal Hb (`12.2`) & Platelets (`322`) | [CBC PDF](./reports/20261224/lab-cbc-2712.pdf) |
 | 2026-12-24 | Liver Function Test (LFT) — `LAB241226-DOM-2711` | Elevated AST (`170`, ref `18–51`) & ALP (`69`, ref `0–45`); ALT (`71`), Protein (`6.3`), Albumin (`3.0`), Bilirubin (`0.4`) normal | [LFT PDF](./reports/20261224/lab-lft-2711.pdf) |
 | 2026-12-24 | Kidney Function Test (KFT) — `LAB241226-DOM-2710` | No renal elevation; BUN (`16.7`), Creatinine (`0.71`), Calcium (`8.7`), Phosphorus (`4.5`, normal) | [KFT PDF](./reports/20261224/lab-kft-2710.pdf) |
@@ -68,7 +69,7 @@ Drop a web-ready MP4 under `media/videos/` and add a row to the table above (Pos
 <!--
 HOW TO ADD A REPORT:
 Save PDFs or images under `reports/YYYYMMDD/` and add a row to the table above:
-| 2026-12-25 | Follow-up Blood Panel | Brief key findings — Vetic Domlur | [View PDF](./reports/20261225/report.pdf) |
+| 2026-12-26 | Follow-up Blood Panel | Brief key findings — Vetic Domlur | [View PDF](./reports/20261226/report.pdf) |
 -->
 
 ## Costs & Invoices
@@ -76,13 +77,12 @@ Save PDFs or images under `reports/YYYYMMDD/` and add a row to the table above:
 | Date | Description | Amount | Link |
 | --- | --- | --- | --- |
 | 2026-12-24 | Vetic Hospital Domlur — Diagnostics (2× X-ray, CBC, LFT, KFT), >12h hospitalization, nursing care, hygiene pad & At Home Care membership (saved ₹1,492.95 in discounts; ₹5,958 wallet + ₹1,099 payment link) | 7057 | [Order Summary PDF](./invoices/20261224/order-summary.pdf) |
-| 2026-12-25 | Vetic Hospital Domlur — IV & feeding care (`Dr. Mummadi Prudhvi Charan`): IV cannula, IV infusion w/ burette set, Amoxicillin-Sulbactam, Meloxicam, Pantoprazole & 2× Whiskas Adult Tuna wet food (saved ₹699 in discounts; paid via clinic wallet) | 2826 | [Order Summary PDF](./invoices/20261225/order-summary.pdf) |
-| 2026-12-24 | Remaining Vetic Hospital wallet advance / upfront deposit for ongoing boarding & treatment through Dec 25 (₹15,000 paid upfront minus ₹9,883 itemized across Dec 24 & Dec 25 invoices) | 5117 | [X post](https://x.com/anomit/status/2136132541182837159) |
+| 2026-12-25 | Vetic Hospital Domlur — Full Dec 25 Order Summary (`Dr. Famida Sherin`; supersedes earlier ₹2,826 morning summary): >12h hospitalization, nursing care, enema, repeat CBC, 2× Amoxicillin-Sulbactam, 2× IV infusions, IV cannula, Meloxicam, Pantoprazole, `L-Sametine` nerve support syrup, `Lactulose`, `Fiprofort Plus`, hygiene pad & wet food (saved ₹1,509.40 in discounts; paid via clinic wallet) | 8534 | [Order Summary PDF](./invoices/20261225/order-summary-2.pdf) |
 
 <!--
 HOW TO ADD AN EXPENSE:
 Add a new row right below the last table row above:
-| 2026-12-25 | Extended boarding & medication — Vetic Domlur | 4500 | [Receipt](./invoices/20261225/vetic-invoice.pdf) |
+| 2026-12-26 | Extended boarding & medication — Vetic Domlur | 4500 | [Receipt](./invoices/20261226/vetic-invoice.pdf) |
 
 - Save invoice PDFs or receipt photos inside `invoices/YYYYMMDD/` and link them with a relative path.
 - If you don't have the receipt uploaded yet, put `Pending` in the Link column.
@@ -101,10 +101,17 @@ Add a new row right below the last table row above:
 <!--
 HOW TO ADD A CONTRIBUTION:
 Add a new row right below the last table row above (redact personal details/UPI IDs on receipts before uploading):
-| 2026-12-25 | **Supporter Name** — Contribution toward surgery | 10000 | [Receipt](./contributions/20261225/receipt.jpg) |
+| 2026-12-26 | **Supporter Name** — Contribution toward surgery | 10000 | [Receipt](./contributions/20261226/receipt.jpg) |
 -->
 
 ## Updates Log
+
+### 2026-12-25 · 23:45 IST — Repeat CBC shows strong WBC drop (30.9 → 20.2) & full Dec 25 invoice uploaded
+
+Uploaded Pika's evening repeat CBC (`LAB251226-DOM-4207`) and cumulative Dec 25 bill from **Vetic Hospital, Domlur** (`Dr. Famida Sherin`):
+
+- **Repeat CBC ([PDF](./reports/20261225/lab-cbc-4207.pdf), collected 8:40 PM):** **WBC dropped ~35% from `30.9` to `20.2 × 10⁹/L`** (ref `5–14.1`), **Granulocytes fell from `23.5` to `12.8`** (nearly back within `3.3–12`), and **Eosinophils normalized (`12.2% → 2.3%`)**. Haemoglobin (`17.7`) and HCT (`49%`) are normal; Platelets dipped slightly (`322 → 196`, ref `211–621`) and will be watched.
+- **Full Dec 25 Invoice ([Order Summary PDF](./invoices/20261225/order-summary-2.pdf), `₹8,534`):** Cumulative daily summary covering all 4 invoices for Dec 25 (`₹1,509.40` saved in membership discounts; paid via Vetic wallet). Includes the earlier `₹2,826` morning IV/feeding items plus `>12h` hospitalization (`₹1,424.05`), enema (`₹679.20`), repeat CBC (`₹799.20`), second Amoxicillin-Sulbactam & IV infusion (`₹1,438.40`), nursing care (`₹399`), hygiene pad (`₹59`), `L-Sametine` nerve support syrup (`₹400`), `Lactulose` (`₹270`), `Fiprofort Plus` (`₹196.88`), and wet food (`₹43.75` + `₹86`). Total itemized Vetic spend across Dec 24–25 is now **`₹15,591`** (`₹14,492` wallet + `₹1,099` payment link).
 
 ### 2026-12-25 · 11:19 IST — Community support update (₹37,000 received)
 
@@ -112,11 +119,11 @@ Thank you to **Anuja** (`₹3,000`), **anon dear friend** (`₹30,000`), and **D
 
 ### 2026-12-25 · 10:46 IST — Dec 25 IV & feeding invoice uploaded (₹2,826)
 
-Uploaded today's itemized [Order Summary PDF](./invoices/20261225/order-summary.pdf) from **Vetic Hospital, Domlur** (`Dr. Mummadi Prudhvi Charan`):
+Uploaded the morning itemized [Order Summary PDF](./invoices/20261225/order-summary.pdf) from **Vetic Hospital, Domlur** (`Dr. Mummadi Prudhvi Charan`) — later rolled into the cumulative full-day Dec 25 Order Summary (`₹8,534`) above:
 
 - **Treatment & IV care:** IV cannula placement (`₹367.20`), IV infusion up to 500 ml with burette set (`₹1,055.20`), Amoxicillin-Sulbactam antibiotic injection (`₹631.20`), Meloxicam anti-inflammatory (`₹367.20`), and Pantoprazole (`₹319.20`) — 20% membership discount applied.
 - **Feeding:** 2× Whiskas Adult Tuna in Jelly 80g pouches (`₹86.00`, 14% discount applied).
-- **Wallet settlement:** Total `₹2,826` (`₹699` saved in discounts) settled directly from the existing Vetic clinic wallet advance, leaving `₹5,117` in remaining wallet balance out of the `₹15,000` upfront deposit.
+- **Wallet settlement:** Total `₹2,826` (`₹699` saved in discounts) settled directly from the Vetic clinic wallet.
 
 ### 2026-12-25 · 09:32 IST — Morning clinic update: Pika is active & eating
 
@@ -147,10 +154,10 @@ Paid **₹15,000** for her boarding, tests, and treatment through tomorrow (**De
 HOW TO ADD AN UPDATE:
 Add a new `###` block at the top of this section (newest first):
 
-### 2026-12-25 · 18:30 IST — Evening check-in & repeat CBC
+### 2026-12-26 · 11:30 IST — Morning update & surgeon's plan
 
 Write a short update here. You can include bullet points or a new photo like:
-![Pika resting](./media/pika-dec25-evening.jpg)
+![Pika resting](./media/pika-dec26.jpg)
 -->
 
 ## How to Help
