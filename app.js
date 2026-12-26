@@ -23,6 +23,83 @@
     return /^https?:\/\//i.test(url.trim());
   }
 
+  function extractYouTubeId(rawUrl) {
+    if (!rawUrl || typeof rawUrl !== "string") return null;
+    try {
+      const parsed = new URL(rawUrl.trim());
+      const host = parsed.hostname.replace(/^www\./i, "").toLowerCase();
+      let id = "";
+      if (host === "youtu.be") {
+        id = parsed.pathname.replace(/^\/+/, "").split("/")[0];
+      } else if (host === "youtube.com" || host === "m.youtube.com") {
+        if (parsed.pathname === "/watch") {
+          id = parsed.searchParams.get("v") || "";
+        } else if (parsed.pathname.startsWith("/embed/") || parsed.pathname.startsWith("/shorts/")) {
+          id = parsed.pathname.split("/")[2] || "";
+        }
+      }
+      return /^[A-Za-z0-9_-]{11}$/.test(id) ? id : null;
+    } catch {
+      return null;
+    }
+  }
+
+  function isValidUpiId(raw) {
+    return typeof raw === "string" && /^[a-zA-Z0-9._-]+@[a-zA-Z0-9]+$/.test(raw.trim());
+  }
+
+  function buildUpiPayUrl(upiId, name, note) {
+    if (!isValidUpiId(upiId)) return null;
+    const params = new URLSearchParams({
+      pa: upiId.trim(),
+      pn: (name || "Pika Rescue").trim(),
+      tn: (note || "Pika Surgery & Treatment").trim(),
+      cu: "INR",
+    });
+    return `upi://pay?${params.toString()}`;
+  }
+
+  function bindCopyButton(btn, getText, defaultLabel, copiedLabel) {
+    if (!btn) return;
+    let resetTimer = null;
+    btn.addEventListener("click", async () => {
+      const value = typeof getText === "function" ? getText() : getText;
+      let copied = false;
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(value);
+          copied = true;
+        }
+      } catch {
+        copied = false;
+      }
+
+      if (!copied) {
+        const input = document.createElement("textarea");
+        input.value = value;
+        input.setAttribute("readonly", "");
+        input.style.position = "fixed";
+        input.style.opacity = "0";
+        document.body.appendChild(input);
+        input.select();
+        try {
+          copied = document.execCommand("copy");
+        } catch {
+          copied = false;
+        }
+        document.body.removeChild(input);
+      }
+
+      btn.textContent = copied ? copiedLabel : value;
+      btn.classList.toggle("is-copied", copied);
+      if (resetTimer) window.clearTimeout(resetTimer);
+      resetTimer = window.setTimeout(() => {
+        btn.textContent = defaultLabel;
+        btn.classList.remove("is-copied");
+      }, 2600);
+    });
+  }
+
   function createSafeLink(label, href, className) {
     if (!isSafeUrl(href)) {
       return document.createTextNode(label);
@@ -382,47 +459,60 @@
     };
   }
 
+  function setupQrDialog(meta) {
+    const dialog = document.getElementById("qr-dialog");
+    const imgEl = document.getElementById("qr-dialog-img");
+    const nameEl = document.getElementById("qr-dialog-name");
+    const upiEl = document.getElementById("qr-dialog-upi");
+    const copyBtn = document.getElementById("qr-dialog-copy");
+    const appLink = document.getElementById("qr-dialog-app");
+    const closeBtn = document.getElementById("qr-dialog-close");
+
+    if (!dialog || !imgEl || !upiEl || !closeBtn) return () => {};
+    const upiId = isValidUpiId(meta.upi_id) ? meta.upi_id.trim() : "";
+    const qrSrc = meta.upi_qr && isSafeUrl(meta.upi_qr) ? meta.upi_qr.trim() : "";
+    if (!upiId || !qrSrc) return () => {};
+
+    imgEl.src = qrSrc;
+    imgEl.alt = `UPI QR code for ${upiId}`;
+    if (nameEl) {
+      nameEl.textContent = meta.upi_name ? `Payee: ${meta.upi_name}` : "";
+    }
+    upiEl.textContent = upiId;
+    bindCopyButton(copyBtn, upiId, "Copy UPI ID", "Copied ✓");
+
+    const upiPayUrl = buildUpiPayUrl(upiId, meta.upi_name, "Pika Surgery & Treatment");
+    if (appLink && upiPayUrl) {
+      appLink.href = upiPayUrl;
+      appLink.hidden = false;
+    }
+
+    const close = () => {
+      if (dialog.open) dialog.close();
+    };
+    closeBtn.addEventListener("click", close);
+    dialog.addEventListener("click", (event) => {
+      if (event.target === dialog) close();
+    });
+
+    return () => {
+      if (typeof dialog.showModal === "function") {
+        dialog.showModal();
+      } else {
+        const helpEl = document.getElementById("help");
+        if (helpEl) helpEl.scrollIntoView({ behavior: "smooth" });
+      }
+    };
+  }
+
   function setupCopyLink() {
     const btn = document.getElementById("copy-link-btn");
-    if (!btn) return;
-    let resetTimer = null;
-
-    btn.addEventListener("click", async () => {
-      const url = window.location.href.split("#")[0];
-      let copied = false;
-      try {
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          await navigator.clipboard.writeText(url);
-          copied = true;
-        }
-      } catch {
-        copied = false;
-      }
-
-      if (!copied) {
-        const input = document.createElement("textarea");
-        input.value = url;
-        input.setAttribute("readonly", "");
-        input.style.position = "fixed";
-        input.style.opacity = "0";
-        document.body.appendChild(input);
-        input.select();
-        try {
-          copied = document.execCommand("copy");
-        } catch {
-          copied = false;
-        }
-        document.body.removeChild(input);
-      }
-
-      btn.textContent = copied ? "Link copied!" : "Copy URL from address bar";
-      btn.classList.toggle("is-copied", copied);
-      if (resetTimer) window.clearTimeout(resetTimer);
-      resetTimer = window.setTimeout(() => {
-        btn.textContent = "Copy portal link";
-        btn.classList.remove("is-copied");
-      }, 2600);
-    });
+    bindCopyButton(
+      btn,
+      () => window.location.href.split("#")[0],
+      "Copy portal link",
+      "Link copied!"
+    );
   }
 
   function renderApp(doc) {
@@ -472,8 +562,11 @@
       factsGrid.textContent = "";
       const facts = [
         { label: "Hospital", value: meta.hospital || "Not specified" },
-        { label: "Boarding Paid Until", value: meta.boarding_until || "Ongoing" },
-        { label: "Spent So Far", value: totalFormatted, tabular: true },
+        {
+          label: meta.boarding_label || "Boarding Paid Until",
+          value: meta.boarding_until || "Ongoing",
+        },
+        { label: "Paid to Clinics", value: totalFormatted, tabular: true },
       ];
 
       if (contributionRows.length > 0 && contributionsTotal > 0) {
@@ -504,6 +597,192 @@
         val.textContent = fact.value;
         box.append(label, val);
         factsGrid.appendChild(box);
+      }
+    }
+
+    // UPI QR dialog & topnav CTA
+    const openQrDialog = setupQrDialog(meta);
+    const validUpiId = isValidUpiId(meta.upi_id) ? meta.upi_id.trim() : "";
+    const navDonate = document.getElementById("nav-donate");
+    if (navDonate && validUpiId) {
+      navDonate.hidden = false;
+    }
+
+    // High-contrast Surgery Funding Milestone Card
+    const fundingCard = document.getElementById("funding-card");
+    const remainingClinicDue = parseAmount(meta.funding_goal_extra) || 0;
+    const totalFundingGoal = totalAmount + remainingClinicDue;
+    if (fundingCard) {
+      fundingCard.textContent = "";
+      if (remainingClinicDue > 0 && totalFundingGoal > 0) {
+        fundingCard.hidden = false;
+        const shortfall = Math.max(0, totalFundingGoal - contributionsTotal);
+        const pct = Math.min(100, Math.round((contributionsTotal / totalFundingGoal) * 100));
+
+        const topRow = document.createElement("div");
+        topRow.className = "funding-top";
+
+        const eyebrow = document.createElement("span");
+        eyebrow.className = "funding-eyebrow";
+        eyebrow.textContent = "Surgery & Care Funding Milestone";
+        topRow.appendChild(eyebrow);
+
+        const deadlineParts = [];
+        if (meta.surgery_date) deadlineParts.push(`Surgery ${meta.surgery_date}`);
+        if (meta.funding_deadline) deadlineParts.push(`Clear by ${meta.funding_deadline}`);
+        if (deadlineParts.length) {
+          const badge = document.createElement("span");
+          badge.className = "funding-deadline";
+          const dot = document.createElement("span");
+          dot.className = "funding-deadline-dot";
+          dot.setAttribute("aria-hidden", "true");
+          badge.append(dot, document.createTextNode(deadlineParts.join(" · ")));
+          topRow.appendChild(badge);
+        }
+
+        const headlineRow = document.createElement("div");
+        headlineRow.className = "funding-headline-row";
+
+        const shortfallEl = document.createElement("p");
+        shortfallEl.className = "funding-shortfall";
+        if (shortfall > 0) {
+          shortfallEl.textContent = formatCurrency(shortfall, symbol, currency);
+          const sub = document.createElement("span");
+          sub.className = "funding-shortfall-sub";
+          sub.textContent = "remaining to cover surgery & 7-day care";
+          shortfallEl.appendChild(sub);
+        } else {
+          shortfallEl.textContent = "Milestone reached";
+          const sub = document.createElement("span");
+          sub.className = "funding-shortfall-sub";
+          sub.textContent = "Thank you for covering Pika's surgery & care";
+          shortfallEl.appendChild(sub);
+        }
+
+        const pctPill = document.createElement("span");
+        pctPill.className = "funding-pct-pill";
+        pctPill.textContent = `${pct}% funded`;
+        headlineRow.append(shortfallEl, pctPill);
+
+        const barWrap = document.createElement("div");
+        barWrap.className = "funding-bar-wrap";
+
+        const track = document.createElement("div");
+        track.className = "funding-bar-track";
+        track.setAttribute("role", "progressbar");
+        track.setAttribute("aria-label", "Surgery funding progress");
+        track.setAttribute("aria-valuemin", "0");
+        track.setAttribute("aria-valuemax", "100");
+        track.setAttribute("aria-valuenow", String(pct));
+
+        const fill = document.createElement("div");
+        fill.className = "funding-bar-fill";
+        fill.style.width = `${pct}%`;
+        track.appendChild(fill);
+
+        const barCap = document.createElement("p");
+        barCap.className = "funding-bar-caption";
+        const leftSpan = document.createElement("span");
+        const raisedStrong = document.createElement("strong");
+        raisedStrong.textContent = contributionsFormatted;
+        leftSpan.append(
+          raisedStrong,
+          document.createTextNode(
+            ` raised (${contributionRows.length} ${contributionRows.length === 1 ? "contribution" : "contributions"})`
+          )
+        );
+        const rightSpan = document.createElement("span");
+        const goalStrong = document.createElement("strong");
+        goalStrong.textContent = formatCurrency(totalFundingGoal, symbol, currency);
+        rightSpan.append(document.createTextNode("Total goal: "), goalStrong);
+        barCap.append(leftSpan, rightSpan);
+
+        barWrap.append(track, barCap);
+
+        const statsRow = document.createElement("div");
+        statsRow.className = "funding-stats";
+
+        const statDefs = [
+          {
+            label: "Community Raised",
+            val: contributionsFormatted,
+            cls: "is-raised",
+            sub: `${contributionRows.length} verified receipts`,
+          },
+          {
+            label: "Paid to Clinics",
+            val: totalFormatted,
+            cls: "",
+            sub: "Vetic + Dr Paws advance",
+          },
+          {
+            label: "Due to Dr Paws",
+            val: formatCurrency(remainingClinicDue, symbol, currency),
+            cls: "is-due",
+            sub: meta.funding_deadline ? `By ${meta.funding_deadline}` : "Before surgery",
+          },
+        ];
+
+        for (const s of statDefs) {
+          const cell = document.createElement("div");
+          cell.className = "funding-stat";
+          const l = document.createElement("span");
+          l.className = "funding-stat-label";
+          l.textContent = s.label;
+          const v = document.createElement("span");
+          v.className = s.cls ? `funding-stat-val ${s.cls}` : "funding-stat-val";
+          v.textContent = s.val;
+          const sub = document.createElement("span");
+          sub.className = "funding-stat-sub";
+          sub.textContent = s.sub;
+          cell.append(l, v, sub);
+          statsRow.appendChild(cell);
+        }
+
+        fundingCard.append(topRow, headlineRow, barWrap, statsRow);
+
+        if (meta.funding_note) {
+          const noteEl = document.createElement("p");
+          noteEl.className = "funding-note";
+          noteEl.appendChild(renderInline(meta.funding_note));
+          fundingCard.appendChild(noteEl);
+        }
+
+        const actions = document.createElement("div");
+        actions.className = "funding-actions";
+
+        if (validUpiId) {
+          const copyUpiBtn = document.createElement("button");
+          copyUpiBtn.type = "button";
+          copyUpiBtn.className = "btn-funding-primary";
+          const labelDefault = `Copy UPI · ${validUpiId}`;
+          copyUpiBtn.textContent = labelDefault;
+          bindCopyButton(copyUpiBtn, validUpiId, labelDefault, `Copied ${validUpiId} ✓`);
+          actions.appendChild(copyUpiBtn);
+
+          if (meta.upi_qr && isSafeUrl(meta.upi_qr)) {
+            const qrBtn = document.createElement("button");
+            qrBtn.type = "button";
+            qrBtn.className = "btn-funding-ghost";
+            qrBtn.textContent = "Scan UPI QR";
+            qrBtn.addEventListener("click", openQrDialog);
+            actions.appendChild(qrBtn);
+          }
+        }
+
+        if (meta.featured_video_url && extractYouTubeId(meta.featured_video_url)) {
+          const watchLink = document.createElement("a");
+          watchLink.className = "btn-funding-link";
+          watchLink.href = "#videos";
+          watchLink.textContent = "Watch surgeon's explanation ↓";
+          actions.appendChild(watchLink);
+        }
+
+        if (actions.childNodes.length) {
+          fundingCard.appendChild(actions);
+        }
+      } else {
+        fundingCard.hidden = true;
       }
     }
 
@@ -554,7 +833,9 @@
       renderProseInto(statusContent, sections["current status"]);
     }
 
-    // Video Gallery
+    // Video Gallery (featured YouTube surgeon explainer + local clinic clips)
+    const featuredYtId = extractYouTubeId(meta.featured_video_url);
+    const featuredWrap = document.getElementById("featured-video-wrap");
     const videos = parseVideosTable(sections["videos"] || sections["video gallery"]);
     const videosSection = document.getElementById("videos");
     const videoGrid = document.getElementById("video-grid");
@@ -562,16 +843,73 @@
     const heroMediaBar = document.getElementById("hero-media-bar");
     const videosJumpLink = document.getElementById("videos-jump-link");
 
+    if (featuredWrap) {
+      featuredWrap.textContent = "";
+      if (featuredYtId) {
+        featuredWrap.hidden = false;
+        const card = document.createElement("article");
+        card.className = "featured-video-card";
+
+        const head = document.createElement("div");
+        head.className = "featured-video-head";
+        const eye = document.createElement("span");
+        eye.className = "featured-video-eyebrow";
+        eye.textContent = "Orthopedic Surgeon Explainer";
+        const ext = createSafeLink(
+          "Watch on YouTube ↗",
+          meta.featured_video_url,
+          "featured-video-ext"
+        );
+        head.append(eye, ext);
+
+        const frame = document.createElement("div");
+        frame.className = "featured-video-frame";
+        const iframe = document.createElement("iframe");
+        iframe.src = `https://www.youtube-nocookie.com/embed/${featuredYtId}`;
+        iframe.title = meta.featured_video_title || "Surgeon explanation video";
+        iframe.loading = "lazy";
+        iframe.allow =
+          "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+        iframe.referrerPolicy = "strict-origin-when-cross-origin";
+        iframe.allowFullscreen = true;
+        frame.appendChild(iframe);
+
+        const metaBox = document.createElement("div");
+        metaBox.className = "featured-video-meta";
+        const titleEl = document.createElement("p");
+        titleEl.className = "featured-video-title";
+        titleEl.textContent = meta.featured_video_title || "Orthopedic Surgeon Explanation";
+        metaBox.appendChild(titleEl);
+
+        if (meta.featured_video_notes) {
+          const notesEl = document.createElement("p");
+          notesEl.className = "featured-video-notes";
+          notesEl.appendChild(renderInline(meta.featured_video_notes));
+          metaBox.appendChild(notesEl);
+        }
+
+        card.append(head, frame, metaBox);
+        featuredWrap.appendChild(card);
+      } else {
+        featuredWrap.hidden = true;
+      }
+    }
+
     if (videosSection && videoGrid) {
       videoGrid.textContent = "";
-      if (videos.length > 0) {
+      if (videos.length > 0 || featuredYtId) {
         videosSection.hidden = false;
         if (heroMediaBar) heroMediaBar.hidden = false;
         if (videosJumpLink) {
-          videosJumpLink.textContent = `Watch ${videos.length} rescue & vet ${videos.length === 1 ? "clip" : "clips"} ↓`;
+          videosJumpLink.textContent = featuredYtId
+            ? `Watch surgeon's explanation & ${videos.length} clinic ${videos.length === 1 ? "clip" : "clips"} ↓`
+            : `Watch ${videos.length} rescue & vet ${videos.length === 1 ? "clip" : "clips"} ↓`;
         }
         if (videosCount) {
-          videosCount.textContent = `${videos.length} ${videos.length === 1 ? "clip" : "clips"}`;
+          const totalVids = videos.length + (featuredYtId ? 1 : 0);
+          videosCount.textContent = featuredYtId
+            ? `1 surgeon explainer · ${videos.length} clinic clips`
+            : `${totalVids} ${totalVids === 1 ? "clip" : "clips"}`;
         }
 
         const videoElements = [];
@@ -798,6 +1136,42 @@
       }
     }
 
+    // Pending clinic treatment estimate callout directly beneath paid invoices
+    const estimateCallout = document.getElementById("estimate-callout");
+    if (estimateCallout) {
+      estimateCallout.textContent = "";
+      if (remainingClinicDue > 0 && meta.estimate_summary) {
+        estimateCallout.hidden = false;
+        const main = document.createElement("div");
+        main.className = "estimate-callout-main";
+
+        const titleEl = document.createElement("p");
+        titleEl.className = "estimate-callout-title";
+        titleEl.textContent =
+          meta.estimate_title ||
+          `Remaining Estimate Due: ${formatCurrency(remainingClinicDue, symbol, currency)}`;
+        main.appendChild(titleEl);
+
+        const descEl = document.createElement("p");
+        descEl.className = "estimate-callout-desc";
+        descEl.appendChild(renderInline(meta.estimate_summary));
+        main.appendChild(descEl);
+
+        estimateCallout.appendChild(main);
+
+        if (meta.estimate_pdf && isSafeUrl(meta.estimate_pdf)) {
+          const actions = document.createElement("div");
+          actions.className = "estimate-callout-actions";
+          actions.appendChild(
+            createSafeLink("Treatment Estimate PDF ↗", meta.estimate_pdf, "btn btn-secondary btn-sm")
+          );
+          estimateCallout.appendChild(actions);
+        }
+      } else {
+        estimateCallout.hidden = true;
+      }
+    }
+
     // Community Contributions table (shown automatically once rows are added in data.md)
     const contributionsSection = document.getElementById("contributions");
     const contributionsBadge = document.getElementById("contributions-total-badge");
@@ -915,6 +1289,76 @@
       renderProseInto(helpContent, sections["how to help"]);
     }
 
+    const upiDonateCard = document.getElementById("upi-donate-card");
+    if (upiDonateCard) {
+      upiDonateCard.textContent = "";
+      if (validUpiId) {
+        upiDonateCard.hidden = false;
+
+        if (meta.upi_qr && isSafeUrl(meta.upi_qr)) {
+          const qrBox = document.createElement("div");
+          qrBox.className = "upi-qr-box";
+          const qrImg = document.createElement("img");
+          qrImg.src = meta.upi_qr.trim();
+          qrImg.alt = `Scan UPI QR code to contribute to ${validUpiId}`;
+          qrImg.loading = "lazy";
+          qrBox.appendChild(qrImg);
+          upiDonateCard.appendChild(qrBox);
+        }
+
+        const details = document.createElement("div");
+
+        const eye = document.createElement("span");
+        eye.className = "upi-donate-eyebrow";
+        eye.textContent = "Direct UPI Contribution";
+
+        const heading = document.createElement("h3");
+        heading.className = "upi-donate-title";
+        heading.textContent = "Help close the surgery shortfall";
+
+        const nameLine = document.createElement("p");
+        nameLine.className = "upi-donate-name";
+        nameLine.textContent = meta.upi_name
+          ? `Payee: ${meta.upi_name} · Any amount helps toward Pika's Dec 28 surgery & 7-day care.`
+          : "Any amount helps toward Pika's Dec 28 surgery & 7-day care.";
+
+        const idRow = document.createElement("div");
+        idRow.className = "upi-id-row";
+        const codeEl = document.createElement("code");
+        codeEl.className = "upi-id-code";
+        codeEl.textContent = validUpiId;
+
+        const copyBtn = document.createElement("button");
+        copyBtn.type = "button";
+        copyBtn.className = "btn btn-primary btn-sm";
+        copyBtn.textContent = "Copy UPI ID";
+        bindCopyButton(copyBtn, validUpiId, "Copy UPI ID", "Copied ✓");
+
+        idRow.append(codeEl, copyBtn);
+
+        const linksRow = document.createElement("div");
+        linksRow.className = "upi-donate-links";
+        const upiPayUrl = buildUpiPayUrl(validUpiId, meta.upi_name, "Pika Surgery & Treatment");
+        if (upiPayUrl) {
+          const appBtn = document.createElement("a");
+          appBtn.href = upiPayUrl;
+          appBtn.className = "btn btn-secondary btn-sm";
+          appBtn.textContent = "Open in UPI App ↗";
+          linksRow.appendChild(appBtn);
+        }
+
+        const note = document.createElement("p");
+        note.className = "upi-donate-note";
+        note.textContent =
+          "Every contribution is logged transparently with a redacted receipt under Community Contributions above.";
+
+        details.append(eye, heading, nameLine, idRow, linksRow, note);
+        upiDonateCard.appendChild(details);
+      } else {
+        upiDonateCard.hidden = true;
+      }
+    }
+
     const helpActions = document.getElementById("help-actions");
     if (helpActions) {
       helpActions.textContent = "";
@@ -940,6 +1384,14 @@
       footerCaretaker.textContent = meta.caretaker || "Anomit (@anomit)";
       if (meta.caretaker_url && isSafeUrl(meta.caretaker_url)) {
         footerCaretaker.href = meta.caretaker_url;
+      }
+    }
+
+    if (window.location.hash) {
+      const targetId = window.location.hash.slice(1);
+      const target = document.getElementById(targetId);
+      if (target && !target.hidden) {
+        requestAnimationFrame(() => target.scrollIntoView({ behavior: "instant" }));
       }
     }
   }
