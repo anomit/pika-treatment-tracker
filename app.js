@@ -773,7 +773,7 @@
         if (meta.featured_video_url && extractYouTubeId(meta.featured_video_url)) {
           const watchLink = document.createElement("a");
           watchLink.className = "btn-funding-link";
-          watchLink.href = "#videos";
+          watchLink.href = "#explainer";
           watchLink.textContent = "Watch surgeon's explanation ↓";
           actions.appendChild(watchLink);
         }
@@ -833,8 +833,9 @@
       renderProseInto(statusContent, sections["current status"]);
     }
 
-    // Video Gallery (featured YouTube surgeon explainer + local clinic clips)
+    // Orthopedic Surgeon Explainer (directly below hero photo strip) & Clinic Video Gallery
     const featuredYtId = extractYouTubeId(meta.featured_video_url);
+    const explainerSection = document.getElementById("explainer");
     const featuredWrap = document.getElementById("featured-video-wrap");
     const videos = parseVideosTable(sections["videos"] || sections["video gallery"]);
     const videosSection = document.getElementById("videos");
@@ -846,6 +847,7 @@
     if (featuredWrap) {
       featuredWrap.textContent = "";
       if (featuredYtId) {
+        if (explainerSection) explainerSection.hidden = false;
         featuredWrap.hidden = false;
         const card = document.createElement("article");
         card.className = "featured-video-card";
@@ -891,25 +893,21 @@
         card.append(head, frame, metaBox);
         featuredWrap.appendChild(card);
       } else {
+        if (explainerSection) explainerSection.hidden = true;
         featuredWrap.hidden = true;
       }
     }
 
     if (videosSection && videoGrid) {
       videoGrid.textContent = "";
-      if (videos.length > 0 || featuredYtId) {
+      if (videos.length > 0) {
         videosSection.hidden = false;
         if (heroMediaBar) heroMediaBar.hidden = false;
         if (videosJumpLink) {
-          videosJumpLink.textContent = featuredYtId
-            ? `Watch surgeon's explanation & ${videos.length} clinic ${videos.length === 1 ? "clip" : "clips"} ↓`
-            : `Watch ${videos.length} rescue & vet ${videos.length === 1 ? "clip" : "clips"} ↓`;
+          videosJumpLink.textContent = `Watch ${videos.length} rescue & clinic ${videos.length === 1 ? "clip" : "clips"} ↓`;
         }
         if (videosCount) {
-          const totalVids = videos.length + (featuredYtId ? 1 : 0);
-          videosCount.textContent = featuredYtId
-            ? `1 surgeon explainer · ${videos.length} clinic clips`
-            : `${totalVids} ${totalVids === 1 ? "clip" : "clips"}`;
+          videosCount.textContent = `${videos.length} ${videos.length === 1 ? "clip" : "clips"}`;
         }
 
         const videoElements = [];
