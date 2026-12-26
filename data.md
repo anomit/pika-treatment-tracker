@@ -1,28 +1,43 @@
 ---
 name: Pika
 title: Pika Rescue
-subtitle: Stray ginger tabby (~2 yrs, 2.0 kg, Female) · Bengaluru
-status: Hospitalized — Active & Improving
+subtitle: Stray ginger tabby (~2 yrs, 3.4 kg, Female) · Bengaluru
+status: Pre-Op at Dr Paws HSR · Surgery Dec 28
 status_tone: urgent
-hospital: Vetic Domlur → Dr Paws, HSR (Dec 26 noon)
-boarding_until: 2026-12-26
+hospital: Dr Paws, HSR Layout, Bengaluru
+boarding_label: Surgery & Care Plan
+boarding_until: Dec 28 Surgery · 7-day care
 caretaker: Anomit (@anomit)
 caretaker_url: https://x.com/anomit
-x_post_url: https://x.com/anomit/status/2136132541182837159
+x_post_url: https://x.com/anomit/status/2136824003755139168
 currency: INR
 currency_symbol: ₹
-last_updated: 2026-12-26 · 00:36 IST
+funding_goal_extra: 31320
+surgery_date: Dec 28
+funding_deadline: Dec 30
+funding_note: Dr Paws HSR estimated **₹62,470** for sacro-iliac luxation surgery + 7 days of pre/post-op care, reduced to **₹51,320** after a 20% in-house service discount. **₹20,000** advance is paid; **₹31,320** is due before surgery or latest by **Dec 30**.
+estimate_title: Remaining Dr Paws Estimate Due: ₹31,320 (by Dec 30)
+estimate_summary: Gross 7-day surgery & inpatient care estimate is **₹62,470** (`DDNZAD`, Patient ID `CG3DBF`), reduced to **₹51,320** after Dr Paws' 20% discount on in-house services. **₹20,000** advance has been paid on Dec 26, leaving **₹31,320** to clear before surgery (Dec 28) or latest by **Dec 30**.
+estimate_pdf: ./invoices/20261226/dr-paws-treatment-estimate.pdf
+upi_id: anomit@ptaxis
+upi_name: Anomit Ghosh
+upi_qr: ./media/upi-qr.png
+featured_video_url: https://youtu.be/_oC9-rRI2Ak
+featured_video_title: Pika's Pelvic Injury & Surgery Plan — Dr. Narayanmoorthy (Dr Paws, HSR Layout)
+featured_video_notes: Full orthopedic walkthrough by **Dr. Narayanmoorthy** explaining Pika's pelvic fractures, nerve status, why she needs 2 days of stabilization, and the Dec 28 sacro-iliac luxation surgery plan.
+last_updated: 2026-12-26 · 19:54 IST
 ---
 
 ## Current Status
 
-Pika is a ~2-year-old, 2.0 kg stray ginger female cat who showed up in the building where I recently moved in Bengaluru. She has been receiving initial inpatient stabilization under **Dr. Famida Sherin** at **Vetic Hospital, Domlur** (`Patient ID: BWC7H`).
+Pika is a ~2-year-old, 3.4 kg stray ginger female cat rescued from a building in Bengaluru after severe pelvic trauma. Following two days of initial stabilization at **Vetic Hospital, Domlur** (`Patient ID: BWC7H`), she was **discharged on Dec 26** and admitted to **Dr Paws, HSR Layout** (`Patient ID: CG3DBF`) under orthopedic surgeon **Dr. Narayanmoorthy**.
 
-- **Next step (Dec 26 noon):** We are discharging Pika from Vetic Domlur by noon on **Dec 26** and transferring her to **Dr Paws, HSR Layout** for a second-opinion consultation with their resident orthopedic surgeon, followed by necessary boarding, care, and surgery planning.
-- **Encouraging Dec 25 progress:** Pika has gained a strong appetite (eating wet food eagerly on her own — see the new clips in the Video Gallery) and is **attempting to bear weight on her hindlimbs**. Her evening repeat CBC (`LAB251226-DOM-4207`) showed **WBC dropping ~35% from `30.9` to `20.2 × 10⁹/L`**, **Granulocytes nearly halving (`23.5 → 12.8`)**, and **Eosinophils normalizing (`12.2% → 2.3%`)** (Platelets dipped slightly to `196`, ref `211–621`, to be monitored).
-- **Vetic assessment & reason for second opinion:** The doctor at Vetic noted that damage to both the hip and lower back is extensive and mentioned extended palliative care as a possibility. Given her improving bloodwork, appetite, and hindlimb effort, getting an in-person second opinion from Dr Paws HSR's resident orthopedic surgeon is the immediate priority.
-- **Dec 25 treatment completed:** Received her **enema**, continued IV fluids, Amoxicillin-Sulbactam, Meloxicam, and Pantoprazole, and started **Nerve Support (L-Sametine syrup)**, **Lactulose**, and **Fiprofort Plus**.
-- **Costs & community support:** **₹15,591** itemized across Vetic Hospital, Domlur invoices for Dec 24 (`₹7,057`) and Dec 25 (`₹8,534`, saving `₹3,002.35` combined in membership discounts). **₹37,000** received in community support (thank you to **Nimisha**, **Anuja**, **anon dear friend**, and **Devasish**!).
+- **Surgery scheduled for Dec 28:** After reviewing her radiographs and examining her in person (watch his full explanation in the Video Gallery below), **Dr. Narayanmoorthy** recommends **2 days of pre-op stabilization** followed by **sacro-iliac luxation correction surgery on Dec 28** and post-op inpatient monitoring across a 7-day care plan.
+- **Urgent funding milestone (clear by Dec 30):** Dr Paws' 7-day surgery, boarding, nursing, X-ray, laser therapy, and medication estimate came to **₹62,470**, discounted to **₹51,320** after a 20% discount on in-house services. **₹20,000** has already been paid as an advance on Dec 26; the remaining **₹31,320** must be cleared before surgery or **latest by Dec 30**. Including Vetic's finalized spend (**₹20,767**), total projected care is **₹72,087** — with **₹37,500** raised so far, we need **₹34,587** to close the shortfall.
+- **Spontaneous urination & strong appetite (Dec 26):** Pika passed urine on her own at **12:30 AM** without manual bladder compression, was bright, alert, and responsive (`BAR`), and ate a full pouch of Sheba wet food at noon before discharge.
+- **Normal manual platelet count (`5.9 lakh/mm³`):** Yesterday's low automated platelet reading (`196`) was caused by platelet clumping; today's manual smear confirmed a healthy **5.9 lakh/mm³** (ref `1.6–8`).
+- **Exact X-ray findings (Vetic discharge summary):** Left ischial fracture, left acetabulum fracture, pubic symphyseal fracture/disarticulation, fecoliths with distended bladder, and no fetal structures/remnants.
+- **How to contribute directly:** UPI **`anomit@ptaxis`** (QR code and quick-copy buttons are in the milestone card above and under How to Help below). Every contribution is logged transparently with a redacted receipt.
 
 ## Photos
 
@@ -34,6 +49,8 @@ Pika is a ~2-year-old, 2.0 kg stray ginger female cat who showed up in the build
 
 | Date | Title | Notes | Video | Poster |
 | --- | --- | --- | --- | --- |
+| 2026-12-26 | Orthopedic exam with Dr. Narayanmoorthy at Dr Paws HSR (0:18) | Pika eagerly licking a treat while Dr. Narayanmoorthy assesses her spine and pelvis | ./media/videos/dec26-dr-paws-exam.mp4 | ./media/videos/dec26-dr-paws-exam-poster.jpg |
+| 2026-12-26 | Post-consult update from Dr Paws HSR (0:24) | Anomit & Dr. Narayanmoorthy confirming admission for 2-day stabilization and Dec 28 surgery | ./media/videos/dec26-dr-paws-update.mp4 | ./media/videos/dec26-dr-paws-update-poster.jpg |
 | 2026-12-25 | Attempting to bear weight on hindlimbs (0:07) | Clinic staff shared Pika trying to put weight on her hind legs during her evening check (5:27 PM) | ./media/videos/dec25-hindlimbs.mp4 | ./media/videos/dec25-hindlimbs-poster.jpg |
 | 2026-12-25 | Strong appetite — eating wet food eagerly (0:13) | Noticeable gain in appetite during Dec 25 evening feeding | ./media/videos/dec25-appetite-1.mp4 | ./media/videos/dec25-appetite-1-poster.jpg |
 | 2026-12-25 | Eating comfortably in crate (0:12) | Settled on her blanket eating wet food on her own without the cone | ./media/videos/dec25-appetite-2.mp4 | ./media/videos/dec25-appetite-2-poster.jpg |
@@ -46,22 +63,24 @@ Pika is a ~2-year-old, 2.0 kg stray ginger female cat who showed up in the build
 <!--
 HOW TO ADD A VIDEO CLIP:
 Drop a web-ready MP4 under `media/videos/` and add a row to the table above (Poster is optional):
-| 2026-12-26 | Morning check-in (0:15) | Short caption | ./media/videos/dec26-update.mp4 | ./media/videos/dec26-poster.jpg |
+| 2026-12-28 | Post-op update (0:20) | Short caption | ./media/videos/dec28-update.mp4 | ./media/videos/dec28-poster.jpg |
 -->
 
 ## Treatment Plan
 
-- [x] **Emergency admission & diagnostics (Dec 24)** — Admitted at Vetic Hospital, Domlur under Dr. Famida Sherin; baseline CBC, LFT, KFT panels and 4 pelvic/body X-ray views completed.
-- [x] **Initial stabilization, enema & Dec 25 repeat CBC** — IV fluids, Amoxicillin-Sulbactam, Meloxicam, Pantoprazole, enema, and nerve/bowel support (`L-Sametine`, `Lactulose`) administered; Pika gained a strong appetite, began attempting to bear weight on her hindlimbs, and her WBC dropped `30.9 → 20.2 × 10⁹/L`.
-- [~] **Transfer to Dr Paws, HSR Layout & orthopedic second opinion (Dec 26 noon)** — Discharging from Vetic Domlur by noon on Dec 26 for consultation with Dr Paws HSR's resident orthopedic surgeon and to plan boarding, care, and surgery.
-- [ ] **Orthopedic surgery / care plan & recovery** — Proceed with surgical correction or recommended orthopedic/neurological care and inpatient recovery once finalized with Dr Paws HSR.
-- [ ] **Medical foster & adoption** — Move Pika to a safe indoor foster or adoptive home in Bengaluru once she is stable for discharge.
+- [x] **Emergency admission & diagnostics at Vetic Domlur (Dec 24–25)** — Baseline CBC, LFT, KFT, 4 pelvic/body X-rays, IV fluids, antibiotics, enema, and repeat CBC (`WBC 30.9 → 20.2 × 10⁹/L`).
+- [x] **Vetic discharge, platelet retest & transfer to Dr Paws HSR (Dec 26)** — Discharged `BAR` after spontaneous urination overnight; manual platelet smear confirmed normal (`5.9 lakh/mm³`); admitted to Dr Paws HSR under Dr. Narayanmoorthy with `₹20,000` advance paid.
+- [~] **2-day pre-op stabilization & funding clearance (Dec 26–28)** — IV CRI fluids, pain relief (`Buprenorphine`, `Meloxicam`), antibiotics (`Ceftriaxone`), enemas/bowel clearance, and pre-op imaging while closing the **₹34,587** shortfall (`₹31,320` clinic balance due by Dec 30).
+- [ ] **Sacro-iliac luxation surgery & post-op care (Dec 28 – Jan 2)** — Surgical stabilization by Dr. Narayanmoorthy followed by inpatient monitoring, Robert Jones bandaging, laser therapy, and post-op radiographs.
+- [ ] **Medical foster & adoption** — Transition Pika to a safe indoor foster or adoptive home in Bengaluru once cleared for discharge after strict cage rest.
 
 ## Medical Reports
 
 | Date | Report | Notes | Link |
 | --- | --- | --- | --- |
-| 2026-12-25 | Repeat Complete Blood Count (CBC) — `LAB251226-DOM-4207` | WBC dropped `30.9 → 20.2` (ref `5–14.1`), Granulocytes `23.5 → 12.8`, Eosinophils normalized (`2.3%`); Hb `17.7` & HCT `49%` normal; Platelets `196` (slightly low, ref `211–621`) | [CBC PDF](./reports/20261225/lab-cbc-4207.pdf) |
+| 2026-12-26 | Vetic Hospital Discharge Summary — `Dr. Famida Sherin` | 2-page summary (`12:03 PM`): `BAR`, weight `3.4 kg`, temp `101.1 °F`, spontaneous urination at 12:30 AM, exact X-ray fracture findings (left ischial, left acetabulum, pubic symphyseal), oral med schedule & surgeon follow-up notes | [Discharge PDF](./reports/20261226/vetic-discharge-summary.pdf) |
+| 2026-12-26 | Manual Platelet Count Retest — `LAB261226-DOM-1904` | **Normal (`5.9 lakh/mm³`, ref `1.6–8`)** — manual smear noted abundant platelet clumps explaining Dec 25's artificially low automated count (`196`) | [Platelet PDF](./reports/20261226/lab-platelet-retest.pdf) |
+| 2026-12-25 | Repeat Complete Blood Count (CBC) — `LAB251226-DOM-4207` | WBC dropped `30.9 → 20.2` (ref `5–14.1`), Granulocytes `23.5 → 12.8`, Eosinophils normalized (`2.3%`); Hb `17.7` & HCT `49%` normal; automated Platelets `196` (confirmed normal on Dec 26 manual retest) | [CBC PDF](./reports/20261225/lab-cbc-4207.pdf) |
 | 2026-12-24 | Complete Blood Count (CBC) — `LAB241226-DOM-2712` | High WBC (`30.9`, ref `5–14.1`), Granulocytes (`23.5`), Eosinophils (`12.2%`); normal Hb (`12.2`) & Platelets (`322`) | [CBC PDF](./reports/20261224/lab-cbc-2712.pdf) |
 | 2026-12-24 | Liver Function Test (LFT) — `LAB241226-DOM-2711` | Elevated AST (`170`, ref `18–51`) & ALP (`69`, ref `0–45`); ALT (`71`), Protein (`6.3`), Albumin (`3.0`), Bilirubin (`0.4`) normal | [LFT PDF](./reports/20261224/lab-lft-2711.pdf) |
 | 2026-12-24 | Kidney Function Test (KFT) — `LAB241226-DOM-2710` | No renal elevation; BUN (`16.7`), Creatinine (`0.71`), Calcium (`8.7`), Phosphorus (`4.5`, normal) | [KFT PDF](./reports/20261224/lab-kft-2710.pdf) |
@@ -73,7 +92,7 @@ Drop a web-ready MP4 under `media/videos/` and add a row to the table above (Pos
 <!--
 HOW TO ADD A REPORT:
 Save PDFs or images under `reports/YYYYMMDD/` and add a row to the table above:
-| 2026-12-26 | Follow-up Blood Panel | Brief key findings — Dr Paws HSR | [View PDF](./reports/20261226/report.pdf) |
+| 2026-12-28 | Post-Op Pelvis X-Ray | Surgical fixation check — Dr Paws HSR | [View PDF](./reports/20261228/report.pdf) |
 -->
 
 ## Costs & Invoices
@@ -82,11 +101,13 @@ Save PDFs or images under `reports/YYYYMMDD/` and add a row to the table above:
 | --- | --- | --- | --- |
 | 2026-12-24 | Vetic Hospital Domlur — Diagnostics (2× X-ray, CBC, LFT, KFT), >12h hospitalization, nursing care, hygiene pad & At Home Care membership (saved ₹1,492.95 in discounts; ₹5,958 wallet + ₹1,099 payment link) | 7057 | [Order Summary PDF](./invoices/20261224/order-summary.pdf) |
 | 2026-12-25 | Vetic Hospital Domlur — Full Dec 25 Order Summary (`Dr. Famida Sherin`; supersedes earlier ₹2,826 morning summary): >12h hospitalization, nursing care, enema, repeat CBC, 2× Amoxicillin-Sulbactam, 2× IV infusions, IV cannula, Meloxicam, Pantoprazole, `L-Sametine` nerve support syrup, `Lactulose`, `Fiprofort Plus`, hygiene pad & wet food (saved ₹1,509.40 in discounts; paid via clinic wallet) | 8534 | [Order Summary PDF](./invoices/20261225/order-summary-2.pdf) |
+| 2026-12-26 | Vetic Hospital Domlur — Final Discharge Invoice (`Dr. Famida Sherin`): morning hospitalization, nursing, manual platelet smear retest, IV infusion, Amoxicillin-Sulbactam, Pantoprazole, Meloxicam, Metoclopramide, `Toxo mox` & `Rantiraj` oral syrups, wet food & hygiene pad (saved ₹1,168.20 in discounts; ₹508 remaining wallet + **₹4,668 UPI** at discharge) | 5176 | [Final Invoice PDF](./invoices/20261226/vetic-final-invoice.pdf) |
+| 2026-12-26 | Dr Paws Healthcare Pvt. Ltd. (HSR Layout) — Admission & pre-op surgery advance paid via UPI (2:22 PM) toward ₹51,320 discounted 7-day surgery & care estimate (remaining ₹31,320 due by Dec 30) | 20000 | [UPI Receipt](./invoices/20261226/dr-paws-advance-20000.jpg) |
 
 <!--
 HOW TO ADD AN EXPENSE:
 Add a new row right below the last table row above:
-| 2026-12-26 | Ortho consultation & boarding — Dr Paws HSR | 4500 | [Receipt](./invoices/20261226/dr-paws-invoice.pdf) |
+| 2026-12-28 | Dr Paws HSR — Balance settlement toward surgery & boarding | 31320 | [Receipt](./invoices/20261228/dr-paws-balance.pdf) |
 
 - Save invoice PDFs or receipt photos inside `invoices/YYYYMMDD/` and link them with a relative path.
 - If you don't have the receipt uploaded yet, put `Pending` in the Link column.
@@ -101,14 +122,24 @@ Add a new row right below the last table row above:
 | 2026-12-25 | **Anuja** — Community contribution toward Pika's treatment & care (UPI) | 3000 | [Receipt](./contributions/20261225/anuja-3000.jpg) |
 | 2026-12-25 | **anon dear friend** | 30000 | [Receipt](./contributions/20261225/anon-dear-friend-30000.jpg) |
 | 2026-12-25 | **Devasish** (sent via Anuja) — Community contribution toward Pika's treatment & care (UPI) | 1000 | [Receipt](./contributions/20261225/devasish-1000.jpg) |
+| 2026-12-26 | **Balasaraswathi S N** — Community contribution toward Pika's surgery & care (UPI) | 500 | [Receipt](./contributions/20261226/balasaraswathi-500.jpg) |
 
 <!--
 HOW TO ADD A CONTRIBUTION:
 Add a new row right below the last table row above (redact personal details/UPI IDs on receipts before uploading):
-| 2026-12-26 | **Supporter Name** — Contribution toward surgery | 10000 | [Receipt](./contributions/20261226/receipt.jpg) |
+| 2026-12-27 | **Supporter Name** — Contribution toward surgery | 5000 | [Receipt](./contributions/20261227/receipt.jpg) |
 -->
 
 ## Updates Log
+
+### 2026-12-26 · 19:28 IST — Moved to Dr Paws HSR, surgery scheduled Dec 28 & funding estimate in
+
+Major update posted on [X (@anomit)](https://x.com/anomit/status/2136824003755139168) along with a [full video explainer from orthopedic surgeon Dr. Narayanmoorthy](https://youtu.be/_oC9-rRI2Ak) (embedded in the Video Gallery above):
+
+- **Discharged from Vetic Domlur:** Pika left Vetic bright, alert, and responsive (`BAR`), after eating a full Sheba wet pouch and **passing urine spontaneously at 12:30 AM** without manual compression. Today's [manual platelet retest](./reports/20261226/lab-platelet-retest.pdf) also confirmed a completely normal count (**`5.9 lakh/mm³`** — yesterday's low automated reading was due to platelet clumping). Archived her 2-page [Vetic Discharge Summary](./reports/20261226/vetic-discharge-summary.pdf), final [Vetic Discharge Invoice (`₹5,176`)](./invoices/20261226/vetic-final-invoice.pdf), and [₹4,668 UPI discharge payment receipt](./invoices/20261226/vetic-discharge-upi-4668.jpg) (closing Vetic's total across Dec 24–26 at **`₹20,767`** after `₹4,170.55` in membership discounts).
+- **Admitted to Dr Paws, HSR Layout (`Patient ID: CG3DBF`):** Dr. Narayanmoorthy examined Pika (two short clips added to the Video Gallery) and laid out a **7-day pre- and post-op care plan** with **sacro-iliac luxation surgery scheduled for Dec 28** after 2 days of stabilization.
+- **Treatment estimate & advance paid:** Dr Paws' itemized [Treatment Estimate PDF](./invoices/20261226/dr-paws-treatment-estimate.pdf) (`DDNZAD`) totals **`₹62,470`** gross (surgery `₹18,000`, 7 days boarding `₹8,225`, nursing/monitoring `₹6,650`, injections/consumables `₹6,000`, 3× CRI `₹4,200`, 5× X-rays `₹3,075`, 2× laser therapy `₹2,650`, 2× enema `₹1,800`, 2× RJ bandage `₹1,750`, pain & GI/antibiotic meds & recovery food). Dr Paws kindly agreed to a **20% discount on in-house services**, bringing the estimate to **`₹51,320`**. Paid **`₹20,000` advance** via UPI ([receipt](./invoices/20261226/dr-paws-advance-20000.jpg)), leaving **`₹31,320`** requested before surgery or **latest by Dec 30**.
+- **Community support & open UPI:** Thank you to **Balasaraswathi S N** for contributing **`₹500`** today, bringing community contributions to **`₹37,500`** (`52%` of the `₹72,087` combined goal, **`₹34,587` remaining**). Direct UPI contributions are now open at **`anomit@ptaxis`** (QR code above and below).
 
 ### 2026-12-26 · 00:34 IST — Evening update: hindlimb effort, strong WBC drop & moving to Dr Paws HSR tomorrow
 
@@ -162,17 +193,17 @@ Paid **₹15,000** for her boarding, tests, and treatment through tomorrow (**De
 HOW TO ADD AN UPDATE:
 Add a new `###` block at the top of this section (newest first):
 
-### 2026-12-26 · 14:00 IST — Dr Paws HSR orthopedic consultation
+### 2026-12-28 · 18:00 IST — Post-surgery update from Dr Paws HSR
 
 Write a short update here. You can include bullet points or a new photo like:
-![Pika at Dr Paws HSR](./media/pika-dec26.jpg)
+![Pika after surgery](./media/pika-dec28.jpg)
 -->
 
 ## How to Help
 
-If you are part of a Bengaluru cat rescue group, can help with veterinary/surgery care, or know an experienced medical foster who can help once she is cleared for discharge, please reach out:
+Pika's sacro-iliac luxation surgery is scheduled for **Dec 28** at **Dr Paws, HSR Layout**, with the remaining **₹31,320** clinic balance requested before surgery or latest by **Dec 30**. Any contribution toward closing the **₹34,587** shortfall, sharing this tracker, or connecting us with an experienced Bengaluru medical foster for post-op cage rest makes a huge difference:
 
+- **Direct UPI:** `anomit@ptaxis` (scan the QR code below or tap **Copy UPI ID**)
 - **Direct contact:** Message [@anomit on X](https://x.com/anomit)
-- **Original thread & updates:** [View rescue thread on X](https://x.com/anomit/status/2136132541182837159)
-- **Clinics:** Vetic Hospital, Domlur (`546, Ground Floor, Amarjyothi Layout, Domlur 560071`) → transferring to **Dr Paws, HSR Layout, Bengaluru** on Dec 26 noon
-<!-- Add UPI / direct hospital payment details here whenever you're ready to share them publicly. -->
+- **Latest update & original thread:** [Dec 26 surgery & estimate update on X](https://x.com/anomit/status/2136824003755139168) · [Original Dec 24 rescue thread](https://x.com/anomit/status/2136132541182837159)
+- **Current hospital:** **Dr Paws, HSR Layout** (`Ground Floor, 551, 14th Main Road, HSR Layout Sector 7, Bengaluru 560102` · Patient ID `CG3DBF`) — previously stabilized at Vetic Hospital, Domlur (Dec 24–26)
