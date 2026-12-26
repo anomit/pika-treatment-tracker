@@ -607,8 +607,12 @@ h1 {
 }
 
 /* Video gallery */
+.explainer-section {
+  padding-top: 0.75rem;
+}
+
 .featured-video-wrap {
-  margin-bottom: 1rem;
+  margin-bottom: 0;
 }
 
 .featured-video-card {

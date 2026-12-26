@@ -30,10 +30,10 @@
         <span class="brand-name" id="topbar-title">Pika Rescue</span>
       </a>
       <nav class="topnav" aria-label="Page sections">
+        <a href="#costs">Costs</a>
         <a href="#status">Status</a>
         <a href="#treatment">Plan</a>
         <a href="#reports" id="nav-reports" hidden>Reports</a>
-        <a href="#costs">Costs</a>
         <a href="#updates">Updates</a>
         <a href="#help" class="nav-cta" id="nav-donate" hidden>Support</a>
       </nav>
@@ -65,42 +65,8 @@
 
     <div id="load-error" class="error-banner" role="alert" hidden></div>
 
-    <section class="section" id="status" aria-labelledby="heading-status">
-      <div class="section-head">
-        <h2 id="heading-status">Current Status</h2>
-      </div>
-      <div class="card prose" id="status-content">
-        <p class="muted">Loading current status…</p>
-      </div>
-    </section>
-
-    <section class="section" id="videos" aria-labelledby="heading-videos" hidden>
-      <div class="section-head">
-        <h2 id="heading-videos">Video Gallery</h2>
-        <span class="section-meta" id="videos-count"></span>
-      </div>
-      <div class="featured-video-wrap" id="featured-video-wrap" hidden></div>
-      <div class="video-grid" id="video-grid"></div>
-    </section>
-
-    <section class="section" id="treatment" aria-labelledby="heading-treatment">
-      <div class="section-head">
-        <h2 id="heading-treatment">Treatment Plan</h2>
-        <span class="section-meta" id="treatment-summary"></span>
-      </div>
-      <div class="card">
-        <ul class="plan-list" id="treatment-list"></ul>
-      </div>
-    </section>
-
-    <section class="section" id="reports" aria-labelledby="heading-reports" hidden>
-      <div class="section-head">
-        <h2 id="heading-reports">Medical Reports &amp; X-Rays</h2>
-        <span class="section-meta" id="reports-count"></span>
-      </div>
-      <div class="card">
-        <ul class="reports-list" id="reports-list"></ul>
-      </div>
+    <section class="section explainer-section" id="explainer" aria-label="Orthopedic surgeon explanation" hidden>
+      <div class="featured-video-wrap" id="featured-video-wrap"></div>
     </section>
 
     <section class="section" id="costs" aria-labelledby="heading-costs">
@@ -143,6 +109,43 @@
           <tbody id="contributions-tbody"></tbody>
           <tfoot id="contributions-tfoot"></tfoot>
         </table>
+      </div>
+    </section>
+
+    <section class="section" id="status" aria-labelledby="heading-status">
+      <div class="section-head">
+        <h2 id="heading-status">Current Status</h2>
+      </div>
+      <div class="card prose" id="status-content">
+        <p class="muted">Loading current status…</p>
+      </div>
+    </section>
+
+    <section class="section" id="videos" aria-labelledby="heading-videos" hidden>
+      <div class="section-head">
+        <h2 id="heading-videos">Video Gallery</h2>
+        <span class="section-meta" id="videos-count"></span>
+      </div>
+      <div class="video-grid" id="video-grid"></div>
+    </section>
+
+    <section class="section" id="treatment" aria-labelledby="heading-treatment">
+      <div class="section-head">
+        <h2 id="heading-treatment">Treatment Plan</h2>
+        <span class="section-meta" id="treatment-summary"></span>
+      </div>
+      <div class="card">
+        <ul class="plan-list" id="treatment-list"></ul>
+      </div>
+    </section>
+
+    <section class="section" id="reports" aria-labelledby="heading-reports" hidden>
+      <div class="section-head">
+        <h2 id="heading-reports">Medical Reports &amp; X-Rays</h2>
+        <span class="section-meta" id="reports-count"></span>
+      </div>
+      <div class="card">
+        <ul class="reports-list" id="reports-list"></ul>
       </div>
     </section>
 
