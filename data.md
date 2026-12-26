@@ -25,7 +25,7 @@ upi_qr: ./media/upi-qr.png
 featured_video_url: https://youtu.be/_oC9-rRI2Ak
 featured_video_title: Pika's Pelvic Injury & Surgery Plan — Dr. Narayanmoorthy (Dr Paws, HSR Layout)
 featured_video_notes: Full orthopedic walkthrough by **Dr. Narayanmoorthy** explaining Pika's pelvic fractures, nerve status, why she needs 2 days of stabilization, and the Dec 28 sacro-iliac luxation surgery plan.
-last_updated: 2026-12-26 · 19:54 IST
+last_updated: 2026-12-26 · 20:21 IST
 ---
 
 ## Current Status
@@ -33,7 +33,7 @@ last_updated: 2026-12-26 · 19:54 IST
 Pika is a ~2-year-old, 3.4 kg stray ginger female cat rescued from a building in Bengaluru after severe pelvic trauma. Following two days of initial stabilization at **Vetic Hospital, Domlur** (`Patient ID: BWC7H`), she was **discharged on Dec 26** and admitted to **Dr Paws, HSR Layout** (`Patient ID: CG3DBF`) under orthopedic surgeon **Dr. Narayanmoorthy**.
 
 - **Surgery scheduled for Dec 28:** After reviewing her radiographs and examining her in person (watch his full explanation in the Video Gallery below), **Dr. Narayanmoorthy** recommends **2 days of pre-op stabilization** followed by **sacro-iliac luxation correction surgery on Dec 28** and post-op inpatient monitoring across a 7-day care plan.
-- **Urgent funding milestone (clear by Dec 30):** Dr Paws' 7-day surgery, boarding, nursing, X-ray, laser therapy, and medication estimate came to **₹62,470**, discounted to **₹51,320** after a 20% discount on in-house services. **₹20,000** has already been paid as an advance on Dec 26; the remaining **₹31,320** must be cleared before surgery or **latest by Dec 30**. Including Vetic's finalized spend (**₹20,767**), total projected care is **₹72,087** — with **₹37,500** raised so far, we need **₹34,587** to close the shortfall.
+- **Urgent funding milestone (clear by Dec 30):** Dr Paws' 7-day surgery, boarding, nursing, X-ray, laser therapy, and medication estimate came to **₹62,470**, discounted to **₹51,320** after a 20% discount on in-house services. **₹20,000** has already been paid as an advance on Dec 26; the remaining **₹31,320** must be cleared before surgery or **latest by Dec 30**. Including Vetic's finalized spend (**₹20,767**), total projected care is **₹72,087** — with **₹54,000** raised so far (**75% funded**), we are down to **₹18,087** remaining to close the shortfall.
 - **Spontaneous urination & strong appetite (Dec 26):** Pika passed urine on her own at **12:30 AM** without manual bladder compression, was bright, alert, and responsive (`BAR`), and ate a full pouch of Sheba wet food at noon before discharge.
 - **Normal manual platelet count (`5.9 lakh/mm³`):** Yesterday's low automated platelet reading (`196`) was caused by platelet clumping; today's manual smear confirmed a healthy **5.9 lakh/mm³** (ref `1.6–8`).
 - **Exact X-ray findings (Vetic discharge summary):** Left ischial fracture, left acetabulum fracture, pubic symphyseal fracture/disarticulation, fecoliths with distended bladder, and no fetal structures/remnants.
@@ -70,7 +70,7 @@ Drop a web-ready MP4 under `media/videos/` and add a row to the table above (Pos
 
 - [x] **Emergency admission & diagnostics at Vetic Domlur (Dec 24–25)** — Baseline CBC, LFT, KFT, 4 pelvic/body X-rays, IV fluids, antibiotics, enema, and repeat CBC (`WBC 30.9 → 20.2 × 10⁹/L`).
 - [x] **Vetic discharge, platelet retest & transfer to Dr Paws HSR (Dec 26)** — Discharged `BAR` after spontaneous urination overnight; manual platelet smear confirmed normal (`5.9 lakh/mm³`); admitted to Dr Paws HSR under Dr. Narayanmoorthy with `₹20,000` advance paid.
-- [~] **2-day pre-op stabilization & funding clearance (Dec 26–28)** — IV CRI fluids, pain relief (`Buprenorphine`, `Meloxicam`), antibiotics (`Ceftriaxone`), enemas/bowel clearance, and pre-op imaging while closing the **₹34,587** shortfall (`₹31,320` clinic balance due by Dec 30).
+- [~] **2-day pre-op stabilization & funding clearance (Dec 26–28)** — IV CRI fluids, pain relief (`Buprenorphine`, `Meloxicam`), antibiotics (`Ceftriaxone`), enemas/bowel clearance, and pre-op imaging while closing the remaining **₹18,087** shortfall (`₹31,320` clinic balance due by Dec 30).
 - [ ] **Sacro-iliac luxation surgery & post-op care (Dec 28 – Jan 2)** — Surgical stabilization by Dr. Narayanmoorthy followed by inpatient monitoring, Robert Jones bandaging, laser therapy, and post-op radiographs.
 - [ ] **Medical foster & adoption** — Transition Pika to a safe indoor foster or adoptive home in Bengaluru once cleared for discharge after strict cage rest.
 
@@ -123,6 +123,8 @@ Add a new row right below the last table row above:
 | 2026-12-25 | **anon dear friend** | 30000 | [Receipt](./contributions/20261225/anon-dear-friend-30000.jpg) |
 | 2026-12-25 | **Devasish** (sent via Anuja) — Community contribution toward Pika's treatment & care (UPI) | 1000 | [Receipt](./contributions/20261225/devasish-1000.jpg) |
 | 2026-12-26 | **Balasaraswathi S N** — Community contribution toward Pika's surgery & care (UPI) | 500 | [Receipt](./contributions/20261226/balasaraswathi-500.jpg) |
+| 2026-12-26 | **Anonymous supporter** — Community contribution toward Pika's surgery & care (UPI) | 15000 | [Receipt](./contributions/20261226/anon-15000.jpg) |
+| 2026-12-26 | **Piyush Patel** — Community contribution toward Pika's surgery & care (UPI) | 1500 | [Receipt](./contributions/20261226/piyush-patel-1500.jpg) |
 
 <!--
 HOW TO ADD A CONTRIBUTION:
@@ -131,6 +133,10 @@ Add a new row right below the last table row above (redact personal details/UPI 
 -->
 
 ## Updates Log
+
+### 2026-12-26 · 20:21 IST — 75% funded! Two new contributions bring support to ₹54,000
+
+Huge thank you to an **anonymous supporter** (`₹15,000`) and **Piyush Patel** (`₹1,500`) for contributing via UPI toward Pika's Dec 28 surgery and 7-day inpatient care at Dr Paws HSR. Community contributions have now reached **`₹54,000`** across 7 supporters (**`75%`** of the `₹72,087` combined goal), bringing the remaining shortfall down to **`₹18,087`**.
 
 ### 2026-12-26 · 19:28 IST — Moved to Dr Paws HSR, surgery scheduled Dec 28 & funding estimate in
 
@@ -201,7 +207,7 @@ Write a short update here. You can include bullet points or a new photo like:
 
 ## How to Help
 
-Pika's sacro-iliac luxation surgery is scheduled for **Dec 28** at **Dr Paws, HSR Layout**, with the remaining **₹31,320** clinic balance requested before surgery or latest by **Dec 30**. Any contribution toward closing the **₹34,587** shortfall, sharing this tracker, or connecting us with an experienced Bengaluru medical foster for post-op cage rest makes a huge difference:
+Pika's sacro-iliac luxation surgery is scheduled for **Dec 28** at **Dr Paws, HSR Layout**, with the remaining **₹31,320** clinic balance requested before surgery or latest by **Dec 30**. Any contribution toward closing the remaining **₹18,087** shortfall, sharing this tracker, or connecting us with an experienced Bengaluru medical foster for post-op cage rest makes a huge difference:
 
 - **Direct UPI:** `anomit@ptaxis` (scan the QR code below or tap **Copy UPI ID**)
 - **Direct contact:** Message [@anomit on X](https://x.com/anomit)
