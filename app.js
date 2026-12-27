@@ -268,14 +268,47 @@
       const line = rawLine.trim();
       const match = line.match(/^[-*]\s+!\[([^\]]*)\]\(([^)\s]+)\)(?:\s*\|\s*(.+))?$/);
       if (match && isSafeUrl(match[2])) {
+        const rest = (match[3] || "")
+          .split("|")
+          .map((s) => s.trim())
+          .filter(Boolean);
+        let date = "";
+        let caption = "";
+        let focal = "";
+
+        if (rest.length > 0 && /^\d{4}-\d{2}-\d{2}$/.test(rest[0])) {
+          date = rest.shift();
+        }
+        if (rest.length > 1 && /^(top|center|bottom|\d+%)$/.test(rest[rest.length - 1].toLowerCase())) {
+          focal = rest.pop().toLowerCase();
+        }
+        caption = rest.join(" · ") || match[1].trim();
+
         photos.push({
+          kind: "photo",
+          date,
           alt: match[1].trim() || "Photo of Pika",
           src: match[2].trim(),
-          caption: (match[3] || match[1] || "").trim(),
+          caption,
+          focal,
         });
       }
     }
     return photos;
+  }
+
+  function formatShortDate(isoDate) {
+    if (!isoDate || !/^\d{4}-\d{2}-\d{2}$/.test(isoDate)) return isoDate || "";
+    const [, m, d] = isoDate.split("-");
+    const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+    const monthName = months[Number(m) - 1] || m;
+    return `${monthName} ${Number(d)}`;
+  }
+
+  function splitTitleDuration(title) {
+    const m = (title || "").match(/^(.*?)\s*\((\d+:\d{2})\)\s*$/);
+    if (!m) return { cleanTitle: title || "", duration: "" };
+    return { cleanTitle: m[1].trim(), duration: m[2] };
   }
 
   function parseTreatmentPlan(sectionMd) {
@@ -426,35 +459,100 @@
   function setupLightbox() {
     const dialog = document.getElementById("lightbox");
     const imgEl = document.getElementById("lightbox-img");
+    const videoEl = document.getElementById("lightbox-video");
     const captionEl = document.getElementById("lightbox-caption");
+    const counterEl = document.getElementById("lightbox-counter");
+    const prevBtn = document.getElementById("lightbox-prev");
+    const nextBtn = document.getElementById("lightbox-next");
     const closeBtn = document.getElementById("lightbox-close");
 
     if (!dialog || !imgEl || !captionEl || !closeBtn) {
       return () => {};
     }
 
+    let activeItems = [];
+    let activeIndex = 0;
+
+    const resetMedia = () => {
+      imgEl.hidden = true;
+      imgEl.removeAttribute("src");
+      if (videoEl) {
+        videoEl.pause();
+        videoEl.hidden = true;
+        videoEl.removeAttribute("src");
+        videoEl.removeAttribute("poster");
+        videoEl.load();
+      }
+    };
+
+    const showItem = (index) => {
+      if (!activeItems.length) return;
+      activeIndex = Math.max(0, Math.min(index, activeItems.length - 1));
+      const item = activeItems[activeIndex];
+      if (!item || !isSafeUrl(item.src)) return;
+
+      resetMedia();
+
+      if (item.kind === "video" && videoEl) {
+        if (item.poster && isSafeUrl(item.poster)) {
+          videoEl.poster = item.poster;
+        }
+        videoEl.src = item.src;
+        videoEl.hidden = false;
+        videoEl.play().catch(() => {});
+      } else {
+        imgEl.src = item.src;
+        imgEl.alt = item.alt || item.caption || "Photo of Pika";
+        imgEl.hidden = false;
+      }
+
+      const dateLabel = item.date ? `${formatShortDate(item.date)} · ` : "";
+      captionEl.textContent = `${dateLabel}${item.caption || item.alt || ""}`;
+      if (counterEl) {
+        counterEl.textContent =
+          activeItems.length > 1
+            ? `${activeIndex + 1} / ${activeItems.length}${item.date ? ` · ${formatShortDate(item.date)}` : ""}`
+            : item.date
+              ? formatShortDate(item.date)
+              : "";
+      }
+      if (prevBtn) prevBtn.disabled = activeIndex <= 0;
+      if (nextBtn) nextBtn.disabled = activeIndex >= activeItems.length - 1;
+    };
+
     const close = () => {
       if (dialog.open) dialog.close();
-      imgEl.removeAttribute("src");
+      resetMedia();
     };
 
     closeBtn.addEventListener("click", close);
+    if (prevBtn) prevBtn.addEventListener("click", () => showItem(activeIndex - 1));
+    if (nextBtn) nextBtn.addEventListener("click", () => showItem(activeIndex + 1));
+
     dialog.addEventListener("click", (event) => {
       if (event.target === dialog) close();
     });
-    dialog.addEventListener("close", () => {
-      imgEl.removeAttribute("src");
+    dialog.addEventListener("close", resetMedia);
+    dialog.addEventListener("keydown", (event) => {
+      if (!dialog.open || activeItems.length < 2) return;
+      if (event.key === "ArrowLeft") {
+        event.preventDefault();
+        showItem(activeIndex - 1);
+      } else if (event.key === "ArrowRight") {
+        event.preventDefault();
+        showItem(activeIndex + 1);
+      }
     });
 
-    return (photo) => {
-      if (!isSafeUrl(photo.src)) return;
-      imgEl.src = photo.src;
-      imgEl.alt = photo.alt;
-      captionEl.textContent = photo.caption || photo.alt;
+    return (items, startIndex = 0) => {
+      const list = Array.isArray(items) ? items : [items];
+      if (!list.length) return;
+      activeItems = list;
+      showItem(startIndex);
       if (typeof dialog.showModal === "function") {
         dialog.showModal();
-      } else {
-        window.open(photo.src, "_blank", "noopener,noreferrer");
+      } else if (list[startIndex] && isSafeUrl(list[startIndex].src)) {
+        window.open(list[startIndex].src, "_blank", "noopener,noreferrer");
       }
     };
   }
@@ -786,44 +884,140 @@
       }
     }
 
-    // Photos strip
+    // Parse videos early so Hero Media Carousel can showcase newest-first photos + clinic clips
+    const videos = parseVideosTable(sections["videos"] || sections["video gallery"]);
+
+    // Hero Media Carousel (newest-first photos & clinic videos)
     const openLightbox = setupLightbox();
     const photos = parsePhotos(sections["photos"]);
+    const videoGalleryItems = videos.map((clip) => {
+      const { cleanTitle, duration } = splitTitleDuration(clip.title);
+      return {
+        kind: "video",
+        date: clip.date,
+        src: clip.src,
+        poster: clip.poster,
+        alt: cleanTitle,
+        caption: clip.notes ? `${cleanTitle} — ${clip.notes}` : cleanTitle,
+        shortCaption: cleanTitle,
+        duration,
+      };
+    });
+
+    const mergedMedia = [
+      ...videoGalleryItems.map((item, idx) => ({ ...item, _rank: idx })),
+      ...photos.map((item, idx) => ({ ...item, shortCaption: item.caption, _rank: 1000 + idx })),
+    ].sort((a, b) => {
+      const dateCmp = (b.date || "").localeCompare(a.date || "");
+      if (dateCmp !== 0) return dateCmp;
+      return a._rank - b._rank;
+    });
+
+    const heroGallery = document.getElementById("hero-gallery");
     const photoStrip = document.getElementById("photo-strip");
+    const carouselRange = document.getElementById("carousel-range");
+    const carouselPrev = document.getElementById("carousel-prev");
+    const carouselNext = document.getElementById("carousel-next");
+
     if (photoStrip) {
       photoStrip.textContent = "";
-      for (const photo of photos) {
-        const figure = document.createElement("figure");
-        figure.className = "photo-card";
+      if (mergedMedia.length > 0) {
+        if (heroGallery) heroGallery.hidden = false;
+        const newestDate = mergedMedia.find((m) => m.date)?.date || "";
+        const oldestDate = [...mergedMedia].reverse().find((m) => m.date)?.date || "";
+        if (carouselRange) {
+          const rangeText =
+            newestDate && oldestDate && newestDate !== oldestDate
+              ? `${formatShortDate(newestDate)} → ${formatShortDate(oldestDate)} · `
+              : newestDate
+                ? `${formatShortDate(newestDate)} · `
+                : "";
+          carouselRange.textContent = `${rangeText}${mergedMedia.length} items`;
+        }
 
-        const btn = document.createElement("button");
-        btn.type = "button";
-        btn.className = "photo-btn";
-        btn.setAttribute("aria-label", `Enlarge photo: ${photo.caption || photo.alt}`);
-        btn.addEventListener("click", () => openLightbox(photo));
+        mergedMedia.forEach((item, index) => {
+          const figure = document.createElement("figure");
+          figure.className = "photo-card";
 
-        const thumbWrap = document.createElement("div");
-        thumbWrap.className = "photo-thumb-wrap";
-        const img = document.createElement("img");
-        const applyFocalPoint = () => {
-          if (img.naturalHeight > img.naturalWidth * 1.2) {
-            img.style.objectPosition = "center 32%";
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "photo-btn";
+          const actionVerb = item.kind === "video" ? "Play clinic clip" : "Enlarge photo";
+          btn.setAttribute("aria-label", `${actionVerb}: ${item.shortCaption || item.alt}`);
+          btn.addEventListener("click", () => openLightbox(mergedMedia, index));
+
+          const thumbWrap = document.createElement("div");
+          thumbWrap.className = "photo-thumb-wrap";
+          const img = document.createElement("img");
+          const thumbSrc = item.kind === "video" && item.poster && isSafeUrl(item.poster) ? item.poster : item.src;
+          const applyFocalPoint = () => {
+            if (item.focal === "bottom") {
+              img.style.objectPosition = "center 84%";
+            } else if (item.focal === "top") {
+              img.style.objectPosition = "center 18%";
+            } else if (item.focal && /^\d+%$/.test(item.focal)) {
+              img.style.objectPosition = `center ${item.focal}`;
+            } else if (img.naturalHeight > img.naturalWidth * 1.2) {
+              img.style.objectPosition = "center 34%";
+            }
+          };
+          img.addEventListener("load", applyFocalPoint);
+          img.src = thumbSrc;
+          img.alt = item.alt;
+          img.loading = index < 4 ? "eager" : "lazy";
+          if (img.complete && img.naturalWidth > 0) applyFocalPoint();
+          thumbWrap.appendChild(img);
+
+          if (item.date) {
+            const badge = document.createElement("span");
+            badge.className =
+              item.date === newestDate ? "media-date-badge is-latest" : "media-date-badge";
+            badge.textContent = formatShortDate(item.date);
+            thumbWrap.appendChild(badge);
           }
+
+          if (item.kind === "video") {
+            const playBadge = document.createElement("span");
+            playBadge.className = "media-play-badge";
+            playBadge.setAttribute("aria-hidden", "true");
+            playBadge.textContent = "▶";
+            thumbWrap.appendChild(playBadge);
+
+            if (item.duration) {
+              const dur = document.createElement("span");
+              dur.className = "media-duration-badge";
+              dur.textContent = item.duration;
+              thumbWrap.appendChild(dur);
+            }
+          }
+
+          const cap = document.createElement("figcaption");
+          cap.className = "photo-caption";
+          cap.textContent = item.shortCaption || item.caption || item.alt;
+
+          btn.append(thumbWrap, cap);
+          figure.appendChild(btn);
+          photoStrip.appendChild(figure);
+        });
+
+        const updateCarouselButtons = () => {
+          const maxScroll = photoStrip.scrollWidth - photoStrip.clientWidth;
+          if (carouselPrev) carouselPrev.disabled = photoStrip.scrollLeft <= 4;
+          if (carouselNext) carouselNext.disabled = photoStrip.scrollLeft >= maxScroll - 4;
         };
-        img.addEventListener("load", applyFocalPoint);
-        img.src = photo.src;
-        img.alt = photo.alt;
-        img.loading = "lazy";
-        if (img.complete && img.naturalWidth > 0) applyFocalPoint();
-        thumbWrap.appendChild(img);
 
-        const cap = document.createElement("figcaption");
-        cap.className = "photo-caption";
-        cap.textContent = photo.caption || photo.alt;
+        const scrollStep = (dir) => {
+          const step = Math.max(240, Math.round(photoStrip.clientWidth * 0.92));
+          photoStrip.scrollBy({ left: dir * step, behavior: "smooth" });
+        };
 
-        btn.append(thumbWrap, cap);
-        figure.appendChild(btn);
-        photoStrip.appendChild(figure);
+        if (carouselPrev) carouselPrev.addEventListener("click", () => scrollStep(-1));
+        if (carouselNext) carouselNext.addEventListener("click", () => scrollStep(1));
+        photoStrip.addEventListener("scroll", updateCarouselButtons, { passive: true });
+        window.addEventListener("resize", updateCarouselButtons);
+        requestAnimationFrame(updateCarouselButtons);
+      } else if (heroGallery) {
+        heroGallery.hidden = true;
       }
     }
 
@@ -837,7 +1031,6 @@
     const featuredYtId = extractYouTubeId(meta.featured_video_url);
     const explainerSection = document.getElementById("explainer");
     const featuredWrap = document.getElementById("featured-video-wrap");
-    const videos = parseVideosTable(sections["videos"] || sections["video gallery"]);
     const videosSection = document.getElementById("videos");
     const videoGrid = document.getElementById("video-grid");
     const videosCount = document.getElementById("videos-count");

@@ -9,7 +9,7 @@ boarding_label: Surgery & Care Plan
 boarding_until: Dec 28 Surgery · 7-day care
 caretaker: Anomit (@anomit)
 caretaker_url: https://x.com/anomit
-x_post_url: https://x.com/anomit/status/2136824003755139168
+x_post_url: https://x.com/anomit/status/2137059284026613832
 currency: INR
 currency_symbol: ₹
 funding_goal_extra: 31320
@@ -25,7 +25,7 @@ upi_qr: ./media/upi-qr.png
 featured_video_url: https://youtu.be/_oC9-rRI2Ak
 featured_video_title: Pika's Pelvic Injury & Surgery Plan — Dr. Narayanmoorthy (Dr Paws, HSR Layout)
 featured_video_notes: Full orthopedic walkthrough by **Dr. Narayanmoorthy** explaining Pika's pelvic fractures, nerve status, why she needs 2 days of stabilization, and the Dec 28 sacro-iliac luxation surgery plan.
-last_updated: 2026-12-27 · 10:48 IST
+last_updated: 2026-12-27 · 11:15 IST
 ---
 
 ## Current Status
@@ -42,9 +42,12 @@ Pika is a ~2-year-old, 3.4 kg stray ginger female cat rescued from a building in
 
 ## Photos
 
-- ![Pika resting with a recovery cone and IV cannula at Vetic Hospital, Domlur](./media/pika-clinic.jpg) | In care at Vetic Domlur (Dec 24)
-- ![Pika when she showed up in the building in Bengaluru](./media/pika-found.jpg) | When found in the building (Dec 24)
-- ![Digital lateral pelvic X-ray of Pika at Vetic Hospital, Domlur](./media/pika-xray.jpg) | Pelvic X-ray at Vetic Domlur (Dec 24)
+- ![Dec 27 morning hospital update from Dr. Shanmadhi Shivabharathi at Dr Paws HSR](./media/dr-paws-dec27-update.jpg) | 2026-12-27 | Dr Paws HSR update: active, bright & passed urine + stools | bottom
+- ![Pika resting comfortably without her cone on Dec 25 evening](./media/pika-dec25-evening.jpg) | 2026-12-25 | Resting comfortably without cone (Vetic Domlur)
+- ![Pika alert in recovery on Dec 25 morning at Vetic Domlur](./media/pika-dec25.jpg) | 2026-12-25 | Alert & active in recovery (Vetic Domlur)
+- ![Pika resting with a recovery cone and IV cannula at Vetic Hospital, Domlur](./media/pika-clinic.jpg) | 2026-12-24 | In care at Vetic Domlur
+- ![Digital lateral pelvic X-ray of Pika at Vetic Hospital, Domlur](./media/pika-xray.jpg) | 2026-12-24 | Pelvic X-ray at Vetic Domlur
+- ![Pika when she showed up in the building in Bengaluru](./media/pika-found.jpg) | 2026-12-24 | When found in the building
 
 ## Videos
 
@@ -138,7 +141,7 @@ Add a new row right below the last table row above (redact personal details/UPI 
 
 ### 2026-12-27 · 10:48 IST — Dr Paws HSR morning update: active, bright & passed both urine and stools
 
-Morning check-in shared at **8:57 AM** by **Dr. Shanmadhi Shivabharathi** at **Dr Paws, HSR Layout**:
+Morning check-in shared at **8:57 AM** by **Dr. Shanmadhi Shivabharathi** at **Dr Paws, HSR Layout** (also posted on [X (@anomit)](https://x.com/anomit/status/2137059284026613832)):
 
 - **Demeanor:** Pika is **active, bright, and reactive**.
 - **Feeding:** Was **syringe fed** yesterday (Dec 26) as she settled into inpatient pre-op stabilization.
@@ -227,5 +230,5 @@ Pika's sacro-iliac luxation surgery is scheduled for **Dec 28** at **Dr Paws, HS
 
 - **Direct UPI:** `anomit@ptaxis` (scan the QR code below or tap **Copy UPI ID**)
 - **Direct contact:** Message [@anomit on X](https://x.com/anomit)
-- **Latest update & original thread:** [Dec 26 surgery & estimate update on X](https://x.com/anomit/status/2136824003755139168) · [Original Dec 24 rescue thread](https://x.com/anomit/status/2136132541182837159)
+- **Latest update & original thread:** [Dec 27 morning update on X](https://x.com/anomit/status/2137059284026613832) · [Dec 26 surgery & estimate update](https://x.com/anomit/status/2136824003755139168) · [Original Dec 24 rescue thread](https://x.com/anomit/status/2136132541182837159)
 - **Current hospital:** **Dr Paws, HSR Layout** (`Ground Floor, 551, 14th Main Road, HSR Layout Sector 7, Bengaluru 560102` · Patient ID `CG3DBF`) — previously stabilized at Vetic Hospital, Domlur (Dec 24–26)
