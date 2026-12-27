@@ -25,7 +25,7 @@ upi_qr: ./media/upi-qr.png
 featured_video_url: https://youtu.be/_oC9-rRI2Ak
 featured_video_title: Pika's Pelvic Injury & Surgery Plan — Dr. Narayanmoorthy (Dr Paws, HSR Layout)
 featured_video_notes: Full orthopedic walkthrough by **Dr. Narayanmoorthy** explaining Pika's pelvic fractures, nerve status, why she needs 2 days of stabilization, and the Dec 28 sacro-iliac luxation surgery plan.
-last_updated: 2026-12-27 · 11:15 IST
+last_updated: 2026-12-27 · 11:30 IST
 ---
 
 ## Current Status
@@ -130,6 +130,7 @@ Add a new row right below the last table row above:
 | 2026-12-26 | **Anonymous supporter** — Community contribution toward Pika's surgery & care (UPI) | 15000 | [Receipt](./contributions/20261226/anon-15000.jpg) |
 | 2026-12-26 | **Piyush Patel** — Community contribution toward Pika's surgery & care (UPI) | 1500 | [Receipt](./contributions/20261226/piyush-patel-1500.jpg) |
 | 2026-12-27 | **Mehul Ved** — Community contribution toward Pika's surgery & care (UPI) | 5000 | [Receipt](./contributions/20261227/mehul-ved-5000.jpg) |
+| 2026-12-27 | **Marva M** — Community contribution toward Pika's surgery & care (UPI) | 1000 | [Receipt](./contributions/20261227/marva-m-1000.jpg) |
 
 <!--
 HOW TO ADD A CONTRIBUTION:
@@ -138,6 +139,10 @@ Add a new row right below the last table row above (redact personal details/UPI 
 -->
 
 ## Updates Log
+
+### 2026-12-27 · 11:30 IST — 83% funded! Community support reaches ₹60,000
+
+Thank you to **Marva M** for contributing **`₹1,000`** via UPI toward Pika's Dec 28 surgery and 7-day care at Dr Paws HSR. Community contributions have now reached **`₹60,000`** across 9 supporters (**`83%`** of the `₹72,087` combined goal), bringing the remaining shortfall down to **`₹12,087`**.
 
 ### 2026-12-27 · 10:48 IST — Dr Paws HSR morning update: active, bright & passed both urine and stools
 
