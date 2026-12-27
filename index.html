@@ -57,9 +57,21 @@
 
       <div class="funding-card" id="funding-card" aria-label="Surgery funding milestone" hidden></div>
 
-      <div class="photo-strip" id="photo-strip" aria-label="Photos of Pika"></div>
+      <div class="hero-gallery" id="hero-gallery" hidden>
+        <div class="carousel-head">
+          <div class="carousel-meta">
+            <span class="carousel-label">Latest Photos &amp; Clinic Clips</span>
+            <span class="carousel-range" id="carousel-range"></span>
+          </div>
+          <div class="carousel-controls">
+            <button type="button" class="carousel-btn" id="carousel-prev" aria-label="Previous photos and clips">‹</button>
+            <button type="button" class="carousel-btn" id="carousel-next" aria-label="Next photos and clips">›</button>
+          </div>
+        </div>
+        <div class="photo-strip carousel-track" id="photo-strip" aria-label="Recent photos and clinic videos of Pika"></div>
+      </div>
       <div class="hero-media-bar" id="hero-media-bar" hidden>
-        <a class="media-jump-link" href="#videos" id="videos-jump-link">Watch rescue &amp; vet clips ↓</a>
+        <a class="media-jump-link" href="#videos" id="videos-jump-link">Browse full video gallery ↓</a>
       </div>
     </section>
 
@@ -189,10 +201,18 @@
     </div>
   </footer>
 
-  <dialog class="lightbox" id="lightbox" aria-label="Photo preview">
+  <dialog class="lightbox" id="lightbox" aria-label="Media preview">
     <div class="lightbox-inner">
-      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close photo">Close</button>
-      <img id="lightbox-img" alt="">
+      <div class="lightbox-bar">
+        <span class="lightbox-counter" id="lightbox-counter"></span>
+        <div class="lightbox-bar-actions">
+          <button type="button" class="lightbox-nav-btn" id="lightbox-prev" aria-label="Previous item">‹ Prev</button>
+          <button type="button" class="lightbox-nav-btn" id="lightbox-next" aria-label="Next item">Next ›</button>
+          <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close preview">Close</button>
+        </div>
+      </div>
+      <img id="lightbox-img" alt="" hidden>
+      <video id="lightbox-video" controls playsinline preload="metadata" hidden></video>
       <p class="lightbox-caption" id="lightbox-caption"></p>
     </div>
   </dialog>
