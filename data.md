@@ -2,38 +2,42 @@
 name: Pika
 title: Pika Rescue
 subtitle: Stray ginger tabby (~2 yrs, 3.4 kg, Female) · Bengaluru
-status: Surgery Today (Dec 28, 10 AM) · Dr Paws HSR
-status_tone: urgent
+status: Post-Op Recovery at Dr Paws HSR · Surgery Successful
+status_tone: stable
 hospital: Dr Paws, HSR Layout, Bengaluru
-boarding_label: Surgery & Care Plan
-boarding_until: Surgery Dec 28 (10 AM) · 7-day care
+boarding_label: Post-Op Care Plan
+boarding_until: 5d post-op (+3d ext. buffer)
 caretaker: Anomit (@anomit)
 caretaker_url: https://x.com/anomit
 x_post_url: https://x.com/anomit/status/2137059284026613832
 currency: INR
 currency_symbol: ₹
-funding_goal_extra: 16320
-surgery_date: Dec 28 (10 AM)
+funding_goal_extra: 21420
+surgery_date: Done Dec 28
 funding_deadline: Dec 30
-funding_note: Community support has reached **₹77,500** across 13 contributions, covering the **₹72,087** initial estimate (`₹20,767` Vetic finalized + `₹51,320` Dr Paws pre-op discounted estimate). These are pre-surgery estimates — additional post-op medications, inpatient days, or follow-up costs may still arise depending on recovery. **₹35,000** is paid to Dr Paws so far; **₹16,320** of the initial estimate is due by **Dec 30**.
-estimate_title: Remaining Initial Dr Paws Estimate: ₹16,320 (by Dec 30)
-estimate_summary: Dr Paws' pre-surgery 7-day estimate is **₹62,470** gross (`DDNZAD`, Patient ID `CG3DBF`), discounted to **₹51,320** after 20% off in-house services (**actual post-surgery billing may vary**). **₹35,000** has been paid across two advances (**₹20,000** on Dec 26 + **₹15,000** on Dec 27), leaving **₹16,320** on the initial estimate due latest by **Dec 30**.
+funding_covered_title: Revised estimate covered
+funding_covered_sub: Includes +3 days est. extended stay · extra meds/physio TBD
+funding_due_sub: ₹16,320 initial + ₹5,100 (+3d est.)
+funding_note: **Revised target (`₹77,187`):** Added **+3 days potential extended inpatient stay (`+₹5,100` after 20% off)** based directly on Dr Paws' estimate PDF (`₹1,175/day` boarding + `₹950/day` nursing & monitoring = `₹2,125/day` gross → **`₹1,700/day`** discounted × 3) because the surgeon noted her 5-day post-op stay may need extending for close monitoring. **₹77,500** raised across 13 receipts covers this revised projection, though extra post-op medications, nerve supplements, follow-ups, or physiotherapy are not yet included.
+estimate_title: Revised Dr Paws Est. Remaining: ₹21,420 (₹16,320 initial + ₹5,100 for +3 extra days)
+estimate_summary: Original 7-day estimate (`DDNZAD`, Patient ID `CG3DBF`) is **₹62,470** gross (**₹51,320** after 20% off in-house services), with **₹35,000** paid so far (**₹16,320** remaining by **Dec 30**). Because the surgeon noted Pika may need extended inpatient surveillance post-op, we transparently added **+3 days of boarding (`₹940/day`) + nursing & monitoring (`₹760/day`) = ₹5,100** (20% off `₹6,375` PDF rates), bringing the revised Dr Paws projection to **₹56,420** (**₹21,420** remaining, excluding any extra meds or physiotherapy).
 estimate_pdf: ./invoices/20261226/dr-paws-treatment-estimate.pdf
 upi_id: anomit@ptaxis
 upi_name: Anomit Ghosh
 upi_qr: ./media/upi-qr.png
 featured_video_url: https://youtu.be/_oC9-rRI2Ak
 featured_video_title: Pika's Pelvic Injury & Surgery Plan — Dr. Narayanmoorthy (Dr Paws, HSR Layout)
-featured_video_notes: Full orthopedic walkthrough by **Dr. Narayanmoorthy** explaining Pika's pelvic fractures, nerve status, why she needs 2 days of stabilization, and the Dec 28 sacro-iliac luxation surgery plan.
-last_updated: 2026-12-28 · 15:01 IST
+featured_video_notes: Pre-op orthopedic walkthrough by **Dr. Narayanmoorthy** explaining Pika's pelvic fractures, nerve status, and the sacro-iliac luxation surgery completed on Dec 28.
+last_updated: 2026-12-28 · 15:23 IST
 ---
 
 ## Current Status
 
 Pika is a ~2-year-old, 3.4 kg stray ginger female cat rescued from a building in Bengaluru after severe pelvic trauma. Following two days of initial stabilization at **Vetic Hospital, Domlur** (`Patient ID: BWC7H`), she was **discharged on Dec 26** and admitted to **Dr Paws, HSR Layout** (`Patient ID: CG3DBF`) under orthopedic surgeon **Dr. Narayanmoorthy**.
 
-- **Dec 28 pre-surgery check-in (Dr Paws HSR · 8:06 AM):** Pika is **active**, treatment is going according to plan, and she has been **fasted since 4:00 AM** ahead of **sacro-iliac luxation surgery scheduled for 10:00 AM today (Dec 28)** under **Dr. Narayanmoorthy** (hospital calling shortly for surgical consent).
-- **Initial pre-op estimate covered (`₹77,500` raised across 13 contributions):** Thank you to everyone who has contributed — community support has reached **₹77,500**, covering the **₹72,087** initial projection (**₹20,767** finalized at Vetic + **₹51,320** Dr Paws discounted pre-surgery estimate). Note that Dr Paws' figures are pre-surgery estimates and additional costs may still arise after surgery depending on recovery, medications, or inpatient stay. **₹35,000** has been paid to Dr Paws so far, with **₹16,320** remaining on the initial estimate by **Dec 30**.
+- **Dec 28 post-surgery debrief — surgery successful (Dr Paws HSR):** Sacro-iliac luxation correction went smoothly! The surgeon reduced and fixed the dislocation and **relieved the physical pinch on Pika's sciatic nerve** (exiting at **L7–S1 / cauda equina**). **Crucially, the nerve was NOT transected (not severed)** — though the dislocated pelvis had compressed its functional/motor axons continuously for ~3–4 days (nerve cell bodies near the spinal cord remain intact).
+- **Nerve recovery outlook & rehab:** Now that the pinch is removed, the nerve must heal on its own supported by **nerve supplementation**. The surgeon shared that **~70% of cases** see good nerve regeneration post-surgery, while in **~30% of prolonged-compression cases** recovery can take **3–4 months**. Pain can be managed/removed, while hindlimb motor control may take time to return; **physiotherapy (including water therapy)** can be added later based on monitoring.
+- **Extended inpatient stay & transparent revised target (`₹77,187`):** Pika is planned for **5 days of post-op inpatient monitoring** (completing the initial 7-day stay: 2 pre-op + 5 post-op), and the surgeon explicitly noted her stay may be **extended if needed** for closer surveillance or adding physio. To be completely upfront, we added **+3 days of extended stay (`+₹5,100` after 20% off)** using exact rates from Dr Paws' estimate PDF (`DDNZAD`): **`₹1,175/day`** boarding (`₹940/day` discounted → **`₹2,820`**) + **`₹950/day`** nursing & monitoring (`₹760/day` discounted → **`₹2,280`**). This raises the projected total from `₹72,087` to **`₹77,187`** (**`₹77,500`** raised across 13 receipts; excludes any additional post-op medications, nerve supplements, follow-up X-rays, or physio if added).
 - **Dec 27 morning hospital update (Dr. Shanmadhi Shivabharathi, Dr Paws HSR · 8:57 AM):** Pika was **active, bright, and reactive**, was syringe fed on Dec 26, and **passed both urine and stools** — an encouraging pre-op milestone after earlier fecal retention.
 - **Spontaneous urination & strong appetite (Dec 26):** Pika passed urine on her own at **12:30 AM** without manual bladder compression, was bright, alert, and responsive (`BAR`), and ate a full pouch of Sheba wet food at noon before discharge.
 - **Normal manual platelet count (`5.9 lakh/mm³`):** Yesterday's low automated platelet reading (`196`) was caused by platelet clumping; today's manual smear confirmed a healthy **5.9 lakh/mm³** (ref `1.6–8`).
@@ -75,9 +79,10 @@ Drop a web-ready MP4 under `media/videos/` and add a row to the table above (Pos
 
 - [x] **Emergency admission & diagnostics at Vetic Domlur (Dec 24–25)** — Baseline CBC, LFT, KFT, 4 pelvic/body X-rays, IV fluids, antibiotics, enema, and repeat CBC (`WBC 30.9 → 20.2 × 10⁹/L`).
 - [x] **Vetic discharge, platelet retest & transfer to Dr Paws HSR (Dec 26)** — Discharged `BAR` after spontaneous urination overnight; manual platelet smear confirmed normal (`5.9 lakh/mm³`); admitted to Dr Paws HSR under Dr. Narayanmoorthy with `₹20,000` advance paid.
-- [x] **2-day pre-op stabilization & initial funding estimate (Dec 26–28)** — Active, bright, and reactive through stabilization; passed both urine and stools; community funding reached **₹77,500**, covering the initial `₹72,087` projection (`₹16,320` remaining on Dr Paws' initial estimate due by Dec 30; final post-surgery costs TBD).
-- [~] **Sacro-iliac luxation surgery & post-op care (Dec 28 – Jan 2)** — Fasted since 4:00 AM and scheduled for **10:00 AM surgery today (Dec 28)** with Dr. Narayanmoorthy, followed by inpatient monitoring, Robert Jones bandaging, laser therapy, and post-op radiographs.
-- [ ] **Medical foster & adoption** — Transition Pika to a safe indoor foster or adoptive home in Bengaluru once cleared for discharge after strict cage rest.
+- [x] **2-day pre-op stabilization (Dec 26–28)** — Active, bright, and reactive through stabilization; passed both urine and stools; cleared for surgery after fasting from 4:00 AM on Dec 28.
+- [x] **Sacro-iliac luxation surgery & sciatic nerve decompression (Dec 28)** — Completed successfully at Dr Paws HSR; dislocation fixed and the 3–4 day pinch on Pika's L7–S1 sciatic nerve relieved (nerve intact, not severed).
+- [~] **Post-op inpatient monitoring & nerve recovery (Dec 28 – Jan 2, extendable +3 days)** — 5 days post-op surveillance (completing the 7-day plan) with nerve supplementation, pain control, bandaging, laser therapy, and post-op imaging; budgeted **+3 extra inpatient days (`+₹5,100` discounted)** in case monitoring or physiotherapy requires an extended stay.
+- [ ] **Medical foster, physiotherapy & adoption** — Transition Pika to a safe indoor foster or adoptive home in Bengaluru once cleared for discharge, with ongoing nerve recovery monitoring (and physiotherapy / water therapy if recommended).
 
 ## Medical Reports
 
@@ -145,6 +150,15 @@ Add a new row right below the last table row above (redact personal details/UPI 
 -->
 
 ## Updates Log
+
+### 2026-12-28 · 15:23 IST — Surgery successful! Sciatic nerve intact (not severed) & target revised to ₹77,187 for potential +3-day extended stay
+
+Spoke with Pika's orthopedic surgeon right after her sacro-iliac luxation surgery at **Dr Paws, HSR Layout** — the procedure went **successfully**:
+
+- **What was fixed & found:** The surgeon reduced and stabilized the sacro-iliac luxation and **removed the physical pinch on Pika's sciatic nerve** (exiting at the **L7–S1 / cauda equina** level). Importantly, the nerve was **not transected (not severed)** — however, the dislocated pelvis had compressed its functional/motor axons continuously for ~3–4 days (while the nerve cell bodies near the spinal cord remain intact).
+- **Nerve recovery outlook:** Now that the compression is relieved, the nerve must heal on its own with **nerve supplementation**. The surgeon noted that **~70% of cases** see good nerve regeneration after surgery, while **~30% of prolonged-compression cases** can take **3–4 months** to regenerate. Pain can be managed/removed, whereas hindlimb motor control may take time to recover — **physiotherapy (such as water therapy)** can be added later if needed.
+- **Hospital stay & transparent funding adjustment (`₹72,087 → ₹77,187`):** Pika is scheduled for **5 days of post-op surveillance** (completing the initial 7-day plan: 2 days pre-op + 5 days post-op), and the surgeon advised that her stay may be **extended if needed** for continued monitoring or starting physiotherapy. To be completely clear and honest on this tracker, we added **+3 days of extended inpatient stay (`+₹5,100` after Dr Paws' 20% in-house service discount)** pulled directly from [Dr Paws' estimate PDF](./invoices/20261226/dr-paws-treatment-estimate.pdf) (`DDNZAD`): **`Full-Day Boarding`** (`₹1,175/day × 3 = ₹3,525` → **`₹2,820`** after 20% off, `₹940/day`) + **`Full-Day Nursing & Monitoring`** (`₹950/day × 3 = ₹2,850` → **`₹2,280`** after 20% off, `₹760/day`).
+- **Revised projected target (`₹77,187`):** `₹20,767` Vetic finalized + `₹35,000` Dr Paws paid + `₹16,320` initial Dr Paws remaining + `₹5,100` estimated 3-day extension. Community contributions (`₹77,500` across 13 receipts) cover this revised boarding/monitoring projection, though **extra post-op medications, nerve supplements, follow-up X-rays, or physiotherapy sessions are not yet included** — final clinic billing will be posted transparently with receipts.
 
 ### 2026-12-28 · 15:01 IST — Community support reaches ₹77,500 (13 contributions)
 
@@ -258,7 +272,7 @@ Write a short update here. You can include bullet points or a new photo like:
 
 ## How to Help
 
-Pika's sacro-iliac luxation surgery is scheduled for **10:00 AM today (Dec 28)** at **Dr Paws, HSR Layout**. Community contributions have reached **`₹77,500`** across 13 supporters, covering the **`₹72,087`** initial pre-surgery estimate — however, final post-surgery billing, medications, follow-up X-rays, and recovery care could still require additional funds. Contributions, sharing this tracker, or connecting us with an experienced Bengaluru medical foster/adoptive home for post-op cage rest all remain very helpful:
+Pika's sacro-iliac luxation surgery on **Dec 28** at **Dr Paws, HSR Layout** went **successfully**, and she is now in **5-day post-op inpatient monitoring** (with a **+3-day extended stay** transparently budgeted into our revised **`₹77,187`** estimate in case she needs extra surveillance). While **`₹77,500`** raised across 13 supporters covers this revised boarding/monitoring projection, additional post-op medications, nerve supplements, follow-up X-rays, or physiotherapy (such as water therapy) could still add costs — and we are actively looking for an **experienced Bengaluru medical foster or adoptive home** for her post-op recovery:
 
 - **Direct UPI:** `anomit@ptaxis` (scan the QR code below or tap **Copy UPI ID**)
 - **Direct contact:** Message [@anomit on X](https://x.com/anomit)
