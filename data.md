@@ -15,7 +15,7 @@ currency_symbol: ₹
 funding_goal_extra: 16320
 surgery_date: Dec 28 (10 AM)
 funding_deadline: Dec 30
-funding_note: Community support has reached **₹75,000** across 10 contributions, covering the **₹72,087** initial estimate (`₹20,767` Vetic finalized + `₹51,320` Dr Paws pre-op discounted estimate). These are pre-surgery estimates — additional post-op medications, inpatient days, or follow-up costs may still arise depending on recovery. **₹35,000** is paid to Dr Paws so far; **₹16,320** of the initial estimate is due by **Dec 30**.
+funding_note: Community support has reached **₹76,000** across 11 contributions, covering the **₹72,087** initial estimate (`₹20,767` Vetic finalized + `₹51,320` Dr Paws pre-op discounted estimate). These are pre-surgery estimates — additional post-op medications, inpatient days, or follow-up costs may still arise depending on recovery. **₹35,000** is paid to Dr Paws so far; **₹16,320** of the initial estimate is due by **Dec 30**.
 estimate_title: Remaining Initial Dr Paws Estimate: ₹16,320 (by Dec 30)
 estimate_summary: Dr Paws' pre-surgery 7-day estimate is **₹62,470** gross (`DDNZAD`, Patient ID `CG3DBF`), discounted to **₹51,320** after 20% off in-house services (**actual post-surgery billing may vary**). **₹35,000** has been paid across two advances (**₹20,000** on Dec 26 + **₹15,000** on Dec 27), leaving **₹16,320** on the initial estimate due latest by **Dec 30**.
 estimate_pdf: ./invoices/20261226/dr-paws-treatment-estimate.pdf
@@ -25,7 +25,7 @@ upi_qr: ./media/upi-qr.png
 featured_video_url: https://youtu.be/_oC9-rRI2Ak
 featured_video_title: Pika's Pelvic Injury & Surgery Plan — Dr. Narayanmoorthy (Dr Paws, HSR Layout)
 featured_video_notes: Full orthopedic walkthrough by **Dr. Narayanmoorthy** explaining Pika's pelvic fractures, nerve status, why she needs 2 days of stabilization, and the Dec 28 sacro-iliac luxation surgery plan.
-last_updated: 2026-12-28 · 08:16 IST
+last_updated: 2026-12-28 · 12:33 IST
 ---
 
 ## Current Status
@@ -33,7 +33,7 @@ last_updated: 2026-12-28 · 08:16 IST
 Pika is a ~2-year-old, 3.4 kg stray ginger female cat rescued from a building in Bengaluru after severe pelvic trauma. Following two days of initial stabilization at **Vetic Hospital, Domlur** (`Patient ID: BWC7H`), she was **discharged on Dec 26** and admitted to **Dr Paws, HSR Layout** (`Patient ID: CG3DBF`) under orthopedic surgeon **Dr. Narayanmoorthy**.
 
 - **Dec 28 pre-surgery check-in (Dr Paws HSR · 8:06 AM):** Pika is **active**, treatment is going according to plan, and she has been **fasted since 4:00 AM** ahead of **sacro-iliac luxation surgery scheduled for 10:00 AM today (Dec 28)** under **Dr. Narayanmoorthy** (hospital calling shortly for surgical consent).
-- **Initial pre-op estimate covered (`₹75,000` raised across 10 contributions):** Thank you to everyone who has contributed — a new **₹15,000** anonymous contribution today brings community support to **₹75,000**, covering the **₹72,087** initial projection (**₹20,767** finalized at Vetic + **₹51,320** Dr Paws discounted pre-surgery estimate). Note that Dr Paws' figures are pre-surgery estimates and additional costs may still arise after surgery depending on recovery, medications, or inpatient stay. **₹35,000** has been paid to Dr Paws so far, with **₹16,320** remaining on the initial estimate by **Dec 30**.
+- **Initial pre-op estimate covered (`₹76,000` raised across 11 contributions):** Thank you to everyone who has contributed — community support has reached **₹76,000**, covering the **₹72,087** initial projection (**₹20,767** finalized at Vetic + **₹51,320** Dr Paws discounted pre-surgery estimate). Note that Dr Paws' figures are pre-surgery estimates and additional costs may still arise after surgery depending on recovery, medications, or inpatient stay. **₹35,000** has been paid to Dr Paws so far, with **₹16,320** remaining on the initial estimate by **Dec 30**.
 - **Dec 27 morning hospital update (Dr. Shanmadhi Shivabharathi, Dr Paws HSR · 8:57 AM):** Pika was **active, bright, and reactive**, was syringe fed on Dec 26, and **passed both urine and stools** — an encouraging pre-op milestone after earlier fecal retention.
 - **Spontaneous urination & strong appetite (Dec 26):** Pika passed urine on her own at **12:30 AM** without manual bladder compression, was bright, alert, and responsive (`BAR`), and ate a full pouch of Sheba wet food at noon before discharge.
 - **Normal manual platelet count (`5.9 lakh/mm³`):** Yesterday's low automated platelet reading (`196`) was caused by platelet clumping; today's manual smear confirmed a healthy **5.9 lakh/mm³** (ref `1.6–8`).
@@ -75,7 +75,7 @@ Drop a web-ready MP4 under `media/videos/` and add a row to the table above (Pos
 
 - [x] **Emergency admission & diagnostics at Vetic Domlur (Dec 24–25)** — Baseline CBC, LFT, KFT, 4 pelvic/body X-rays, IV fluids, antibiotics, enema, and repeat CBC (`WBC 30.9 → 20.2 × 10⁹/L`).
 - [x] **Vetic discharge, platelet retest & transfer to Dr Paws HSR (Dec 26)** — Discharged `BAR` after spontaneous urination overnight; manual platelet smear confirmed normal (`5.9 lakh/mm³`); admitted to Dr Paws HSR under Dr. Narayanmoorthy with `₹20,000` advance paid.
-- [x] **2-day pre-op stabilization & initial funding estimate (Dec 26–28)** — Active, bright, and reactive through stabilization; passed both urine and stools; community funding reached **₹75,000**, covering the initial `₹72,087` projection (`₹16,320` remaining on Dr Paws' initial estimate due by Dec 30; final post-surgery costs TBD).
+- [x] **2-day pre-op stabilization & initial funding estimate (Dec 26–28)** — Active, bright, and reactive through stabilization; passed both urine and stools; community funding reached **₹76,000**, covering the initial `₹72,087` projection (`₹16,320` remaining on Dr Paws' initial estimate due by Dec 30; final post-surgery costs TBD).
 - [~] **Sacro-iliac luxation surgery & post-op care (Dec 28 – Jan 2)** — Fasted since 4:00 AM and scheduled for **10:00 AM surgery today (Dec 28)** with Dr. Narayanmoorthy, followed by inpatient monitoring, Robert Jones bandaging, laser therapy, and post-op radiographs.
 - [ ] **Medical foster & adoption** — Transition Pika to a safe indoor foster or adoptive home in Bengaluru once cleared for discharge after strict cage rest.
 
@@ -134,6 +134,7 @@ Add a new row right below the last table row above:
 | 2026-12-27 | **Mehul Ved** — Community contribution toward Pika's surgery & care (UPI) | 5000 | [Receipt](./contributions/20261227/mehul-ved-5000.jpg) |
 | 2026-12-27 | **Marva M** — Community contribution toward Pika's surgery & care (UPI) | 1000 | [Receipt](./contributions/20261227/marva-m-1000.jpg) |
 | 2026-12-28 | **Anonymous supporter** — Community contribution toward Pika's surgery & care (UPI; brings total to ₹75,000 — covers initial pre-op estimate) | 15000 | [Receipt](./contributions/20261228/anon-15000.jpg) |
+| 2026-12-28 | **Suyash Kumar** — Community contribution toward Pika's surgery & post-op care (UPI) | 1000 | [Receipt](./contributions/20261228/suyash-kumar-1000.jpg) |
 
 <!--
 HOW TO ADD A CONTRIBUTION:
@@ -142,6 +143,10 @@ Add a new row right below the last table row above (redact personal details/UPI 
 -->
 
 ## Updates Log
+
+### 2026-12-28 · 12:33 IST — Community support reaches ₹76,000 (11 contributions)
+
+Thank you to **Suyash Kumar** for contributing **`₹1,000`** via UPI toward Pika's surgery and post-op care, bringing total community contributions to **`₹76,000`** across 11 receipts.
 
 ### 2026-12-28 · 08:11 IST — Initial estimate covered (₹75,000 raised) & surgery scheduled for 10:00 AM today
 
@@ -247,7 +252,7 @@ Write a short update here. You can include bullet points or a new photo like:
 
 ## How to Help
 
-Pika's sacro-iliac luxation surgery is scheduled for **10:00 AM today (Dec 28)** at **Dr Paws, HSR Layout**. Community contributions have reached **`₹75,000`** across 10 supporters, covering the **`₹72,087`** initial pre-surgery estimate — however, final post-surgery billing, medications, follow-up X-rays, and recovery care could still require additional funds. Contributions, sharing this tracker, or connecting us with an experienced Bengaluru medical foster/adoptive home for post-op cage rest all remain very helpful:
+Pika's sacro-iliac luxation surgery is scheduled for **10:00 AM today (Dec 28)** at **Dr Paws, HSR Layout**. Community contributions have reached **`₹76,000`** across 11 supporters, covering the **`₹72,087`** initial pre-surgery estimate — however, final post-surgery billing, medications, follow-up X-rays, and recovery care could still require additional funds. Contributions, sharing this tracker, or connecting us with an experienced Bengaluru medical foster/adoptive home for post-op cage rest all remain very helpful:
 
 - **Direct UPI:** `anomit@ptaxis` (scan the QR code below or tap **Copy UPI ID**)
 - **Direct contact:** Message [@anomit on X](https://x.com/anomit)
