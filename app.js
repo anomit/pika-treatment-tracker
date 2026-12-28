@@ -747,13 +747,15 @@
           shortfallEl.textContent = formatCurrency(shortfall, symbol, currency);
           const sub = document.createElement("span");
           sub.className = "funding-shortfall-sub";
-          sub.textContent = "remaining on initial surgery & 7-day estimate";
+          sub.textContent = meta.funding_shortfall_sub || "remaining on revised care estimate";
           shortfallEl.appendChild(sub);
         } else {
-          shortfallEl.textContent = "Initial estimate covered";
+          shortfallEl.textContent = meta.funding_covered_title || "Current estimate covered";
           const sub = document.createElement("span");
           sub.className = "funding-shortfall-sub";
-          sub.textContent = "Pre-op estimate covered · post-surgery costs may still vary";
+          sub.textContent =
+            meta.funding_covered_sub ||
+            "Current projection covered · post-op meds/physio may still vary";
           shortfallEl.appendChild(sub);
         }
 
@@ -817,9 +819,11 @@
             label: "Est. Due to Dr Paws",
             val: formatCurrency(remainingClinicDue, symbol, currency),
             cls: "is-due",
-            sub: meta.funding_deadline
-              ? `Initial est. · by ${meta.funding_deadline}`
-              : "Initial estimate",
+            sub:
+              meta.funding_due_sub ||
+              (meta.funding_deadline
+                ? `Est. balance · by ${meta.funding_deadline}`
+                : "Current estimate"),
           },
         ];
 
