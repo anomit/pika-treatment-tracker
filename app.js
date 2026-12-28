@@ -747,23 +747,19 @@
           shortfallEl.textContent = formatCurrency(shortfall, symbol, currency);
           const sub = document.createElement("span");
           sub.className = "funding-shortfall-sub";
-          sub.textContent = "remaining to cover surgery & 7-day care";
+          sub.textContent = "remaining on initial surgery & 7-day estimate";
           shortfallEl.appendChild(sub);
         } else {
-          const surplus = Math.max(0, contributionsTotal - totalFundingGoal);
-          shortfallEl.textContent = "Target met!";
+          shortfallEl.textContent = "Initial estimate covered";
           const sub = document.createElement("span");
           sub.className = "funding-shortfall-sub";
-          sub.textContent =
-            surplus > 0
-              ? `Thank you for covering Pika's surgery & 7-day care (+${formatCurrency(surplus, symbol, currency)} post-op buffer)`
-              : "Thank you for covering Pika's surgery & 7-day care";
+          sub.textContent = "Pre-op estimate covered · post-surgery costs may still vary";
           shortfallEl.appendChild(sub);
         }
 
         const pctPill = document.createElement("span");
         pctPill.className = "funding-pct-pill";
-        pctPill.textContent = `${pct}% funded`;
+        pctPill.textContent = shortfall > 0 ? `${pct}% of est.` : "100% of est.";
         headlineRow.append(shortfallEl, pctPill);
 
         const barWrap = document.createElement("div");
@@ -796,7 +792,7 @@
         const rightSpan = document.createElement("span");
         const goalStrong = document.createElement("strong");
         goalStrong.textContent = formatCurrency(totalFundingGoal, symbol, currency);
-        rightSpan.append(document.createTextNode("Total goal: "), goalStrong);
+        rightSpan.append(document.createTextNode("Current estimate: "), goalStrong);
         barCap.append(leftSpan, rightSpan);
 
         barWrap.append(track, barCap);
@@ -818,17 +814,12 @@
             sub: "Vetic + Dr Paws advances",
           },
           {
-            label: "Due to Dr Paws",
+            label: "Est. Due to Dr Paws",
             val: formatCurrency(remainingClinicDue, symbol, currency),
             cls: "is-due",
-            sub:
-              shortfall <= 0
-                ? meta.funding_deadline
-                  ? `Covered · clear by ${meta.funding_deadline}`
-                  : "Covered by funds raised"
-                : meta.funding_deadline
-                  ? `By ${meta.funding_deadline}`
-                  : "Before surgery",
+            sub: meta.funding_deadline
+              ? `Initial est. · by ${meta.funding_deadline}`
+              : "Initial estimate",
           },
         ];
 
