@@ -750,10 +750,14 @@
           sub.textContent = "remaining to cover surgery & 7-day care";
           shortfallEl.appendChild(sub);
         } else {
-          shortfallEl.textContent = "Milestone reached";
+          const surplus = Math.max(0, contributionsTotal - totalFundingGoal);
+          shortfallEl.textContent = "Target met!";
           const sub = document.createElement("span");
           sub.className = "funding-shortfall-sub";
-          sub.textContent = "Thank you for covering Pika's surgery & care";
+          sub.textContent =
+            surplus > 0
+              ? `Thank you for covering Pika's surgery & 7-day care (+${formatCurrency(surplus, symbol, currency)} post-op buffer)`
+              : "Thank you for covering Pika's surgery & 7-day care";
           shortfallEl.appendChild(sub);
         }
 
@@ -811,13 +815,20 @@
             label: "Paid to Clinics",
             val: totalFormatted,
             cls: "",
-            sub: "Vetic + Dr Paws advance",
+            sub: "Vetic + Dr Paws advances",
           },
           {
             label: "Due to Dr Paws",
             val: formatCurrency(remainingClinicDue, symbol, currency),
             cls: "is-due",
-            sub: meta.funding_deadline ? `By ${meta.funding_deadline}` : "Before surgery",
+            sub:
+              shortfall <= 0
+                ? meta.funding_deadline
+                  ? `Covered · clear by ${meta.funding_deadline}`
+                  : "Covered by funds raised"
+                : meta.funding_deadline
+                  ? `By ${meta.funding_deadline}`
+                  : "Before surgery",
           },
         ];
 
