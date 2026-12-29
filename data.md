@@ -9,7 +9,7 @@ boarding_label: Post-Op Care Plan
 boarding_until: 5d post-op (+3d ext. buffer)
 caretaker: Anomit (@anomit)
 caretaker_url: https://x.com/anomit
-x_post_url: https://x.com/anomit/status/2137059284026613832
+x_post_url: https://x.com/anomit/status/2137843612813754577
 currency: INR
 currency_symbol: ₹
 funding_goal_extra: 1420
@@ -28,13 +28,14 @@ upi_qr: ./media/upi-qr.png
 featured_video_url: https://youtu.be/_oC9-rRI2Ak
 featured_video_title: Pika's Pelvic Injury & Surgery Plan — Dr. Narayanmoorthy (Dr Paws, HSR Layout)
 featured_video_notes: Pre-op orthopedic walkthrough by **Dr. Narayanmoorthy** explaining Pika's pelvic fractures, nerve status, and the sacro-iliac luxation surgery completed on Dec 28.
-last_updated: 2026-12-29 · 14:52 IST
+last_updated: 2026-12-29 · 15:03 IST
 ---
 
 ## Current Status
 
 Pika is a ~2-year-old, 3.4 kg stray ginger female cat rescued from a building in Bengaluru after severe pelvic trauma. Following two days of initial stabilization at **Vetic Hospital, Domlur** (`Patient ID: BWC7H`), she was **discharged on Dec 26** and admitted to **Dr Paws, HSR Layout** (`Patient ID: CG3DBF`) under orthopedic surgeon **Dr. Narayanmoorthy**.
 
+- **Dec 29 post-surgery Day 2 check-in (Dr. Shanmadhi, Dr Paws HSR · 7:13–8:09 AM):** Overnight after surgery Pika was **alert with all vitals normal**, though unsettled by her e-collar (initially resisting force-feeding and had not peed or pooped yet). Good follow-up at **8:09 AM**: **Pika ate her food** — she is being monitored closely today (Day 2 video and hospital update added to the gallery above).
 - **Dec 28 post-surgery debrief — surgery successful (Dr Paws HSR):** Sacro-iliac luxation correction went smoothly! The surgeon reduced and fixed the dislocation and **relieved the physical pinch on Pika's sciatic nerve** (exiting at **L7–S1 / cauda equina**). **Crucially, the nerve was NOT transected (not severed)** — though the dislocated pelvis had compressed its functional/motor axons continuously for ~3–4 days (nerve cell bodies near the spinal cord remain intact).
 - **Nerve recovery outlook & rehab:** Now that the pinch is removed, the nerve must heal on its own supported by **nerve supplementation**. The surgeon shared that **~70% of cases** see good nerve regeneration post-surgery, while in **~30% of prolonged-compression cases** recovery can take **3–4 months**. Pain can be managed/removed, while hindlimb motor control may take time to return; **physiotherapy (including water therapy)** can be added later based on monitoring.
 - **Extended inpatient stay, pre-op tests & clinic payments (`₹75,767` paid · `₹77,187` 10-day projection):** Pika is planned for **5 days of post-op inpatient monitoring** (completing the initial 7-day stay: 2 pre-op + 5 post-op), and the surgeon noted her stay may be **extended if needed** for closer surveillance or physio (`+3 days` est. at **`+₹5,100`** after 20% off `DDNZAD` rates: `₹940/day` boarding + `₹760/day` nursing & monitoring). On **Dec 29**, we transferred a further **`₹20,000`** to Dr Paws (**`₹55,000`** total paid to Dr Paws; **`₹75,767`** across both clinics) — **`₹3,680` above the initial `₹51,320` estimate** to cover an extra pre-surgery X-ray and CBC test that were required before surgery and maintain a buffer on account for extended stay, extra medications, or therapy (**`₹77,500`** raised across 13 receipts; final itemized billing reconciled at discharge).
@@ -46,6 +47,7 @@ Pika is a ~2-year-old, 3.4 kg stray ginger female cat rescued from a building in
 
 ## Photos
 
+- ![Dec 29 post-surgery Day 2 hospital check-in from Dr. Shanmadhi at Dr Paws HSR: vitals normal and ate food at 8:09 AM](./media/dr-paws-dec29-postop-update.jpg) | 2026-12-29 | Post-op Day 2 update: vitals normal & ate food at 8:09 AM | 72%
 - ![Dec 28 8:06 AM pre-surgery update from Dr Paws HSR: active, fasted since 4 AM, surgery at 10 AM](./media/dr-paws-dec28-surgery-morning.jpg) | 2026-12-28 | Pre-op update: active, fasted since 4 AM · surgery at 10 AM | bottom
 - ![Dec 27 morning hospital update from Dr. Shanmadhi Shivabharathi at Dr Paws HSR](./media/dr-paws-dec27-update.jpg) | 2026-12-27 | Dr Paws HSR update: active, bright & passed urine + stools | bottom
 - ![Pika resting comfortably without her cone on Dec 25 evening](./media/pika-dec25-evening.jpg) | 2026-12-25 | Resting comfortably without cone (Vetic Domlur)
@@ -58,6 +60,8 @@ Pika is a ~2-year-old, 3.4 kg stray ginger female cat rescued from a building in
 
 | Date | Title | Notes | Video | Poster |
 | --- | --- | --- | --- | --- |
+| 2026-12-29 | Post-surgery Day 2 — alert in recovery kennel at Dr Paws HSR (0:24) | Pika resting alert in her e-collar on Day 2 post-op after eating at 8:09 AM with all vitals normal | ./media/videos/dec29-postop-day2.mp4 | ./media/videos/dec29-postop-day2-poster.jpg |
+| 2026-12-28 | Post-surgery Day 1 — resting after surgery at Dr Paws HSR (0:11) | Resting comfortably on warm bedding right after successful sacro-iliac luxation surgery | ./media/videos/dec28-postop.mp4 | ./media/videos/dec28-postop-poster.jpg |
 | 2026-12-26 | Orthopedic exam with Dr. Narayanmoorthy at Dr Paws HSR (0:18) | Pika eagerly licking a treat while Dr. Narayanmoorthy assesses her spine and pelvis | ./media/videos/dec26-dr-paws-exam.mp4 | ./media/videos/dec26-dr-paws-exam-poster.jpg |
 | 2026-12-26 | Post-consult update from Dr Paws HSR (0:24) | Anomit & Dr. Narayanmoorthy confirming admission for 2-day stabilization and Dec 28 surgery | ./media/videos/dec26-dr-paws-update.mp4 | ./media/videos/dec26-dr-paws-update-poster.jpg |
 | 2026-12-25 | Attempting to bear weight on hindlimbs (0:07) | Clinic staff shared Pika trying to put weight on her hind legs during her evening check (5:27 PM) | ./media/videos/dec25-hindlimbs.mp4 | ./media/videos/dec25-hindlimbs-poster.jpg |
@@ -152,6 +156,15 @@ Add a new row right below the last table row above (redact personal details/UPI 
 
 ## Updates Log
 
+### 2026-12-29 · 15:03 IST — Post-surgery Day 2 update: alert, all vitals normal & ate food at 8:09 AM
+
+Shared post-surgery Day 2 media and inpatient check-in from **Dr. Shanmadhi** at **Dr Paws, HSR Layout** on [X (@anomit)](https://x.com/anomit/status/2137843612813754577):
+
+- **Overnight IPD (`7:13 AM`):** Post-surgery Pika was **alert with all vitals normal**, though unsettled by her e-collar (initially resisting force-feeding and had not peed or pooped overnight), so the team is closely monitoring her today.
+- **Morning feeding (`8:09 AM`):** Follow-up message confirmed **Pika had her food**! Added her Day 2 recovery clip (`0:24`) and Day 1 post-surgery clip (`0:11`) to the top of the gallery above.
+
+![Dec 29 post-surgery Day 2 hospital check-in from Dr. Shanmadhi at Dr Paws HSR](./media/dr-paws-dec29-postop-update.jpg)
+
 ### 2026-12-29 · 14:52 IST — Paid ₹20,000 more to Dr Paws HSR (₹55,000 paid to Dr Paws · ₹75,767 total paid)
 
 Transferred another **`₹20,000`** via UPI to **Dr Paws, HSR Layout** (`11:55 AM`, [redacted receipt](./invoices/20261229/dr-paws-payment-20000.jpg)):
@@ -162,7 +175,7 @@ Transferred another **`₹20,000`** via UPI to **Dr Paws, HSR Layout** (`11:55 A
 
 ### 2026-12-28 · 15:23 IST — Surgery successful! Sciatic nerve intact (not severed) & target revised to ₹77,187 for potential +3-day extended stay
 
-Spoke with Pika's orthopedic surgeon right after her sacro-iliac luxation surgery at **Dr Paws, HSR Layout** — the procedure went **successfully**:
+Spoke with Pika's orthopedic surgeon right after her sacro-iliac luxation surgery at **Dr Paws, HSR Layout** (also posted on [X (@anomit)](https://x.com/anomit/status/2137533957168140661) with her post-op recovery clip) — the procedure went **successfully**:
 
 - **What was fixed & found:** The surgeon reduced and stabilized the sacro-iliac luxation and **removed the physical pinch on Pika's sciatic nerve** (exiting at the **L7–S1 / cauda equina** level). Importantly, the nerve was **not transected (not severed)** — however, the dislocated pelvis had compressed its functional/motor axons continuously for ~3–4 days (while the nerve cell bodies near the spinal cord remain intact).
 - **Nerve recovery outlook:** Now that the compression is relieved, the nerve must heal on its own with **nerve supplementation**. The surgeon noted that **~70% of cases** see good nerve regeneration after surgery, while **~30% of prolonged-compression cases** can take **3–4 months** to regenerate. Pain can be managed/removed, whereas hindlimb motor control may take time to recover — **physiotherapy (such as water therapy)** can be added later if needed.
@@ -285,5 +298,5 @@ Pika's sacro-iliac luxation surgery on **Dec 28** at **Dr Paws, HSR Layout** wen
 
 - **Direct UPI:** `anomit@ptaxis` (scan the QR code below or tap **Copy UPI ID**)
 - **Direct contact:** Message [@anomit on X](https://x.com/anomit)
-- **Latest update & original thread:** [Dec 27 morning update on X](https://x.com/anomit/status/2137059284026613832) · [Dec 26 surgery & estimate update](https://x.com/anomit/status/2136824003755139168) · [Original Dec 24 rescue thread](https://x.com/anomit/status/2136132541182837159)
+- **Latest updates & original thread:** [Dec 29 post-surgery Day 2 update on X](https://x.com/anomit/status/2137843612813754577) · [Dec 28 post-surgery update](https://x.com/anomit/status/2137533957168140661) · [Original Dec 24 rescue thread](https://x.com/anomit/status/2136132541182837159)
 - **Current hospital:** **Dr Paws, HSR Layout** (`Ground Floor, 551, 14th Main Road, HSR Layout Sector 7, Bengaluru 560102` · Patient ID `CG3DBF`) — previously stabilized at Vetic Hospital, Domlur (Dec 24–26)
