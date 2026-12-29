@@ -12,15 +12,15 @@ caretaker_url: https://x.com/anomit
 x_post_url: https://x.com/anomit/status/2137059284026613832
 currency: INR
 currency_symbol: ₹
-funding_goal_extra: 21420
+funding_goal_extra: 1420
 surgery_date: Done Dec 28
-funding_deadline: Dec 30
+funding_deadline: Discharge
 funding_covered_title: Revised estimate covered
-funding_covered_sub: Includes +3 days est. extended stay · extra meds/physio TBD
-funding_due_sub: ₹16,320 initial + ₹5,100 (+3d est.)
-funding_note: **Revised target (`₹77,187`):** Added **+3 days potential extended inpatient stay (`+₹5,100` after 20% off)** based directly on Dr Paws' estimate PDF (`₹1,175/day` boarding + `₹950/day` nursing & monitoring = `₹2,125/day` gross → **`₹1,700/day`** discounted × 3) because the surgeon noted her 5-day post-op stay may need extending for close monitoring. **₹77,500** raised across 13 receipts covers this revised projection, though extra post-op medications, nerve supplements, follow-ups, or physiotherapy are not yet included.
-estimate_title: Revised Dr Paws Est. Remaining: ₹21,420 (₹16,320 initial + ₹5,100 for +3 extra days)
-estimate_summary: Original 7-day estimate (`DDNZAD`, Patient ID `CG3DBF`) is **₹62,470** gross (**₹51,320** after 20% off in-house services), with **₹35,000** paid so far (**₹16,320** remaining by **Dec 30**). Because the surgeon noted Pika may need extended inpatient surveillance post-op, we transparently added **+3 days of boarding (`₹940/day`) + nursing & monitoring (`₹760/day`) = ₹5,100** (20% off `₹6,375` PDF rates), bringing the revised Dr Paws projection to **₹56,420** (**₹21,420** remaining, excluding any extra meds or physiotherapy).
+funding_covered_sub: ₹55,000 paid to Dr Paws (initial est. cleared + ₹3,680 buffer)
+funding_due_sub: +3d est. delta · extra tests/meds TBD
+funding_note: **₹75,767 paid to clinics so far** (`₹20,767` Vetic finalized + **`₹55,000`** Dr Paws across 3 payments). Today's **₹20,000** transfer clears Dr Paws' initial `₹51,320` 7-day estimate with **₹3,680 paid above it** to cover an extra pre-surgery X-ray & CBC test and hold a buffer on account for potential extended stay (`+3d` est. `₹5,100` discounted → `₹1,420` remaining on the `₹77,187` 10-day projection), extra medications, or therapy. **₹77,500** raised across 13 receipts; final itemized bill will be reconciled at discharge.
+estimate_title: Initial Dr Paws Estimate Cleared (₹55,000 Paid · +₹3,680 Above Initial Est.)
+estimate_summary: Original 7-day discounted estimate (`DDNZAD`, Patient ID `CG3DBF`) was **₹51,320** (gross **₹62,470**). **₹55,000** is now paid to Dr Paws (**₹20,000** Dec 26 + **₹15,000** Dec 27 + **₹20,000** Dec 29) — **₹3,680 above the initial estimate** to cover an extra pre-surgery X-ray & CBC test and keep credit on account for potential extended stay (+3d boarding & nursing est. **₹5,100** discounted → **₹1,420** est. remaining on the 10-day projection), extra meds, or therapy.
 estimate_pdf: ./invoices/20261226/dr-paws-treatment-estimate.pdf
 upi_id: anomit@ptaxis
 upi_name: Anomit Ghosh
@@ -28,7 +28,7 @@ upi_qr: ./media/upi-qr.png
 featured_video_url: https://youtu.be/_oC9-rRI2Ak
 featured_video_title: Pika's Pelvic Injury & Surgery Plan — Dr. Narayanmoorthy (Dr Paws, HSR Layout)
 featured_video_notes: Pre-op orthopedic walkthrough by **Dr. Narayanmoorthy** explaining Pika's pelvic fractures, nerve status, and the sacro-iliac luxation surgery completed on Dec 28.
-last_updated: 2026-12-28 · 15:23 IST
+last_updated: 2026-12-29 · 14:52 IST
 ---
 
 ## Current Status
@@ -37,7 +37,7 @@ Pika is a ~2-year-old, 3.4 kg stray ginger female cat rescued from a building in
 
 - **Dec 28 post-surgery debrief — surgery successful (Dr Paws HSR):** Sacro-iliac luxation correction went smoothly! The surgeon reduced and fixed the dislocation and **relieved the physical pinch on Pika's sciatic nerve** (exiting at **L7–S1 / cauda equina**). **Crucially, the nerve was NOT transected (not severed)** — though the dislocated pelvis had compressed its functional/motor axons continuously for ~3–4 days (nerve cell bodies near the spinal cord remain intact).
 - **Nerve recovery outlook & rehab:** Now that the pinch is removed, the nerve must heal on its own supported by **nerve supplementation**. The surgeon shared that **~70% of cases** see good nerve regeneration post-surgery, while in **~30% of prolonged-compression cases** recovery can take **3–4 months**. Pain can be managed/removed, while hindlimb motor control may take time to return; **physiotherapy (including water therapy)** can be added later based on monitoring.
-- **Extended inpatient stay & transparent revised target (`₹77,187`):** Pika is planned for **5 days of post-op inpatient monitoring** (completing the initial 7-day stay: 2 pre-op + 5 post-op), and the surgeon explicitly noted her stay may be **extended if needed** for closer surveillance or adding physio. To be completely upfront, we added **+3 days of extended stay (`+₹5,100` after 20% off)** using exact rates from Dr Paws' estimate PDF (`DDNZAD`): **`₹1,175/day`** boarding (`₹940/day` discounted → **`₹2,820`**) + **`₹950/day`** nursing & monitoring (`₹760/day` discounted → **`₹2,280`**). This raises the projected total from `₹72,087` to **`₹77,187`** (**`₹77,500`** raised across 13 receipts; excludes any additional post-op medications, nerve supplements, follow-up X-rays, or physio if added).
+- **Extended inpatient stay, pre-op tests & clinic payments (`₹75,767` paid · `₹77,187` 10-day projection):** Pika is planned for **5 days of post-op inpatient monitoring** (completing the initial 7-day stay: 2 pre-op + 5 post-op), and the surgeon noted her stay may be **extended if needed** for closer surveillance or physio (`+3 days` est. at **`+₹5,100`** after 20% off `DDNZAD` rates: `₹940/day` boarding + `₹760/day` nursing & monitoring). On **Dec 29**, we transferred a further **`₹20,000`** to Dr Paws (**`₹55,000`** total paid to Dr Paws; **`₹75,767`** across both clinics) — **`₹3,680` above the initial `₹51,320` estimate** to cover an extra pre-surgery X-ray and CBC test that were required before surgery and maintain a buffer on account for extended stay, extra medications, or therapy (**`₹77,500`** raised across 13 receipts; final itemized billing reconciled at discharge).
 - **Dec 27 morning hospital update (Dr. Shanmadhi Shivabharathi, Dr Paws HSR · 8:57 AM):** Pika was **active, bright, and reactive**, was syringe fed on Dec 26, and **passed both urine and stools** — an encouraging pre-op milestone after earlier fecal retention.
 - **Spontaneous urination & strong appetite (Dec 26):** Pika passed urine on her own at **12:30 AM** without manual bladder compression, was bright, alert, and responsive (`BAR`), and ate a full pouch of Sheba wet food at noon before discharge.
 - **Normal manual platelet count (`5.9 lakh/mm³`):** Yesterday's low automated platelet reading (`196`) was caused by platelet clumping; today's manual smear confirmed a healthy **5.9 lakh/mm³** (ref `1.6–8`).
@@ -114,6 +114,7 @@ Save PDFs or images under `reports/YYYYMMDD/` and add a row to the table above:
 | 2026-12-26 | Vetic Hospital Domlur — Final Discharge Invoice (`Dr. Famida Sherin`): morning hospitalization, nursing, manual platelet smear retest, IV infusion, Amoxicillin-Sulbactam, Pantoprazole, Meloxicam, Metoclopramide, `Toxo mox` & `Rantiraj` oral syrups, wet food & hygiene pad (saved ₹1,168.20 in discounts; ₹508 remaining wallet + **₹4,668 UPI** at discharge) | 5176 | [Final Invoice PDF](./invoices/20261226/vetic-final-invoice.pdf) |
 | 2026-12-26 | Dr Paws Healthcare Pvt. Ltd. (HSR Layout) — Initial admission & pre-op surgery advance paid via UPI (2:22 PM) toward ₹51,320 discounted 7-day surgery & care estimate | 20000 | [UPI Receipt](./invoices/20261226/dr-paws-advance-20000.jpg) |
 | 2026-12-27 | Dr Paws Healthcare Pvt. Ltd. (HSR Layout) — Second surgery & care advance paid via Mastercard POS (4:20 PM, INV 003895); brings Dr Paws advances to ₹35,000 of ₹51,320 discounted estimate (₹16,320 remaining by Dec 30) | 15000 | [Card Receipt](./invoices/20261227/dr-paws-advance-15000.jpg) |
+| 2026-12-29 | Dr Paws Healthcare Pvt. Ltd. (HSR Layout) — Third payment paid via UPI (11:55 AM); brings Dr Paws payments to ₹55,000 — clears initial ₹51,320 estimate + ₹3,680 extra to cover required pre-surgery X-ray & CBC test and keep buffer on account for extended stay, meds, or therapy | 20000 | [UPI Receipt](./invoices/20261229/dr-paws-payment-20000.jpg) |
 
 <!--
 HOW TO ADD AN EXPENSE:
@@ -150,6 +151,14 @@ Add a new row right below the last table row above (redact personal details/UPI 
 -->
 
 ## Updates Log
+
+### 2026-12-29 · 14:52 IST — Paid ₹20,000 more to Dr Paws HSR (₹55,000 paid to Dr Paws · ₹75,767 total paid)
+
+Transferred another **`₹20,000`** via UPI to **Dr Paws, HSR Layout** (`11:55 AM`, [redacted receipt](./invoices/20261229/dr-paws-payment-20000.jpg)):
+
+- **Initial estimate cleared + buffer on account:** This brings total payments to Dr Paws to **`₹55,000`** (`₹20,000` Dec 26 + `₹15,000` Dec 27 + `₹20,000` Dec 29) and total spend across Vetic + Dr Paws to **`₹75,767`**.
+- **Why ~₹4,000 above the initial remaining balance:** We transferred **`₹3,680` above** the remaining `₹16,320` on Dr Paws' initial `₹51,320` estimate because an **additional pre-surgery X-ray and CBC test** were required before surgery, and to keep a further buffer on account in case Pika needs an **extended stay, additional medications, or physiotherapy**.
+- **Running balance:** Community support stands at **`₹77,500`** across 13 receipts (`₹1,733` above the `₹75,767` paid to clinics so far); the final itemized hospital invoice will be posted and reconciled at discharge.
 
 ### 2026-12-28 · 15:23 IST — Surgery successful! Sciatic nerve intact (not severed) & target revised to ₹77,187 for potential +3-day extended stay
 
