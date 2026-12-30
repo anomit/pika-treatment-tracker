@@ -18,7 +18,7 @@ funding_deadline: Discharge
 funding_covered_title: Revised estimate covered
 funding_covered_sub: ₹55,000 paid to Dr Paws (initial est. cleared + ₹3,680 buffer)
 funding_due_sub: +3d est. delta · extra tests/meds TBD
-funding_note: **₹75,767 paid to clinics so far** (`₹20,767` Vetic finalized + **`₹55,000`** Dr Paws across 3 payments). Today's **₹20,000** transfer clears Dr Paws' initial `₹51,320` 7-day estimate with **₹3,680 paid above it** to cover an extra pre-surgery X-ray & CBC test and hold a buffer on account for potential extended stay (`+3d` est. `₹5,100` discounted → `₹1,420` remaining on the `₹77,187` 10-day projection), extra medications, or therapy. **₹77,500** raised across 13 receipts; final itemized bill will be reconciled at discharge.
+funding_note: **₹75,767 paid to clinics so far** (`₹20,767` Vetic finalized + **`₹55,000`** Dr Paws across 3 payments). Dec 29's **₹20,000** transfer clears Dr Paws' initial `₹51,320` 7-day estimate with **₹3,680 paid above it** to cover an extra pre-surgery X-ray & CBC test and hold a buffer on account for potential extended stay (`+3d` est. `₹5,100` discounted → `₹1,420` remaining on the `₹77,187` 10-day projection), extra medications, or therapy. **₹79,000** raised across 14 receipts; final itemized bill will be reconciled at discharge.
 estimate_title: Initial Dr Paws Estimate Cleared (₹55,000 Paid · +₹3,680 Above Initial Est.)
 estimate_summary: Original 7-day discounted estimate (`DDNZAD`, Patient ID `CG3DBF`) was **₹51,320** (gross **₹62,470**). **₹55,000** is now paid to Dr Paws (**₹20,000** Dec 26 + **₹15,000** Dec 27 + **₹20,000** Dec 29) — **₹3,680 above the initial estimate** to cover an extra pre-surgery X-ray & CBC test and keep credit on account for potential extended stay (+3d boarding & nursing est. **₹5,100** discounted → **₹1,420** est. remaining on the 10-day projection), extra meds, or therapy.
 estimate_pdf: ./invoices/20261226/dr-paws-treatment-estimate.pdf
@@ -28,7 +28,7 @@ upi_qr: ./media/upi-qr.png
 featured_video_url: https://youtu.be/_oC9-rRI2Ak
 featured_video_title: Pika's Pelvic Injury & Surgery Plan — Dr. Narayanmoorthy (Dr Paws, HSR Layout)
 featured_video_notes: Pre-op orthopedic walkthrough by **Dr. Narayanmoorthy** explaining Pika's pelvic fractures, nerve status, and the sacro-iliac luxation surgery completed on Dec 28.
-last_updated: 2026-12-29 · 15:03 IST
+last_updated: 2026-12-30 · 09:50 IST
 ---
 
 ## Current Status
@@ -38,7 +38,7 @@ Pika is a ~2-year-old, 3.4 kg stray ginger female cat rescued from a building in
 - **Dec 29 post-surgery Day 2 check-in (Dr. Shanmadhi, Dr Paws HSR · 7:13–8:09 AM):** Overnight after surgery Pika was **alert with all vitals normal**, though unsettled by her e-collar (initially resisting force-feeding and had not peed or pooped yet). Good follow-up at **8:09 AM**: **Pika ate her food** — she is being monitored closely today (Day 2 video and hospital update added to the gallery above).
 - **Dec 28 post-surgery debrief — surgery successful (Dr Paws HSR):** Sacro-iliac luxation correction went smoothly! The surgeon reduced and fixed the dislocation and **relieved the physical pinch on Pika's sciatic nerve** (exiting at **L7–S1 / cauda equina**). **Crucially, the nerve was NOT transected (not severed)** — though the dislocated pelvis had compressed its functional/motor axons continuously for ~3–4 days (nerve cell bodies near the spinal cord remain intact).
 - **Nerve recovery outlook & rehab:** Now that the pinch is removed, the nerve must heal on its own supported by **nerve supplementation**. The surgeon shared that **~70% of cases** see good nerve regeneration post-surgery, while in **~30% of prolonged-compression cases** recovery can take **3–4 months**. Pain can be managed/removed, while hindlimb motor control may take time to return; **physiotherapy (including water therapy)** can be added later based on monitoring.
-- **Extended inpatient stay, pre-op tests & clinic payments (`₹75,767` paid · `₹77,187` 10-day projection):** Pika is planned for **5 days of post-op inpatient monitoring** (completing the initial 7-day stay: 2 pre-op + 5 post-op), and the surgeon noted her stay may be **extended if needed** for closer surveillance or physio (`+3 days` est. at **`+₹5,100`** after 20% off `DDNZAD` rates: `₹940/day` boarding + `₹760/day` nursing & monitoring). On **Dec 29**, we transferred a further **`₹20,000`** to Dr Paws (**`₹55,000`** total paid to Dr Paws; **`₹75,767`** across both clinics) — **`₹3,680` above the initial `₹51,320` estimate** to cover an extra pre-surgery X-ray and CBC test that were required before surgery and maintain a buffer on account for extended stay, extra medications, or therapy (**`₹77,500`** raised across 13 receipts; final itemized billing reconciled at discharge).
+- **Extended inpatient stay, pre-op tests & clinic payments (`₹75,767` paid · `₹77,187` 10-day projection):** Pika is planned for **5 days of post-op inpatient monitoring** (completing the initial 7-day stay: 2 pre-op + 5 post-op), and the surgeon noted her stay may be **extended if needed** for closer surveillance or physio (`+3 days` est. at **`+₹5,100`** after 20% off `DDNZAD` rates: `₹940/day` boarding + `₹760/day` nursing & monitoring). On **Dec 29**, we transferred a further **`₹20,000`** to Dr Paws (**`₹55,000`** total paid to Dr Paws; **`₹75,767`** across both clinics) — **`₹3,680` above the initial `₹51,320` estimate** to cover an extra pre-surgery X-ray and CBC test that were required before surgery and maintain a buffer on account for extended stay, extra medications, or therapy (**`₹79,000`** raised across 14 receipts; final itemized billing reconciled at discharge).
 - **Dec 27 morning hospital update (Dr. Shanmadhi Shivabharathi, Dr Paws HSR · 8:57 AM):** Pika was **active, bright, and reactive**, was syringe fed on Dec 26, and **passed both urine and stools** — an encouraging pre-op milestone after earlier fecal retention.
 - **Spontaneous urination & strong appetite (Dec 26):** Pika passed urine on her own at **12:30 AM** without manual bladder compression, was bright, alert, and responsive (`BAR`), and ate a full pouch of Sheba wet food at noon before discharge.
 - **Normal manual platelet count (`5.9 lakh/mm³`):** Yesterday's low automated platelet reading (`196`) was caused by platelet clumping; today's manual smear confirmed a healthy **5.9 lakh/mm³** (ref `1.6–8`).
@@ -147,6 +147,7 @@ Add a new row right below the last table row above:
 | 2026-12-28 | **Suyash Kumar** — Community contribution toward Pika's surgery & post-op care (UPI) | 1000 | [Receipt](./contributions/20261228/suyash-kumar-1000.jpg) |
 | 2026-12-28 | **Anitha** — Community contribution toward Pika's surgery & post-op care (UPI) | 1000 | [Receipt](./contributions/20261228/anitha-1000.jpg) |
 | 2026-12-28 | **Shalini** — Community contribution toward Pika's surgery & post-op care (UPI) | 500 | [Receipt](./contributions/20261228/shalini-500.jpg) |
+| 2026-12-30 | **Palash Kumar** — Community contribution toward Pika's surgery & post-op care (UPI) | 1500 | [Receipt](./contributions/20261230/palash-kumar-1500.jpg) |
 
 <!--
 HOW TO ADD A CONTRIBUTION:
@@ -155,6 +156,10 @@ Add a new row right below the last table row above (redact personal details/UPI 
 -->
 
 ## Updates Log
+
+### 2026-12-30 · 09:50 IST — Community support reaches ₹79,000 (14 contributions)
+
+Thank you to **Palash Kumar** for contributing **`₹1,500`** via UPI toward Pika's surgery and post-op care, bringing total community contributions to **`₹79,000`** across 14 receipts (final itemized clinic billing will be reconciled transparently at discharge).
 
 ### 2026-12-29 · 15:03 IST — Post-surgery Day 2 update: alert, all vitals normal & ate food at 8:09 AM
 
@@ -294,7 +299,7 @@ Write a short update here. You can include bullet points or a new photo like:
 
 ## How to Help
 
-Pika's sacro-iliac luxation surgery on **Dec 28** at **Dr Paws, HSR Layout** went **successfully**, and she is now in **5-day post-op inpatient monitoring** (with a **+3-day extended stay** transparently budgeted into our revised **`₹77,187`** estimate in case she needs extra surveillance). While **`₹77,500`** raised across 13 supporters covers this revised boarding/monitoring projection, additional post-op medications, nerve supplements, follow-up X-rays, or physiotherapy (such as water therapy) could still add costs — and we are actively looking for an **experienced Bengaluru medical foster or adoptive home** for her post-op recovery:
+Pika's sacro-iliac luxation surgery on **Dec 28** at **Dr Paws, HSR Layout** went **successfully**, and she is now in **5-day post-op inpatient monitoring** (with a **+3-day extended stay** transparently budgeted into our revised **`₹77,187`** estimate in case she needs extra surveillance). While **`₹79,000`** raised across 14 receipts covers this revised boarding/monitoring projection, additional post-op medications, nerve supplements, follow-up X-rays, or physiotherapy (such as water therapy) could still add costs — and we are actively looking for an **experienced Bengaluru medical foster or adoptive home** for her post-op recovery:
 
 - **Direct UPI:** `anomit@ptaxis` (scan the QR code below or tap **Copy UPI ID**)
 - **Direct contact:** Message [@anomit on X](https://x.com/anomit)
