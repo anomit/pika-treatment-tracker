@@ -9,7 +9,7 @@ boarding_label: Post-Op Care Plan
 boarding_until: 5d post-op (+3d ext. buffer)
 caretaker: Anomit (@anomit)
 caretaker_url: https://x.com/anomit
-x_post_url: https://x.com/anomit/status/2137843612813754577
+x_post_url: https://x.com/anomit/status/2138178159136882827
 currency: INR
 currency_symbol: ₹
 funding_goal_extra: 1420
@@ -28,13 +28,14 @@ upi_qr: ./media/upi-qr.png
 featured_video_url: https://youtu.be/_oC9-rRI2Ak
 featured_video_title: Pika's Pelvic Injury & Surgery Plan — Dr. Narayanmoorthy (Dr Paws, HSR Layout)
 featured_video_notes: Pre-op orthopedic walkthrough by **Dr. Narayanmoorthy** explaining Pika's pelvic fractures, nerve status, and the sacro-iliac luxation surgery completed on Dec 28.
-last_updated: 2026-12-30 · 12:23 IST
+last_updated: 2026-12-30 · 13:09 IST
 ---
 
 ## Current Status
 
 Pika is a ~2-year-old, 3.4 kg stray ginger female cat rescued from a building in Bengaluru after severe pelvic trauma. Following two days of initial stabilization at **Vetic Hospital, Domlur** (`Patient ID: BWC7H`), she was **discharged on Dec 26** and admitted to **Dr Paws, HSR Layout** (`Patient ID: CG3DBF`) under orthopedic surgeon **Dr. Narayanmoorthy**.
 
+- **Dec 30 post-surgery Day 3 visit & check-in (Dr. Amal Giri, Dr Paws HSR · 9:18 AM + clinic visit):** Pika was **bright, alert, and responsive (`BAR`) all night with all vitals normal and normal food & water intake**. During today's clinic visit she was **putting weight on both hind legs and moving around**, and **passed stool** as Anomit was leaving! She is still understandably fearful around people as a feral cat experiencing human contact for the first time, and it now looks **quite likely her inpatient stay will be extended beyond the original 5-day post-op estimate** (the `+3d` buffer is already reflected in the projection above; Day 3 clinic clips and hospital update added to the gallery).
 - **Dec 30 lab & post-op X-ray records uploaded (Dr Paws HSR):** Pre-surgery bloodwork from Dec 27 confirmed **WBC normalized to `14.99 × 10⁹/L`** (down from `30.9 → 20.2`) and a **completely normal Basic Metabolic Profile** (Glucose `112`, BUN `14`, Creatinine `1.0`, TP `7.2`, ALT `57`, ALP normalized to `26`). Both **post-surgery pelvic X-rays** (ventrodorsal & lateral) are now archived in the gallery and Medical Reports below showing the **sacro-iliac surgical fixation hardware** in place.
 - **Dec 29 post-surgery Day 2 check-in (Dr. Shanmadhi, Dr Paws HSR · 7:13–8:09 AM):** Overnight after surgery Pika was **alert with all vitals normal**, though unsettled by her e-collar (initially resisting force-feeding and had not peed or pooped yet). Good follow-up at **8:09 AM**: **Pika ate her food** — she is being monitored closely today (Day 2 video and hospital update added to the gallery above).
 - **Dec 28 post-surgery debrief — surgery successful (Dr Paws HSR):** Sacro-iliac luxation correction went smoothly! The surgeon reduced and fixed the dislocation and **relieved the physical pinch on Pika's sciatic nerve** (exiting at **L7–S1 / cauda equina**). **Crucially, the nerve was NOT transected (not severed)** — though the dislocated pelvis had compressed its functional/motor axons continuously for ~3–4 days (nerve cell bodies near the spinal cord remain intact).
@@ -48,6 +49,7 @@ Pika is a ~2-year-old, 3.4 kg stray ginger female cat rescued from a building in
 
 ## Photos
 
+- ![Dec 30 post-surgery Day 3 hospital check-in from Dr. Amal Giri at Dr Paws HSR: bright, alert, normal vitals, normal food and water intake](./media/dr-paws-dec30-postop-update.jpg) | 2026-12-30 | Post-op Day 3 update: BAR overnight, normal vitals & eating well | 55%
 - ![Dec 29 post-surgery Day 2 hospital check-in from Dr. Shanmadhi at Dr Paws HSR: vitals normal and ate food at 8:09 AM](./media/dr-paws-dec29-postop-update.jpg) | 2026-12-29 | Post-op Day 2 update: vitals normal & ate food at 8:09 AM | 72%
 - ![Post-surgery ventrodorsal pelvic X-ray at Dr Paws HSR showing sacro-iliac surgical fixation pins](./media/pika-postop-xray-vd.jpg) | 2026-12-28 | Post-op VD pelvic X-ray: sacro-iliac fixation pins in place | 62%
 - ![Post-surgery lateral spine and pelvis X-ray at Dr Paws HSR showing surgical fixation hardware](./media/pika-postop-xray-lateral.jpg) | 2026-12-28 | Post-op lateral X-ray: aligned pelvis & surgical hardware
@@ -63,6 +65,8 @@ Pika is a ~2-year-old, 3.4 kg stray ginger female cat rescued from a building in
 
 | Date | Title | Notes | Video | Poster |
 | --- | --- | --- | --- | --- |
+| 2026-12-30 | Post-surgery Day 3 — bearing weight on both hind legs & moving around (0:17) | Pika walking around the clinic room on both hind legs during Anomit's Day 3 visit (still shy as a feral cat, and passed stool right after!) | ./media/videos/dec30-postop-day3-1.mp4 | ./media/videos/dec30-postop-day3-1-poster.jpg |
+| 2026-12-30 | Post-surgery Day 3 — resting alert in kennel at Dr Paws HSR (0:15) | Settled calmly by her food bowl without the e-collar after normal overnight food & water intake | ./media/videos/dec30-postop-day3-2.mp4 | ./media/videos/dec30-postop-day3-2-poster.jpg |
 | 2026-12-29 | Post-surgery Day 2 — alert in recovery kennel at Dr Paws HSR (0:24) | Pika resting alert in her e-collar on Day 2 post-op after eating at 8:09 AM with all vitals normal | ./media/videos/dec29-postop-day2.mp4 | ./media/videos/dec29-postop-day2-poster.jpg |
 | 2026-12-28 | Post-surgery Day 1 — resting after surgery at Dr Paws HSR (0:11) | Resting comfortably on warm bedding right after successful sacro-iliac luxation surgery | ./media/videos/dec28-postop.mp4 | ./media/videos/dec28-postop-poster.jpg |
 | 2026-12-26 | Orthopedic exam with Dr. Narayanmoorthy at Dr Paws HSR (0:18) | Pika eagerly licking a treat while Dr. Narayanmoorthy assesses her spine and pelvis | ./media/videos/dec26-dr-paws-exam.mp4 | ./media/videos/dec26-dr-paws-exam-poster.jpg |
@@ -166,6 +170,16 @@ Add a new row right below the last table row above (redact personal details/UPI 
 -->
 
 ## Updates Log
+
+### 2026-12-30 · 13:09 IST — Post-surgery Day 3 progress: bearing weight on both hind legs, moving around & passed stool
+
+Shared a major Day 3 recovery update on [X (@anomit)](https://x.com/anomit/status/2138178159136882827) after visiting Pika at **Dr Paws, HSR Layout**:
+
+- **Overnight IPD (`9:18 AM`, Dr. Amal Giri):** Pika stayed **bright, alert, and responsive (`BAR`) throughout the night**, with **all vital parameters normal** and **normal food and water intake**; medications continued per plan.
+- **Mobility & bowel milestone:** During today's visit, Pika was **able to put weight on both hind legs and move around** (two new Day 3 clips added to the top of the gallery above), and she **managed to pass stool** right as Anomit was leaving!
+- **Temperament & likely extended stay:** She is still quite afraid and fearful around people — expected since she is a completely feral cat experiencing human contact for the first time. Based on today's visit, it seems **quite likely we will need to extend her inpatient stay beyond the originally planned 5-day post-op estimate** (already factored into our `+3d` extended-stay buffer above).
+
+![Dec 30 post-surgery Day 3 hospital check-in from Dr. Amal Giri at Dr Paws HSR](./media/dr-paws-dec30-postop-update.jpg)
 
 ### 2026-12-30 · 12:23 IST — Dr Paws pre-op labs, post-op fixation X-rays & 3 more contributions (₹84,000 across 17 receipts)
 
@@ -323,5 +337,5 @@ Pika's sacro-iliac luxation surgery on **Dec 28** at **Dr Paws, HSR Layout** wen
 
 - **Direct UPI:** `anomit@ptaxis` (scan the QR code below or tap **Copy UPI ID**)
 - **Direct contact:** Message [@anomit on X](https://x.com/anomit)
-- **Latest updates & original thread:** [Dec 29 post-surgery Day 2 update on X](https://x.com/anomit/status/2137843612813754577) · [Dec 28 post-surgery update](https://x.com/anomit/status/2137533957168140661) · [Original Dec 24 rescue thread](https://x.com/anomit/status/2136132541182837159)
+- **Latest updates & original thread:** [Dec 30 post-surgery Day 3 update on X](https://x.com/anomit/status/2138178159136882827) · [Dec 29 Day 2 update](https://x.com/anomit/status/2137843612813754577) · [Dec 28 post-surgery update](https://x.com/anomit/status/2137533957168140661) · [Original Dec 24 rescue thread](https://x.com/anomit/status/2136132541182837159)
 - **Current hospital:** **Dr Paws, HSR Layout** (`Ground Floor, 551, 14th Main Road, HSR Layout Sector 7, Bengaluru 560102` · Patient ID `CG3DBF`) — previously stabilized at Vetic Hospital, Domlur (Dec 24–26)
