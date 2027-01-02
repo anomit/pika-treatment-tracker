@@ -22,6 +22,18 @@ funding_note: **₹75,767 paid to clinics so far** (`₹20,767` Vetic finalized 
 estimate_title: Initial Dr Paws Estimate Cleared (₹55,000 Paid · +₹3,680 Above Initial Est.)
 estimate_summary: Original 7-day discounted estimate (`DDNZAD`, Patient ID `CG3DBF`) was **₹51,320** (gross **₹62,470**). **₹55,000** is now paid to Dr Paws (**₹20,000** Dec 26 + **₹15,000** Dec 27 + **₹20,000** Dec 29) — **₹3,680 above the initial estimate** to cover an extra pre-surgery X-ray & CBC test and keep credit on account for potential extended stay (+3d boarding & nursing est. **₹5,100** discounted → **₹1,420** est. remaining on the 10-day projection), extra meds, or therapy.
 estimate_pdf: ./invoices/20261226/dr-paws-treatment-estimate.pdf
+postop_eyebrow: Surgeon's Post-Op Management Plan
+postop_badge: Dr. Narayana Murthy B R · Jan 2
+postop_title: Sacroiliac Joint Fixation — Post-Surgery Care & Recovery Plan
+postop_lead: Formal 2-page surgical & continued management summary from **Dr Paws, HSR Layout** detailing Pika's oral medication shift, extended inpatient stay, IFT physiotherapy, and mandatory home confinement requirements.
+postop_pdf: ./reports/20270102/dr-paws-post-surgery-summary.pdf
+postop_pdf_label: Read Surgeon's Summary PDF ↗
+postop_secondary_label: Offer Safe Indoor Foster ↓
+postop_secondary_href: #help
+postop_item_1: Medications | 5d IV `Ceftriaxone` + `Clindamycin` done → oral **`Cefpet`** + **`Metronidazole`**
+postop_item_2: Extended Boarding | **+3 days** advised (through **Mon Jan 4**) for wound & weight-bearing monitoring
+postop_item_3: Physio & Rehab | Physiotherapy consult + **Interferential Therapy (IFT)** for pain & muscle recovery
+postop_item_4: Home Confinement & Sutures | **Mandatory** dedicated room or cage (no jumping, furniture, or stairs); sutures out **3–5 days** post-discharge
 upi_id: anomit@ptaxis
 upi_name: Anomit Ghosh
 upi_qr: ./media/upi-qr.png
