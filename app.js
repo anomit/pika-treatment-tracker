@@ -8,6 +8,7 @@
     const trimmed = raw.trim();
     if (!trimmed) return false;
     if (trimmed.startsWith("//")) return false;
+    if (/^#[A-Za-z0-9_-]+$/.test(trimmed)) return true;
     if (trimmed.startsWith("./") || trimmed.startsWith("../") || trimmed.startsWith("/")) {
       return !/[\u0000-\u001f]/.test(trimmed);
     }
@@ -704,6 +705,119 @@
     const navDonate = document.getElementById("nav-donate");
     if (navDonate && validUpiId) {
       navDonate.hidden = false;
+    }
+
+    // High-visibility Surgeon's Post-Surgery Management Card
+    const postopCard = document.getElementById("postop-summary");
+    const navPostop = document.getElementById("nav-postop");
+    if (postopCard) {
+      postopCard.textContent = "";
+      if (meta.postop_title) {
+        postopCard.hidden = false;
+        if (navPostop) navPostop.hidden = false;
+
+        const topRow = document.createElement("div");
+        topRow.className = "postop-top";
+
+        const eyebrow = document.createElement("span");
+        eyebrow.className = "postop-eyebrow";
+        eyebrow.textContent = meta.postop_eyebrow || "Surgeon's Post-Op Management Plan";
+        topRow.appendChild(eyebrow);
+
+        if (meta.postop_badge) {
+          const badge = document.createElement("span");
+          badge.className = "postop-badge";
+          const dot = document.createElement("span");
+          dot.className = "postop-badge-dot";
+          dot.setAttribute("aria-hidden", "true");
+          badge.append(dot, document.createTextNode(meta.postop_badge));
+          topRow.appendChild(badge);
+        }
+        postopCard.appendChild(topRow);
+
+        const titleEl = document.createElement("h2");
+        titleEl.className = "postop-title";
+        titleEl.textContent = meta.postop_title;
+        postopCard.appendChild(titleEl);
+
+        if (meta.postop_lead) {
+          const leadEl = document.createElement("p");
+          leadEl.className = "postop-lead";
+          leadEl.appendChild(renderInline(meta.postop_lead));
+          postopCard.appendChild(leadEl);
+        }
+
+        const postopItems = [];
+        for (let i = 1; i <= 6; i += 1) {
+          const rawItem = meta[`postop_item_${i}`];
+          if (!rawItem) continue;
+          const sepIdx = rawItem.indexOf("|");
+          if (sepIdx === -1) {
+            postopItems.push({ label: "", detail: rawItem.trim() });
+          } else {
+            postopItems.push({
+              label: rawItem.slice(0, sepIdx).trim(),
+              detail: rawItem.slice(sepIdx + 1).trim(),
+            });
+          }
+        }
+
+        if (postopItems.length > 0) {
+          const grid = document.createElement("div");
+          grid.className = "postop-grid";
+          for (const item of postopItems) {
+            const tile = document.createElement("div");
+            tile.className = "postop-item";
+            if (item.label) {
+              const lbl = document.createElement("span");
+              lbl.className = "postop-item-label";
+              lbl.textContent = item.label;
+              tile.appendChild(lbl);
+            }
+            const detail = document.createElement("p");
+            detail.className = "postop-item-detail";
+            detail.appendChild(renderInline(item.detail));
+            tile.appendChild(detail);
+            grid.appendChild(tile);
+          }
+          postopCard.appendChild(grid);
+        }
+
+        const hasPdf = meta.postop_pdf && isSafeUrl(meta.postop_pdf);
+        const hasSecondary = meta.postop_secondary_href && isSafeUrl(meta.postop_secondary_href);
+        if (hasPdf || hasSecondary) {
+          const actions = document.createElement("div");
+          actions.className = "postop-actions";
+          if (hasPdf) {
+            const pdfLink = createSafeLink(
+              meta.postop_pdf_label || "Read Surgeon's Summary PDF ↗",
+              meta.postop_pdf,
+              "btn-postop-primary"
+            );
+            if (pdfLink.tagName === "A") {
+              pdfLink.target = "_blank";
+              pdfLink.rel = "noopener noreferrer";
+            }
+            actions.appendChild(pdfLink);
+          }
+          if (hasSecondary) {
+            actions.appendChild(
+              createSafeLink(
+                meta.postop_secondary_label || "Foster & Home Care Details ↓",
+                meta.postop_secondary_href,
+                "btn-postop-ghost"
+              )
+            );
+          }
+          actions.appendChild(
+            createSafeLink("All Medical Reports ↓", "#reports", "btn-postop-link")
+          );
+          postopCard.appendChild(actions);
+        }
+      } else {
+        postopCard.hidden = true;
+        if (navPostop) navPostop.hidden = true;
+      }
     }
 
     // High-contrast Surgery Funding Milestone Card
