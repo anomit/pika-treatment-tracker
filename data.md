@@ -28,13 +28,14 @@ upi_qr: ./media/upi-qr.png
 featured_video_url: https://youtu.be/_oC9-rRI2Ak
 featured_video_title: Pika's Pelvic Injury & Surgery Plan — Dr. Narayanmoorthy (Dr Paws, HSR Layout)
 featured_video_notes: Pre-op orthopedic walkthrough by **Dr. Narayanmoorthy** explaining Pika's pelvic fractures, nerve status, and the sacro-iliac luxation surgery completed on Dec 28.
-last_updated: 2027-01-02 · 12:22 IST
+last_updated: 2027-01-02 · 14:46 IST
 ---
 
 ## Current Status
 
 Pika is a ~2-year-old, 3.4 kg stray ginger female cat rescued from a building in Bengaluru after severe pelvic trauma. Following two days of initial stabilization at **Vetic Hospital, Domlur** (`Patient ID: BWC7H`), she was **discharged on Dec 26** and admitted to **Dr Paws, HSR Layout** (`Patient ID: CG3DBF`) under orthopedic surgeon **Dr. Narayanmoorthy**.
 
+- **Jan 2 surgeon's post-op summary & management plan received (Dr. Narayana Murthy B R, Dr Paws HSR):** Formal 2-page [Surgical Summary & Continued Management Plan](./reports/20270102/dr-paws-post-surgery-summary.pdf) confirms completed 5-day injectable **Ceftriaxone + Clindamycin** transitioning to oral **Cefpet + Metronidazole**, **+3 additional days of inpatient boarding** (through Mon Jan 4), **physiotherapy + Interferential Therapy (IFT)** rehab sessions, **mandatory strict post-discharge confinement** (dedicated room or appropriately sized cage — no jumping, climbing, furniture, elevated surfaces, or stairs), and **suture removal 3–5 days after discharge**.
 - **Jan 2 post-surgery Day 6 check-in (Dr. Laya, Dr Paws HSR · 7:09 AM):** **IV cannulas were removed last night** and Pika has now **completely shifted to oral medications**, eating on her own with stable vitals. Following up directly with the surgeon and physiotherapist today for the detailed progress report, recovery timeline, and updated invoice (Day 6 clip & check-in added to the gallery above).
 - **Jan 1 post-surgery Day 5 update (Dr Paws HSR · 7:35 AM):** Completed the original 5-day post-op window — Pika is active, eating independently, with stable vitals and **consistent urination and semi-solid stools**. **Boarding has been extended through Monday (Jan 4)** while **physiotherapy starts Jan 2** to accurately assess hindlimb movement. **Post-discharge care requirement:** once discharged, Pika must be kept **strictly indoors with minimal heights or jumping surfaces** so leaping does not jeopardize the surgical screw aligning her pelvis — we are looking for **specialized foster care or a caregiver with a safe indoor space**.
 - **Dec 31 post-surgery Day 4 check-in (Dr. Laya, Dr Paws HSR · 7:23 AM):** Active and alert with **all vitals normal**, **urinating and passing stools**, and visibly regaining her strength (and feistiness — a welcome shift from looking scared and hurt earlier).
@@ -101,13 +102,14 @@ Drop a web-ready MP4 under `media/videos/` and add a row to the table above (Pos
 - [x] **Vetic discharge, platelet retest & transfer to Dr Paws HSR (Dec 26)** — Discharged `BAR` after spontaneous urination overnight; manual platelet smear confirmed normal (`5.9 lakh/mm³`); admitted to Dr Paws HSR under Dr. Narayanmoorthy with `₹20,000` advance paid.
 - [x] **2-day pre-op stabilization (Dec 26–28)** — Active, bright, and reactive through stabilization; passed both urine and stools; cleared for surgery after fasting from 4:00 AM on Dec 28.
 - [x] **Sacro-iliac luxation surgery & sciatic nerve decompression (Dec 28)** — Completed successfully at Dr Paws HSR; dislocation fixed and the 3–4 day pinch on Pika's L7–S1 sciatic nerve relieved (nerve intact, not severed).
-- [~] **Post-op inpatient monitoring, oral meds & physiotherapy (Dec 28 – Mon Jan 4)** — Completed the initial 5-day post-op stay; IV cannulas removed on Jan 1 night and shifted fully to oral medications. Boarding extended through **Monday (Jan 4)** as **physiotherapy begins Jan 2** to assess hindlimb movement (`+3 extra inpatient days` already factored into the `₹77,187` projection).
-- [ ] **Specialized indoor foster (no heights/jumping) & adoption** — Transition Pika after discharge into a **strictly indoor space with minimal heights or jumping surfaces** so leaping does not jeopardize the surgical screw stabilizing her pelvis, with ongoing nerve recovery and physio monitoring.
+- [~] **Post-op inpatient monitoring, oral meds & physiotherapy (Dec 28 – Mon Jan 4)** — Completed 5 days of injectable `Ceftriaxone` + `Clindamycin`; IV cannulas removed on Jan 1 night and shifted to oral `Cefpet` + `Metronidazole`. Surgeon advised **+3 additional boarding days** (through **Mon Jan 4**, already factored into the `₹77,187` projection) with wound/mobility monitoring, physiotherapy consult, and **Interferential Therapy (IFT)** sessions.
+- [ ] **Specialized indoor foster (strict confinement), suture removal & adoption** — Mandatory post-discharge confinement in a **dedicated room or appropriately sized cage** (no jumping, climbing, running, furniture, elevated surfaces, or stairs) to protect the pelvic fixation screw; clean/dry incision care with **suture removal 3–5 days after discharge** and ongoing follow-ups/rehab.
 
 ## Medical Reports
 
 | Date | Report | Notes | Link |
 | --- | --- | --- | --- |
+| 2027-01-02 | Dr Paws HSR — Surgical Summary & Continued Management Plan — `Dr. Narayana Murthy B R` | 2-page formal post-op summary (Patient `CG3DBF`): sacroiliac joint internal fixation; completed 5d injectable `Ceftriaxone` + `Clindamycin` → oral `Cefpet` + `Metronidazole`; **+3 days boarding advised**; **physio + Interferential Therapy (IFT)**; strict indoor room/cage confinement (no jumping/furniture/stairs); **suture removal 3–5 days post-discharge** | [Summary PDF](./reports/20270102/dr-paws-post-surgery-summary.pdf) |
 | 2026-12-28 | Dr Paws HSR — Post-Surgery Pelvic X-Ray (Ventrodorsal view) | Post-op radiograph (`1st exposure`, shared Dec 30) showing **sacro-iliac surgical fixation pins/wires** stabilizing the reduced pelvis | [X-Ray PDF](./reports/20261228/dr-paws-postop-xray-vd.pdf) |
 | 2026-12-28 | Dr Paws HSR — Post-Surgery Spine & Pelvis X-Ray (Lateral view) | Post-op lateral radiograph (`subsequent exposure`, shared Dec 30) confirming sacro-iliac fixation hardware placement & lumbosacral alignment | [X-Ray PDF](./reports/20261228/dr-paws-postop-xray-lateral.pdf) |
 | 2026-12-27 | Dr Paws HSR — Pre-Surgery Basic Metabolic Profile (`Prep Profile II`) | **All 6 markers normal** (`Printed 7:26 PM`, Patient `CG3DBF`): Glucose `112`, BUN `14`, Creatinine `1.0`, Total Protein `7.2`, ALT `57`, and **ALP normalized to `26 U/L`** (down from `69` on Dec 24); Hemolysis/Lipemia/Icterus all `0` | [BMP PDF](./reports/20261227/dr-paws-metabolic-profile.pdf) |
@@ -179,6 +181,16 @@ Add a new row right below the last table row above (redact personal details/UPI 
 -->
 
 ## Updates Log
+
+### 2027-01-02 · 14:46 IST — Surgeon's post-op summary & continued management plan received (Dr. Narayana Murthy B R)
+
+Received and archived **Dr. Narayana Murthy B R's** 2-page [Surgical Summary & Continued Management Plan (redacted PDF)](./reports/20270102/dr-paws-post-surgery-summary.pdf) from **Dr Paws, HSR Layout** (`Patient ID: CG3DBF`):
+
+- **Procedure & antibiotics:** Sacroiliac joint internal fixation performed to restore pelvic alignment and mechanical stability for progressive weight bearing. Completed **5 days of injectable `Ceftriaxone` and `Clindamycin`**, transitioning to oral **`Cefpet`** and **`Metronidazole`** oral suspension.
+- **Additional boarding (+3 days):** Formal recommendation for **3 additional days of hospital boarding** to monitor incision integrity, swelling/discharge, pain comfort, and hindlimb weight-bearing progression.
+- **Physiotherapy & IFT rehab:** Physiotherapy consultation scheduled to build a tailored rehabilitation protocol, with **Interferential Therapy (IFT)** sessions planned as an adjunct for pain control, muscle function, and functional recovery.
+- **Mandatory post-discharge home setup & wound care:** Strict confinement in a **dedicated room or appropriately sized cage** — **no jumping, climbing, running, furniture, elevated surfaces, or stairs**, with only surgeon-advised controlled movement. Incision must stay clean and dry with no licking or biting.
+- **Suture removal & reviews:** Schedule **suture removal ~3–5 days after discharge** (pending satisfactory wound healing), followed by postoperative reviews to track fixation stability and rehab progress.
 
 ### 2027-01-02 · 12:22 IST — Post-surgery Day 6: IV cannulas removed, shifted to oral meds & following up with surgeon/physio
 
@@ -370,7 +382,7 @@ Write a short update here. You can include bullet points or a new photo like:
 
 ## How to Help
 
-Pika's sacro-iliac luxation surgery on **Dec 28** at **Dr Paws, HSR Layout** went **successfully** — she is now **off IV cannulas and fully on oral medications** with **boarding extended through Monday (Jan 4)** as **physiotherapy begins on Jan 2**. While **`₹84,000`** raised across 17 receipts covers our `₹77,187` 10-day boarding/monitoring projection, additional post-op medications, physiotherapy sessions, or extended care could still add costs — and **our biggest upcoming need is specialized medical foster care or a safe indoor caregiver in Bengaluru** (strictly indoors with minimal heights or jumping surfaces so leaping does not jeopardize the surgical screw stabilizing her pelvis):
+Pika's sacro-iliac luxation surgery on **Dec 28** at **Dr Paws, HSR Layout** went **successfully** — she is now **off IV cannulas and shifting to oral `Cefpet` + `Metronidazole`**, with **+3 additional boarding days advised (through Mon Jan 4)** alongside **physiotherapy and Interferential Therapy (IFT)** sessions ([Surgeon's Management Plan PDF](./reports/20270102/dr-paws-post-surgery-summary.pdf)). While **`₹84,000`** raised across 17 receipts covers our `₹77,187` 10-day boarding/monitoring projection, IFT physiotherapy sessions, oral medications, or follow-up visits (including suture removal 3–5 days post-discharge) could still add costs — and **our biggest upcoming need is specialized medical foster care or a safe indoor caregiver in Bengaluru** who can provide **strict confinement in a dedicated room or appropriately sized cage** (no jumping, climbing, furniture, elevated surfaces, or stairs so the pelvic fixation screw stays secure):
 
 - **Direct UPI:** `anomit@ptaxis` (scan the QR code below or tap **Copy UPI ID**)
 - **Direct contact:** Message [@anomit on X](https://x.com/anomit)
